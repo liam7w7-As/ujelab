@@ -1,0 +1,1271 @@
+[
+  {
+    "key": "censo-0fc1edf586e7-d0-i12",
+    "label": "JJ.MM. ASUNTA QUILLVIRI",
+    "district_slug": "altiplano-sud",
+    "district_name": "Altiplano Sud",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 12
+  },
+  {
+    "key": "censo-0fc1edf586e7-d0-i73",
+    "label": "JJ.MM. KERA",
+    "district_slug": "altiplano-sud",
+    "district_name": "Altiplano Sud",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 73
+  },
+  {
+    "key": "censo-0fc1edf586e7-d0-i110",
+    "label": "JJ.MM. SAN PEDRO",
+    "district_slug": "altiplano-sud",
+    "district_name": "Altiplano Sud",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 110
+  },
+  {
+    "key": "censo-0fc1edf586e7-d1-i14",
+    "label": "JJ.MM. BELLA VISTA",
+    "district_slug": "alto-beni",
+    "district_name": "Alto Beni",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 14
+  },
+  {
+    "key": "censo-0fc1edf586e7-d1-i95",
+    "label": "JJ.MM. PALOS BLANCOS",
+    "district_slug": "alto-beni",
+    "district_name": "Alto Beni",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 95
+  },
+  {
+    "key": "censo-0fc1edf586e7-d1-i101",
+    "label": "JJ.MM. POPOY",
+    "district_slug": "alto-beni",
+    "district_name": "Alto Beni",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 101
+  },
+  {
+    "key": "censo-0fc1edf586e7-d1-i109",
+    "label": "JJ.MM. SAN MIGUELL DE HUACHI",
+    "district_slug": "alto-beni",
+    "district_name": "Alto Beni",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 109
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i25",
+    "label": "JJ.MM. BUEN SAMARITANO \"COTAPATA\"",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 25
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i28",
+    "label": "JJ.MM. CAJONES",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 28
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i32",
+    "label": "JJ.MM. CHAROPLAYA",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 32
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i56",
+    "label": "JJ.MM. FILADLFIA S.J. UJEF",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 56
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i71",
+    "label": "JJ.MM. JHIRE",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 71
+  },
+  {
+    "key": "censo-0fc1edf586e7-d2-i89",
+    "label": "JJ.MM. NUEVA LUZ \"CAJONES\"",
+    "district_slug": "asunta",
+    "district_name": "Asunta",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 89
+  },
+  {
+    "key": "censo-0fc1edf586e7-d3-i101",
+    "label": "JJ.MM. POPOY",
+    "district_slug": "camacho",
+    "district_name": "Camacho",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 101
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i1",
+    "label": "C.D. FUENTE DE GRACIA Y FE/BET-EL-SS.JJ. G.P.C.",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 1
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i15",
+    "label": "JJ.MM. BET-EL MACHACMARCA - SS.JJ.GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 15
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i17",
+    "label": "JJ.MM. BETEL MACHAJMARCA - SS. JJ. GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 17
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i18",
+    "label": "JJ.MM. BETEL MACHAJMARCA-SS. JJ. - GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 18
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i19",
+    "label": "JJ.MM. BETEL MACHAJMARCA-SS. JJ. GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 19
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i20",
+    "label": "JJ.MM. BETEL MACHAJMARCA-SS.JJ.GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 20
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i22",
+    "label": "JJ.MM. BETHEL MACHAJMARCA -SS. JJ. GPC",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 22
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i39",
+    "label": "JJ.MM. CRISTO EL FUNDAMENTO - SS.JJ. PENIELC.D./ C.D. COLCAPIRHUA-SS.JJ.D. COLCAPIRHUA",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 39
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i115",
+    "label": "JJ.MM. VIDA PARA TODOS - S.J. JACUB",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 115
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i116",
+    "label": "JJ.MM. VIDA PARA TODOS - SS.JJ JACUB",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 116
+  },
+  {
+    "key": "censo-0fc1edf586e7-d4-i124",
+    "label": "JJ.MM. VISA PARA TODOS - S.J. JACUB",
+    "district_slug": "cochabamba",
+    "district_name": "Cochabamba",
+    "departments": ["Cochabamba"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 124
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i3",
+    "label": "C.D. MONTE SINAÍ",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 3
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i4",
+    "label": "C.D. PUERTO PEREZ",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 4
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i13",
+    "label": "JJ.MM. BATALLAS - SS.JJ. JPC \"JÓVENES PARA CRISTO\"",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 13
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i23",
+    "label": "JJ.MM. BUEN SAMARITANO - SOCIEDAD DE JOVENES SOJEBS",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 23
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i24",
+    "label": "JJ.MM. BUEN SAMARITANO - SS.JJ. SOJEBS",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 24
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i29",
+    "label": "JJ.MM. CALASAYA - SS.JJ. TDC \"TROPA DE CRISTO\"",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 29
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i30",
+    "label": "JJ.MM. CALASAYA SS.JJ. TDC TROPAS DE CRISTO",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 30
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i43",
+    "label": "JJ.MM. CULLUCACHI - SS.JJ. NUEVA VIDA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 43
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i44",
+    "label": "JJ.MM. CULLUCACHI SS.JJ. NUEVA VIDA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 44
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i65",
+    "label": "JJ.MM. HUAYNA POTOSÍ - SS.JJ. LDC \"LIRIOS DE CANAÁN\"",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 65
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i66",
+    "label": "JJ.MM. HUAYNA POTOSI SS.JJ. LIRIOS DE CANAAN (PALCOCO)",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 66
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i67",
+    "label": "JJ.MM. IGACHI - SS.JJJ.MM.ONTE DE SIÓN",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 67
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i68",
+    "label": "JJ.MM. IGACHI SS.JJ \"MONTE DE SIÓN\"",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 68
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i72",
+    "label": "JJ.MM. KARHUIZA - SS.JJ. BET-SAN",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 72
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i96",
+    "label": "JJ.MM. PANTINI - SS.JJ. SECPA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 96
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i97",
+    "label": "JJ.MM. PANTINI SS.JJ. SECPA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 97
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i102",
+    "label": "JJ.MM. PUCARANI - SS.JJ. SDC \"SEGUIDORES DE CRISTO\"",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 102
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i105",
+    "label": "JJ.MM. RIÓ JORDAN CALACOTO - SS.JJ. NUEVA ESPERANZA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 105
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i106",
+    "label": "JJ.MM. RIO JORDAN CALACOTO SS.JJ. NUEVA ESPERANZA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL", "No tiene"],
+    "field_id": 106
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i122",
+    "label": "JJ.MM. VILLA ALICIA SS.JJ. SEMVA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 122
+  },
+  {
+    "key": "censo-0fc1edf586e7-d5-i123",
+    "label": "JJ.MM. VILLA COHANA - SS.JJJ.MM.ANANTIAL DE VIDA",
+    "district_slug": "cordillera",
+    "district_name": "Cordillera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 123
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i5",
+    "label": "CD EL BUEN PASTOR/ SS.JJ. ABBA",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 5
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i6",
+    "label": "CD MONTE HOREB",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 6
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i8",
+    "label": "JJ.MM. \"CRISTO EL FUNDAMENTO - LAJA\" - SS.JJ. \"UNIÓN JUVENTUD EVANGÉLICA PENIEL - UJEP\"",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 8
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i10",
+    "label": "JJ.MM. ARCA DE JESUS- SENKATA SS.JJ. INSPIRACION DE DIOS",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 10
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i21",
+    "label": "JJ.MM. BETESDA - SSJJ. ELIEZER",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 21
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i26",
+    "label": "JJ.MM. BUEN SAMARITANO / JUVENTUD SIERVOS DE LUZ",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz", "Santa Cruz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 26
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i27",
+    "label": "JJ.MM. BUEN SAMARITANO/ JUVENTUD SIERVOS DE LUZ",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL", "CONGREGACION DEPENDIENTE"],
+    "field_id": 27
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i40",
+    "label": "JJ.MM. CRISTO EL FUNDAMENTO \"LAJA\"-SSJJ. PENIEL",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 40
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i41",
+    "label": "JJ.MM. CRISTO EL FUNDAMENTO SS.JJ. PENIEL UJEP",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 41
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i47",
+    "label": "JJ.MM. EL INGENIO - SS.JJ. SHALOM",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 47
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i48",
+    "label": "JJ.MM. EL INGENIO SS.JJ SHALOM",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 48
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i49",
+    "label": "JJ.MM. EL TABERNÁCULO - SOCIEDAD DE JÓVENES REY SALOMÓN",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 49
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i50",
+    "label": "JJ.MM. EL TABERNÁCULO -SOCIEDAD DE JÓVENES REY SALOMÓN",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 50
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i51",
+    "label": "JJ.MM. EL TABERNACULO SS.JJ.REY SALOMON",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 51
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i52",
+    "label": "JJ.MM. EMAUS - SS.JJ. EMAUS",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 52
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i53",
+    "label": "JJ.MM. EMAUS - VILLA TUNARI S.J. EMAUS",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 53
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i54",
+    "label": "JJ.MM. EMAUS SS.JJ. EMAUS",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL", "CONGREGACION DEPENDIENTE"],
+    "field_id": 54
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i56",
+    "label": "JJ.MM. FILADLFIA S.J. UJEF",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 56
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i78",
+    "label": "JJ.MM. LA MISIONERA- SS. JJ. LA MISIONERA",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 78
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i83",
+    "label": "JJ.MM. MONTE DE LOS OLIVOS",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 83
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i84",
+    "label": "JJ.MM. NUEVA BELEN SS.JJ. SHADDAI",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 84
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i91",
+    "label": "JJ.MM. NUEVO PARAISO - S.J. ELOHIM",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 91
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i92",
+    "label": "JJ.MM. NUEVO PARAISO S.J. D.P. ELOHIM",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 92
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i94",
+    "label": "JJ.MM. PALESTINA, SS.JJ. ABDIEL",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 94
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i104",
+    "label": "JJ.MM. RÍO JORDÁN - SOCIEDAD DE JÓVENES EMBAJADORES DE SIÓN",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 104
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i111",
+    "label": "JJ.MM. SINAI - SS.JJ. J.E.S.A.L.",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 111
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i112",
+    "label": "JJ.MM. SINAI SS.JJ. JESAL",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 112
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i119",
+    "label": "JJ.MM. VIDA Y PAZ CCJA",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 119
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i120",
+    "label": "JJ.MM. VIDA Y PAZ SS.JJ.CCJA",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 120
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i121",
+    "label": "JJ.MM. VILAQUE - 1 VILAQUE",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 121
+  },
+  {
+    "key": "censo-0fc1edf586e7-d6-i128",
+    "label": "SS.JJ.DP MONTE DE SION",
+    "district_slug": "el-alto",
+    "district_name": "El Alto",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 128
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i0",
+    "label": "C.D. COPAJIRA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 0
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i2",
+    "label": "C.D. JAHUIRA PAMPA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 2
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i36",
+    "label": "JJ.MM. CHONCARCOTA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 36
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i37",
+    "label": "JJ.MM. CHONCARCOTA DE MACHACA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 37
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i38",
+    "label": "JJ.MM. CHONCARCOTA, SS.JJ. DEPENDIENTE",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 38
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i45",
+    "label": "JJ.MM. EL BUEN PASTOR - C.D. MANANTIAL DE VIDA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 45
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i62",
+    "label": "JJ.MM. GETSEMANI \"SULLCATITI QHONGO\"",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 62
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i74",
+    "label": "JJ.MM. LA GRAN COMISION - S.J. JEADA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 74
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i113",
+    "label": "JJ.MM. TICUMURUTA",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 113
+  },
+  {
+    "key": "censo-0fc1edf586e7-d7-i114",
+    "label": "JJ.MM. TICUMURUTA, SS.JJ. DEPENDIENTE",
+    "district_slug": "frontera",
+    "district_name": "Frontera",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 114
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i6",
+    "label": "CD MONTE HOREB",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 6
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i27",
+    "label": "JJ.MM. BUEN SAMARITANO/ JUVENTUD SIERVOS DE LUZ",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 27
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i42",
+    "label": "JJ.MM. CRISTO ES MI SEÑOR - 1 JHESED",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 42
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i55",
+    "label": "JJ.MM. FILADELFIA S.J. UJEF",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 55
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i56",
+    "label": "JJ.MM. FILADLFIA S.J. UJEF",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 56
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i57",
+    "label": "JJ.MM. FORTALEZA - S.J. SGD",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 57
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i58",
+    "label": "JJ.MM. FORTALEZA LA CASADEL ALFARERO",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE", "JUNTA MENSUAL"],
+    "field_id": 58
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i59",
+    "label": "JJ.MM. FORTALEZA S.J. SGD",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 59
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i60",
+    "label": "JJ.MM. FORTALEZA- S.J. SGD",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 60
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i61",
+    "label": "JJ.MM. GETSEMANI - SS.JJ. J.C.C.",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 61
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i74",
+    "label": "JJ.MM. LA GRAN COMISION - S.J. JEADA",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 74
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i75",
+    "label": "JJ.MM. LA GRAN COMISION S.J. JEADA",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 75
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i76",
+    "label": "JJ.MM. LA GRAN COMISION- S.J. JEADA",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 76
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i77",
+    "label": "JJ.MM. LA GRAN COMISIOS -SOCIEDAD JEADE",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 77
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i79",
+    "label": "JJ.MM. LAGRAN COMISION - S.J. JEADA",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 79
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i82",
+    "label": "JJ.MM. MONTE DE HOREB - S.J. JEVC",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 82
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i86",
+    "label": "JJ.MM. NUEVA ESPERANZA - SS.JJ. SOJUNE",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 86
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i87",
+    "label": "JJ.MM. NUEVA JERUSALÉN - SOCIEDAD DE JÓVENES UJC.",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 87
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i88",
+    "label": "JJ.MM. NUEVA JERUSALEN - SS.JJ. UJC",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 88
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i125",
+    "label": "JM PAZ Y BENDICION/SS.JJ. KERUX",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 125
+  },
+  {
+    "key": "censo-0fc1edf586e7-d8-i126",
+    "label": "LA GRAN COMISION DE ACHUMANI SOC JEADA",
+    "district_slug": "la-paz",
+    "district_name": "La Paz",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 126
+  },
+  {
+    "key": "censo-0fc1edf586e7-d9-i33",
+    "label": "JJ.MM. CHIPO CHICO",
+    "district_slug": "lago-norte",
+    "district_name": "Lago Norte",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 33
+  },
+  {
+    "key": "censo-0fc1edf586e7-d9-i34",
+    "label": "JJ.MM. CHIPO GRANDE",
+    "district_slug": "lago-norte",
+    "district_name": "Lago Norte",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 34
+  },
+  {
+    "key": "censo-0fc1edf586e7-d10-i9",
+    "label": "JJ.MM. ARCA DE DIOS",
+    "district_slug": "nor-yungas",
+    "district_name": "Nor Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 9
+  },
+  {
+    "key": "censo-0fc1edf586e7-d10-i46",
+    "label": "JJ.MM. EL BUEN SAMARITANO, SS.JJ. EL BUEN SAMARITANO",
+    "district_slug": "nor-yungas",
+    "district_name": "Nor Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 46
+  },
+  {
+    "key": "censo-0fc1edf586e7-d10-i103",
+    "label": "JJ.MM. REY SALOMON, SS.JJ. REY SALOMON",
+    "district_slug": "nor-yungas",
+    "district_name": "Nor Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 103
+  },
+  {
+    "key": "censo-0fc1edf586e7-d11-i31",
+    "label": "JJ.MM. CATACORA",
+    "district_slug": "pacajes",
+    "district_name": "Pacajes",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 31
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i6",
+    "label": "CD MONTE HOREB",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 6
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i7",
+    "label": "CONGREGACIÓN DEPENDIENTE SALMOS DE VIDA - SOCIEDAD DE JÓVENES DEPENDIENTE SALMOS DE VIDA",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 7
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i10",
+    "label": "JJ.MM. ARCA DE JESUS- SENKATA SS.JJ. INSPIRACION DE DIOS",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 10
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i11",
+    "label": "JJ.MM. ARCA DE NOE \"ANAPIA\"",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 11
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i26",
+    "label": "JJ.MM. BUEN SAMARITANO / JUVENTUD SIERVOS DE LUZ",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 26
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i27",
+    "label": "JJ.MM. BUEN SAMARITANO/ JUVENTUD SIERVOS DE LUZ",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE", "JUNTA MENSUAL"],
+    "field_id": 27
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i54",
+    "label": "JJ.MM. EMAUS SS.JJ. EMAUS",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 54
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i78",
+    "label": "JJ.MM. LA MISIONERA- SS. JJ. LA MISIONERA",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 78
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i90",
+    "label": "JJ.MM. NUEVA PALESTINA",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 90
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i93",
+    "label": "JJ.MM. PALESTINA \"HUAYLLANI\"",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 93
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i98",
+    "label": "JJ.MM. PARQUIPUGIO - SS.JJ. JUVENTUD PARA CRISTO",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 98
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i99",
+    "label": "JJ.MM. PARQUIPUJIO SOCIEDAD DE JÓVENES JPC",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 99
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i107",
+    "label": "JJ.MM. ROCA FUERTE",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 107
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i117",
+    "label": "JJ.MM. VIDA Y PAZ",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 117
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i118",
+    "label": "JJ.MM. VIDA Y PAZ \"CUYANPAYA\"",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 118
+  },
+  {
+    "key": "censo-0fc1edf586e7-d12-i128",
+    "label": "SS.JJ.DP MONTE DE SION",
+    "district_slug": "peninsula",
+    "district_name": "Península",
+    "departments": ["La Paz"],
+    "types": ["CONGREGACION DEPENDIENTE"],
+    "field_id": 128
+  },
+  {
+    "key": "censo-0fc1edf586e7-d13-i69",
+    "label": "JJ.MM. IGLESIA MISIONERA LOS AMIGOS",
+    "district_slug": "santa-cruz",
+    "district_name": "Santa Cruz",
+    "departments": ["Santa Cruz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 69
+  },
+  {
+    "key": "censo-0fc1edf586e7-d13-i80",
+    "label": "JJ.MM. MANANTIAL DE VIDA",
+    "district_slug": "santa-cruz",
+    "district_name": "Santa Cruz",
+    "departments": ["Santa Cruz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 80
+  },
+  {
+    "key": "censo-0fc1edf586e7-d13-i81",
+    "label": "JJ.MM. MINISTERIO GENERACION EMERGENTE",
+    "district_slug": "santa-cruz",
+    "district_name": "Santa Cruz",
+    "departments": ["Santa Cruz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 81
+  },
+  {
+    "key": "censo-0fc1edf586e7-d13-i85",
+    "label": "JJ.MM. NUEVA CREACION",
+    "district_slug": "santa-cruz",
+    "district_name": "Santa Cruz",
+    "departments": ["Santa Cruz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 85
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i16",
+    "label": "JJ.MM. BET-SHALOM SAN MARTIN",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 16
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i35",
+    "label": "JJ.MM. CHOJLLA \"EL SHADAI\"",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 35
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i63",
+    "label": "JJ.MM. HUANCANE",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 63
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i64",
+    "label": "JJ.MM. HUANCANE SS.JJ. EMANUEL",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 64
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i70",
+    "label": "JJ.MM. ILUMAYA",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 70
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i100",
+    "label": "JJ.MM. PICHU",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 100
+  },
+  {
+    "key": "censo-0fc1edf586e7-d15-i108",
+    "label": "JJ.MM. SAN MARTIN SS.JJ. BET-SHALOM",
+    "district_slug": "sud-yungas",
+    "district_name": "Sud Yungas",
+    "departments": ["La Paz"],
+    "types": ["JUNTA MENSUAL"],
+    "field_id": 108
+  }
+]

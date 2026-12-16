@@ -1,0 +1,1980 @@
+{
+  "total": 816,
+  "areas": [
+    {
+      "name": "La Paz",
+      "n": 760
+    },
+    {
+      "name": "Cochabamba",
+      "n": 27
+    },
+    {
+      "name": "Santa Cruz",
+      "n": 27
+    },
+    {
+      "name": "Oruro",
+      "n": 1
+    },
+    {
+      "name": "Sin departamento",
+      "n": 1
+    }
+  ],
+  "global": {
+    "edad": [
+      {
+        "name": "11 - 14 años",
+        "n": 121
+      },
+      {
+        "name": "15 - 17 años",
+        "n": 165
+      },
+      {
+        "name": "18 - 24 años",
+        "n": 316
+      },
+      {
+        "name": "25 - 29 años",
+        "n": 140
+      },
+      {
+        "name": "30+ años",
+        "n": 58
+      },
+      {
+        "name": "Sin dato",
+        "n": 16
+      }
+    ],
+    "genero": [
+      {
+        "name": "Femenino",
+        "n": 429
+      },
+      {
+        "name": "Masculino",
+        "n": 387
+      }
+    ],
+    "formacion": [
+      {
+        "name": "Secundaria/Bachillerato",
+        "n": 325
+      },
+      {
+        "name": "Universitario (en proceso)",
+        "n": 253
+      },
+      {
+        "name": "Técnico medio/superior",
+        "n": 90
+      },
+      {
+        "name": "Licenciatura",
+        "n": 66
+      },
+      {
+        "name": "Primaria (completa/incompleta)",
+        "n": 34
+      },
+      {
+        "name": "Posgrado (especialización, maestría, doctorado)",
+        "n": 11
+      },
+      {
+        "name": "Ninguno",
+        "n": 7
+      },
+      {
+        "name": "No tiene",
+        "n": 30
+      }
+    ],
+    "trabajo": [
+      {
+        "name": "Desempleado",
+        "n": 227
+      },
+      {
+        "name": "Apoyo a negocio familiar",
+        "n": 216
+      },
+      {
+        "name": "Empleado",
+        "n": 175
+      },
+      {
+        "name": "Emprendedor",
+        "n": 92
+      },
+      {
+        "name": "Comerciante",
+        "n": 20
+      },
+      {
+        "name": "No tiene",
+        "n": 86
+      }
+    ],
+    "talentos": [
+      {
+        "name": "Música/Canto",
+        "n": 280
+      },
+      {
+        "name": "Artes manuales",
+        "n": 137
+      },
+      {
+        "name": "Organización",
+        "n": 113
+      },
+      {
+        "name": "Comunicación",
+        "n": 89
+      },
+      {
+        "name": "Idiomas",
+        "n": 50
+      },
+      {
+        "name": "Tecnología",
+        "n": 47
+      },
+      {
+        "name": "Otros",
+        "n": 30
+      },
+      {
+        "name": "No tiene",
+        "n": 70
+      }
+    ],
+    "dones": [
+      {
+        "name": "Aún no lo descubrí",
+        "n": 245
+      },
+      {
+        "name": "Servicio",
+        "n": 139
+      },
+      {
+        "name": "Liderazgo",
+        "n": 113
+      },
+      {
+        "name": "Enseñanza",
+        "n": 87
+      },
+      {
+        "name": "Exhortación",
+        "n": 57
+      },
+      {
+        "name": "Misericordia",
+        "n": 57
+      },
+      {
+        "name": "Hospitalidad",
+        "n": 43
+      },
+      {
+        "name": "Intercesión",
+        "n": 19
+      },
+      {
+        "name": "Otros",
+        "n": 6
+      },
+      {
+        "name": "No tiene",
+        "n": 50
+      }
+    ],
+    "membresia": [
+      {
+        "name": "Miembro pleno",
+        "n": 568
+      },
+      {
+        "name": "Miembro provisional",
+        "n": 115
+      },
+      {
+        "name": "Miembro nuevo",
+        "n": 104
+      },
+      {
+        "name": "No tiene",
+        "n": 29
+      }
+    ],
+    "teologia": [
+      {
+        "name": "Sí",
+        "n": 71
+      },
+      {
+        "name": "En proceso",
+        "n": 143
+      },
+      {
+        "name": "No",
+        "n": 562
+      },
+      {
+        "name": "No tiene",
+        "n": 40
+      }
+    ],
+    "espiritual": [
+      {
+        "name": "Estudio bíblico",
+        "n": 330
+      },
+      {
+        "name": "Vigilias",
+        "n": 124
+      },
+      {
+        "name": "Misiones",
+        "n": 93
+      },
+      {
+        "name": "Evangelismo",
+        "n": 74
+      },
+      {
+        "name": "Oración",
+        "n": 73
+      },
+      {
+        "name": "Ayuno",
+        "n": 67
+      },
+      {
+        "name": "No tiene",
+        "n": 55
+      }
+    ],
+    "social": [
+      {
+        "name": "Ayuda social",
+        "n": 272
+      },
+      {
+        "name": "Eventos sociales (actividades)",
+        "n": 230
+      },
+      {
+        "name": "Acción de gracias",
+        "n": 136
+      },
+      {
+        "name": "Confraternización",
+        "n": 123
+      },
+      {
+        "name": "No tiene",
+        "n": 55
+      }
+    ],
+    "servicio": [
+      {
+        "name": "Corto plazo",
+        "n": 362
+      },
+      {
+        "name": "Mediano plazo",
+        "n": 299
+      },
+      {
+        "name": "Largo plazo",
+        "n": 88
+      },
+      {
+        "name": "No tiene",
+        "n": 67
+      }
+    ],
+    "administrativa": [
+      {
+        "name": "Voluntariado",
+        "n": 254
+      },
+      {
+        "name": "Asistencia a eventos",
+        "n": 244
+      },
+      {
+        "name": "Planificación",
+        "n": 232
+      },
+      {
+        "name": "No tiene",
+        "n": 86
+      }
+    ]
+  },
+  "districts": [
+    {
+      "name": "El Alto",
+      "n": 296,
+      "stats": {
+        "edad": [
+          {
+            "name": "11 - 14 años",
+            "n": 41
+          },
+          {
+            "name": "15 - 17 años",
+            "n": 61
+          },
+          {
+            "name": "18 - 24 años",
+            "n": 119
+          },
+          {
+            "name": "25 - 29 años",
+            "n": 54
+          },
+          {
+            "name": "30+ años",
+            "n": 16
+          },
+          {
+            "name": "Sin dato",
+            "n": 5
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 161
+          },
+          {
+            "name": "Masculino",
+            "n": 135
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 125
+          },
+          {
+            "name": "Universitario (en proceso)",
+            "n": 103
+          },
+          {
+            "name": "Técnico medio/superior",
+            "n": 28
+          },
+          {
+            "name": "Licenciatura",
+            "n": 27
+          },
+          {
+            "name": "Primaria (completa/incompleta)",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 81
+          },
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 65
+          },
+          {
+            "name": "Empleado",
+            "n": 68
+          },
+          {
+            "name": "Emprendedor",
+            "n": 39
+          },
+          {
+            "name": "Comerciante",
+            "n": 10
+          },
+          {
+            "name": "No tiene",
+            "n": 33
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 101
+          },
+          {
+            "name": "Artes manuales",
+            "n": 61
+          },
+          {
+            "name": "Organización",
+            "n": 37
+          },
+          {
+            "name": "Comunicación",
+            "n": 33
+          },
+          {
+            "name": "Idiomas",
+            "n": 12
+          },
+          {
+            "name": "Tecnología",
+            "n": 17
+          },
+          {
+            "name": "Otros",
+            "n": 15
+          },
+          {
+            "name": "No tiene",
+            "n": 20
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 80
+          },
+          {
+            "name": "Servicio",
+            "n": 56
+          },
+          {
+            "name": "Liderazgo",
+            "n": 45
+          },
+          {
+            "name": "Enseñanza",
+            "n": 35
+          },
+          {
+            "name": "Exhortación",
+            "n": 26
+          },
+          {
+            "name": "Misericordia",
+            "n": 17
+          },
+          {
+            "name": "Hospitalidad",
+            "n": 12
+          },
+          {
+            "name": "No tiene",
+            "n": 17
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 189
+          },
+          {
+            "name": "Miembro provisional",
+            "n": 42
+          },
+          {
+            "name": "Miembro nuevo",
+            "n": 59
+          },
+          {
+            "name": "No tiene",
+            "n": 6
+          }
+        ],
+        "teologia": [
+          {
+            "name": "Sí",
+            "n": 21
+          },
+          {
+            "name": "En proceso",
+            "n": 70
+          },
+          {
+            "name": "No",
+            "n": 194
+          },
+          {
+            "name": "No tiene",
+            "n": 11
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 122
+          },
+          {
+            "name": "Vigilias",
+            "n": 37
+          },
+          {
+            "name": "Misiones",
+            "n": 37
+          },
+          {
+            "name": "Evangelismo",
+            "n": 32
+          },
+          {
+            "name": "Oración",
+            "n": 25
+          },
+          {
+            "name": "Ayuno",
+            "n": 26
+          },
+          {
+            "name": "No tiene",
+            "n": 17
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 114
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 77
+          },
+          {
+            "name": "Acción de gracias",
+            "n": 58
+          },
+          {
+            "name": "Confraternización",
+            "n": 30
+          },
+          {
+            "name": "No tiene",
+            "n": 17
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 120
+          },
+          {
+            "name": "Mediano plazo",
+            "n": 111
+          },
+          {
+            "name": "Largo plazo",
+            "n": 43
+          },
+          {
+            "name": "No tiene",
+            "n": 22
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Voluntariado",
+            "n": 97
+          },
+          {
+            "name": "Asistencia a eventos",
+            "n": 89
+          },
+          {
+            "name": "Planificación",
+            "n": 78
+          },
+          {
+            "name": "No tiene",
+            "n": 32
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cordillera",
+      "n": 198,
+      "stats": {
+        "edad": [
+          {
+            "name": "11 - 14 años",
+            "n": 32
+          },
+          {
+            "name": "15 - 17 años",
+            "n": 41
+          },
+          {
+            "name": "18 - 24 años",
+            "n": 73
+          },
+          {
+            "name": "25 - 29 años",
+            "n": 34
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 18
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 109
+          },
+          {
+            "name": "Masculino",
+            "n": 89
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 84
+          },
+          {
+            "name": "Universitario (en proceso)",
+            "n": 57
+          },
+          {
+            "name": "Técnico medio/superior",
+            "n": 23
+          },
+          {
+            "name": "Licenciatura",
+            "n": 13
+          },
+          {
+            "name": "Primaria (completa/incompleta)",
+            "n": 11
+          },
+          {
+            "name": "Ninguno",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 60
+          },
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 69
+          },
+          {
+            "name": "Empleado",
+            "n": 32
+          },
+          {
+            "name": "Emprendedor",
+            "n": 18
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 19
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 71
+          },
+          {
+            "name": "Artes manuales",
+            "n": 36
+          },
+          {
+            "name": "Organización",
+            "n": 31
+          },
+          {
+            "name": "Comunicación",
+            "n": 15
+          },
+          {
+            "name": "Idiomas",
+            "n": 22
+          },
+          {
+            "name": "No tiene",
+            "n": 12
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 11
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 84
+          },
+          {
+            "name": "Servicio",
+            "n": 21
+          },
+          {
+            "name": "Liderazgo",
+            "n": 22
+          },
+          {
+            "name": "Enseñanza",
+            "n": 17
+          },
+          {
+            "name": "Exhortación",
+            "n": 14
+          },
+          {
+            "name": "Misericordia",
+            "n": 19
+          },
+          {
+            "name": "Hospitalidad",
+            "n": 7
+          },
+          {
+            "name": "No tiene",
+            "n": 7
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 149
+          },
+          {
+            "name": "Miembro provisional",
+            "n": 30
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 19
+          }
+        ],
+        "teologia": [
+          {
+            "name": "Sí",
+            "n": 21
+          },
+          {
+            "name": "En proceso",
+            "n": 29
+          },
+          {
+            "name": "No",
+            "n": 143
+          },
+          {
+            "name": "No tiene",
+            "n": 5
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 89
+          },
+          {
+            "name": "Vigilias",
+            "n": 31
+          },
+          {
+            "name": "Misiones",
+            "n": 17
+          },
+          {
+            "name": "Oración",
+            "n": 33
+          },
+          {
+            "name": "Ayuno",
+            "n": 13
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 15
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 53
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 58
+          },
+          {
+            "name": "Acción de gracias",
+            "n": 45
+          },
+          {
+            "name": "Confraternización",
+            "n": 37
+          },
+          {
+            "name": "No tiene",
+            "n": 5
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 106
+          },
+          {
+            "name": "Mediano plazo",
+            "n": 75
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 17
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Voluntariado",
+            "n": 70
+          },
+          {
+            "name": "Asistencia a eventos",
+            "n": 49
+          },
+          {
+            "name": "Planificación",
+            "n": 70
+          },
+          {
+            "name": "No tiene",
+            "n": 9
+          }
+        ]
+      }
+    },
+    {
+      "name": "La Paz",
+      "n": 140,
+      "stats": {
+        "edad": [
+          {
+            "name": "11 - 14 años",
+            "n": 11
+          },
+          {
+            "name": "15 - 17 años",
+            "n": 20
+          },
+          {
+            "name": "18 - 24 años",
+            "n": 67
+          },
+          {
+            "name": "25 - 29 años",
+            "n": 31
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 11
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 67
+          },
+          {
+            "name": "Masculino",
+            "n": 73
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 35
+          },
+          {
+            "name": "Universitario (en proceso)",
+            "n": 59
+          },
+          {
+            "name": "Técnico medio/superior",
+            "n": 23
+          },
+          {
+            "name": "Licenciatura",
+            "n": 12
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 11
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 42
+          },
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 21
+          },
+          {
+            "name": "Empleado",
+            "n": 45
+          },
+          {
+            "name": "Emprendedor",
+            "n": 20
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 12
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 43
+          },
+          {
+            "name": "Artes manuales",
+            "n": 19
+          },
+          {
+            "name": "Organización",
+            "n": 26
+          },
+          {
+            "name": "Comunicación",
+            "n": 20
+          },
+          {
+            "name": "Tecnología",
+            "n": 11
+          },
+          {
+            "name": "No tiene",
+            "n": 11
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 10
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 23
+          },
+          {
+            "name": "Servicio",
+            "n": 38
+          },
+          {
+            "name": "Liderazgo",
+            "n": 30
+          },
+          {
+            "name": "Enseñanza",
+            "n": 11
+          },
+          {
+            "name": "Exhortación",
+            "n": 7
+          },
+          {
+            "name": "Misericordia",
+            "n": 13
+          },
+          {
+            "name": "Hospitalidad",
+            "n": 10
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 103
+          },
+          {
+            "name": "Miembro provisional",
+            "n": 22
+          },
+          {
+            "name": "Miembro nuevo",
+            "n": 10
+          },
+          {
+            "name": "No tiene",
+            "n": 5
+          }
+        ],
+        "teologia": [
+          {
+            "name": "En proceso",
+            "n": 21
+          },
+          {
+            "name": "No",
+            "n": 105
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 14
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 41
+          },
+          {
+            "name": "Vigilias",
+            "n": 27
+          },
+          {
+            "name": "Misiones",
+            "n": 19
+          },
+          {
+            "name": "Evangelismo",
+            "n": 16
+          },
+          {
+            "name": "Oración",
+            "n": 9
+          },
+          {
+            "name": "Ayuno",
+            "n": 19
+          },
+          {
+            "name": "No tiene",
+            "n": 9
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 51
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 37
+          },
+          {
+            "name": "Acción de gracias",
+            "n": 15
+          },
+          {
+            "name": "Confraternización",
+            "n": 29
+          },
+          {
+            "name": "No tiene",
+            "n": 8
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 69
+          },
+          {
+            "name": "Mediano plazo",
+            "n": 53
+          },
+          {
+            "name": "Largo plazo",
+            "n": 10
+          },
+          {
+            "name": "No tiene",
+            "n": 8
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Voluntariado",
+            "n": 36
+          },
+          {
+            "name": "Asistencia a eventos",
+            "n": 41
+          },
+          {
+            "name": "Planificación",
+            "n": 41
+          },
+          {
+            "name": "No tiene",
+            "n": 22
+          }
+        ]
+      }
+    },
+    {
+      "name": "Península",
+      "n": 48,
+      "stats": {
+        "edad": [
+          {
+            "name": "11 - 14 años",
+            "n": 13
+          },
+          {
+            "name": "15 - 17 años",
+            "n": 20
+          },
+          {
+            "name": "18 - 24 años",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 9
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 22
+          },
+          {
+            "name": "Masculino",
+            "n": 26
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 32
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 16
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 20
+          },
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 13
+          },
+          {
+            "name": "Empleado",
+            "n": 7
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 25
+          },
+          {
+            "name": "Artes manuales",
+            "n": 7
+          },
+          {
+            "name": "Comunicación",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 11
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 17
+          },
+          {
+            "name": "Servicio",
+            "n": 6
+          },
+          {
+            "name": "Liderazgo",
+            "n": 6
+          },
+          {
+            "name": "Enseñanza",
+            "n": 5
+          },
+          {
+            "name": "Exhortación",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 9
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 33
+          },
+          {
+            "name": "Miembro provisional",
+            "n": 7
+          },
+          {
+            "name": "Miembro nuevo",
+            "n": 8
+          }
+        ],
+        "teologia": [
+          {
+            "name": "En proceso",
+            "n": 8
+          },
+          {
+            "name": "No",
+            "n": 35
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 22
+          },
+          {
+            "name": "Vigilias",
+            "n": 6
+          },
+          {
+            "name": "Misiones",
+            "n": 9
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 11
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 10
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 18
+          },
+          {
+            "name": "Acción de gracias",
+            "n": 13
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 15
+          },
+          {
+            "name": "Mediano plazo",
+            "n": 24
+          },
+          {
+            "name": "Largo plazo",
+            "n": 9
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Asistencia a eventos",
+            "n": 22
+          },
+          {
+            "name": "Planificación",
+            "n": 13
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 13
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cochabamba",
+      "n": 27,
+      "stats": {
+        "edad": [
+          {
+            "name": "15 - 17 años",
+            "n": 5
+          },
+          {
+            "name": "18 - 24 años",
+            "n": 15
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 12
+          },
+          {
+            "name": "Masculino",
+            "n": 15
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 10
+          },
+          {
+            "name": "Universitario (en proceso)",
+            "n": 10
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 5
+          },
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 16
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 12
+          },
+          {
+            "name": "Tecnología",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 10
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 12
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 15
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 21
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "teologia": [
+          {
+            "name": "No",
+            "n": 15
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 12
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 13
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 14
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 13
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 5
+          },
+          {
+            "name": "Confraternización",
+            "n": 9
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 19
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Asistencia a eventos",
+            "n": 14
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 13
+          }
+        ]
+      }
+    },
+    {
+      "name": "Santa Cruz",
+      "n": 26,
+      "stats": {
+        "edad": [
+          {
+            "name": "18 - 24 años",
+            "n": 14
+          },
+          {
+            "name": "25 - 29 años",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 16
+          },
+          {
+            "name": "Masculino",
+            "n": 10
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Universitario (en proceso)",
+            "n": 16
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 10
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Desempleado",
+            "n": 7
+          },
+          {
+            "name": "Empleado",
+            "n": 11
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 8
+          },
+          {
+            "name": "Organización",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 12
+          }
+        ],
+        "dones": [
+          {
+            "name": "Servicio",
+            "n": 11
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 15
+          }
+        ],
+        "membresia": [],
+        "teologia": [
+          {
+            "name": "No",
+            "n": 18
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 10
+          },
+          {
+            "name": "Misiones",
+            "n": 5
+          },
+          {
+            "name": "Evangelismo",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "social": [
+          {
+            "name": "Ayuda social",
+            "n": 12
+          },
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 8
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 10
+          },
+          {
+            "name": "Mediano plazo",
+            "n": 11
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Voluntariado",
+            "n": 14
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 12
+          }
+        ]
+      }
+    },
+    {
+      "name": "Nor Yungas",
+      "n": 14,
+      "stats": {
+        "edad": [
+          {
+            "name": "11 - 14 años",
+            "n": 8
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 7
+          },
+          {
+            "name": "Masculino",
+            "n": 7
+          }
+        ],
+        "formacion": [
+          {
+            "name": "Primaria (completa/incompleta)",
+            "n": 8
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "trabajo": [],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 9
+          }
+        ],
+        "dones": [
+          {
+            "name": "Aún no lo descubrí",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "membresia": [
+          {
+            "name": "Miembro pleno",
+            "n": 9
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "teologia": [],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 9
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "social": [
+          {
+            "name": "Eventos sociales (actividades)",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 7
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Asistencia a eventos",
+            "n": 8
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sud Yungas",
+      "n": 14,
+      "stats": {
+        "edad": [],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 7
+          },
+          {
+            "name": "Masculino",
+            "n": 7
+          }
+        ],
+        "formacion": [],
+        "trabajo": [],
+        "talentos": [],
+        "dones": [],
+        "membresia": [],
+        "teologia": [],
+        "espiritual": [],
+        "social": [],
+        "servicio": [],
+        "administrativa": []
+      }
+    },
+    {
+      "name": "Frontera",
+      "n": 13,
+      "stats": {
+        "edad": [
+          {
+            "name": "18 - 24 años",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 7
+          }
+        ],
+        "genero": [],
+        "formacion": [
+          {
+            "name": "Secundaria/Bachillerato",
+            "n": 7
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "trabajo": [
+          {
+            "name": "Empleado",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 7
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "dones": [],
+        "membresia": [],
+        "teologia": [],
+        "espiritual": [
+          {
+            "name": "Estudio bíblico",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "social": [],
+        "servicio": [
+          {
+            "name": "Corto plazo",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Asistencia a eventos",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 8
+          }
+        ]
+      }
+    },
+    {
+      "name": "Asunta",
+      "n": 11,
+      "stats": {
+        "edad": [],
+        "genero": [],
+        "formacion": [],
+        "trabajo": [
+          {
+            "name": "Apoyo a negocio familiar",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "talentos": [],
+        "dones": [],
+        "membresia": [],
+        "teologia": [],
+        "espiritual": [],
+        "social": [
+          {
+            "name": "Confraternización",
+            "n": 6
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 5
+          }
+        ],
+        "servicio": [
+          {
+            "name": "Mediano plazo",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "administrativa": [
+          {
+            "name": "Planificación",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ]
+      }
+    },
+    {
+      "name": "Altiplano Sud",
+      "n": 11,
+      "stats": {
+        "edad": [],
+        "genero": [
+          {
+            "name": "Femenino",
+            "n": 6
+          },
+          {
+            "name": "Masculino",
+            "n": 5
+          }
+        ],
+        "formacion": [],
+        "trabajo": [
+          {
+            "name": "No tiene",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "talentos": [
+          {
+            "name": "Música/Canto",
+            "n": 5
+          },
+          {
+            "name": "Otras respuestas agrupadas",
+            "n": 6
+          }
+        ],
+        "dones": [],
+        "membresia": [],
+        "teologia": [],
+        "espiritual": [],
+        "social": [],
+        "servicio": [],
+        "administrativa": []
+      }
+    },
+    {
+      "name": "Alto Beni",
+      "n": 8,
+      "stats": null
+    },
+    {
+      "name": "Lago Norte",
+      "n": 5,
+      "stats": null
+    },
+    {
+      "name": "Pacajes",
+      "n": 2,
+      "stats": null
+    },
+    {
+      "name": "Camacho",
+      "n": 2,
+      "stats": null
+    },
+    {
+      "name": "Sin distrito",
+      "n": 1,
+      "stats": null
+    }
+  ]
+}

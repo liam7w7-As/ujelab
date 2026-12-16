@@ -1,0 +1,2041 @@
+.church-page {
+  color: #1a3656;
+  background: #f6f8fc;
+}
+.church-page .wrap {
+  max-width: 1290px;
+  width: calc(100% - 64px);
+}
+.church-hero {
+  background:
+    radial-gradient(ellipse at 95% 105%, #234e80, transparent 64%), #0b2b53;
+  color: white;
+  padding: 52px 0;
+  position: relative;
+  overflow: hidden;
+}
+.church-hero:after {
+  content: "";
+  position: absolute;
+  right: 2%;
+  top: -250px;
+  width: 760px;
+  height: 760px;
+  border: 1px solid #ffffff0c;
+  box-shadow:
+    0 0 0 60px #ffffff03,
+    0 0 0 125px #ffffff02;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.church-hero-grid {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.church-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #a38545;
+}
+.church-hero .church-eyebrow {
+  color: #e3c27d;
+}
+.church-eyebrow > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.church-hero h1 {
+  font:
+    800 clamp(32px, 3.5vw, 48px)/1.16 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.05em;
+  margin: 22px 0 19px;
+}
+.church-hero h1 em {
+  font-style: normal;
+  color: #efca7c;
+}
+.church-hero p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: #aebfd7;
+  max-width: 520px;
+  margin: 0;
+}
+.church-hero-grid > div:first-child > a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 25px;
+  font-size: 11px;
+  font-weight: 750;
+  color: #dfc690;
+  width: max-content;
+}
+.church-hero-summary {
+  border: 1px solid #ffffff19;
+  background: #ffffff06;
+  border-radius: 16px;
+  padding: 26px 28px;
+  position: relative;
+}
+.church-hero-summary > span:nth-of-type(2) {
+  color: #99b2d0;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  font-weight: 650;
+}
+.church-hero-icon {
+  position: absolute;
+  right: 27px;
+  top: 26px;
+  color: #d6b778;
+}
+.church-hero-summary > div:nth-of-type(1) {
+  margin-top: 19px;
+}
+.church-hero-summary strong {
+  font:
+    800 50px/1.1 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.055em;
+  color: white;
+}
+.church-hero-summary p {
+  font-size: 11px;
+  margin-top: 5px;
+  color: #c0cde0;
+}
+.church-hero-foot {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 18px;
+  margin-top: 20px;
+  border-top: 1px solid #ffffff13;
+  font-size: 9px;
+  color: #829ebf;
+}
+.church-hero-foot i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #839cbb;
+}
+.church-workspace {
+  padding: 40px 0 55px;
+}
+.church-workspace-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 27px;
+}
+.church-workspace-heading h2 {
+  font:
+    800 24px/1.25 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.04em;
+  margin: 11px 0 10px;
+}
+.church-workspace-heading p {
+  font-size: 11px;
+  color: #8a9ab0;
+  margin: 0;
+  line-height: 1.7;
+}
+.church-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.church-heading-actions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  background: white;
+  border: 1px solid #dfe6ef;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #597697;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.church-filters {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 15px 19px;
+  background: white;
+  border: 1px solid #e1e7f0;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 20px #224c7a03;
+}
+.church-search {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 1;
+  min-width: 180px;
+  color: #8fa2bb;
+}
+.church-search > input {
+  width: 100%;
+  min-height: 39px;
+  font-size: 11px;
+  color: #4d6a8c;
+  outline: none;
+}
+.church-search input::placeholder {
+  color: #a4afc0;
+}
+.church-filters > label:not(.church-search) {
+  border-left: 1px solid #e8edf4;
+  padding-left: 18px;
+  min-width: 145px;
+  max-width: 195px;
+}
+.church-filters > label > span {
+  display: block;
+  font-size: 8px;
+  font-weight: 750;
+  color: #9aa8b9;
+  margin-bottom: 6px;
+}
+.church-filters select {
+  width: 100%;
+  font-size: 10px;
+  color: #4c6b90;
+  padding: 1px 20px 1px 0;
+  min-height: 22px;
+}
+.church-active-filters {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #94a6bd;
+  font-size: 10px;
+  margin: -10px 0 20px;
+}
+.church-active-filters > button {
+  margin-left: 7px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #5478a4;
+  text-decoration: underline;
+  font-size: 10px;
+}
+.church-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.85fr) minmax(0, 1.55fr);
+  gap: 24px;
+  align-items: start;
+}
+.church-list-panel {
+  background: white;
+  border: 1px solid #e1e7f0;
+  border-radius: 13px;
+  overflow: hidden;
+  min-width: 0;
+}
+.church-list-tabs {
+  display: flex;
+  background: #fcfdff;
+  border-bottom: 1px solid #e7edf5;
+  padding: 0 17px;
+  gap: 16px;
+}
+.church-list-tabs button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 18px 0;
+  font-size: 10px;
+  color: #a1adbd;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.church-list-tabs button[aria-pressed="true"] {
+  color: #315e96;
+  font-weight: 750;
+}
+.church-list-tabs button[aria-pressed="true"]:after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #d6ad5a;
+}
+.church-list-tabs button > span {
+  display: block;
+  padding: 3px 5px;
+  background: #eef3fa;
+  color: #668bb5;
+  font-size: 8px;
+  border-radius: 4px;
+}
+.church-list-intro {
+  padding: 22px 22px 18px;
+  border-bottom: 1px solid #edf1f6;
+}
+.church-list-intro strong {
+  font-size: 11px;
+  color: #405f84;
+  font-weight: 750;
+  display: block;
+}
+.church-list-intro > span {
+  font-size: 9px;
+  color: #90a1b7;
+  display: block;
+  margin-top: 7px;
+}
+.church-list-intro > p {
+  font-size: 10px;
+  color: #9ba8ba;
+  line-height: 1.7;
+  margin: 12px 0 0;
+}
+.church-result-list {
+  max-height: 610px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #d4e0ee transparent;
+  overscroll-behavior: contain;
+}
+.church-reference-card {
+  padding: 21px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border-bottom: 1px solid #edf1f6;
+  position: relative;
+}
+.church-reference-card:last-child {
+  border-bottom: 0;
+}
+.church-card-symbol {
+  width: 35px;
+  height: 35px;
+  flex: none;
+  border-radius: 10px;
+  background: #f1f4f9;
+  color: #7f9bbd;
+  display: grid;
+  place-items: center;
+}
+.church-reference-card > div {
+  min-width: 0;
+}
+.church-card-kicker {
+  font-size: 7px;
+  letter-spacing: 0.07em;
+  color: #9faebf;
+  font-weight: 700;
+  line-height: 1.65;
+  display: block;
+}
+.church-reference-card h3 {
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 7px 0 8px;
+  color: #405e82;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.church-card-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  color: #b39860;
+}
+.church-reference-card button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  font-weight: 750;
+  color: #6687af;
+  margin-top: 15px;
+  text-align: left;
+}
+.church-reference-card.is-published {
+  padding-right: 40px;
+}
+.church-reference-card.is-published .church-card-symbol {
+  color: #4b80ad;
+  background: #eaf2fb;
+}
+.church-reference-card.is-published > div > p {
+  font-size: 11px;
+  color: #92a1b6;
+  line-height: 1.7;
+  margin: 0;
+}
+.church-card-location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.church-card-check {
+  position: absolute;
+  right: 17px;
+  top: 22px;
+  color: #719c88;
+}
+.church-empty {
+  padding: 38px 28px 35px;
+  text-align: center;
+  color: #9aacbf;
+}
+.church-empty > svg {
+  color: #b7c7da;
+}
+.church-empty h3 {
+  font:
+    750 15px/1.5 Manrope,
+    DM,
+    sans-serif;
+  color: #617fa0;
+  margin: 17px 0 10px;
+}
+.church-empty p {
+  font-size: 11px;
+  line-height: 1.9;
+  margin: 0;
+}
+.church-empty button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid #dce6f1;
+  background: #f4f8fd;
+  color: #6286af;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 650;
+  margin-top: 20px;
+}
+.church-show-more {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 17px 22px;
+  border-top: 1px solid #e6edf5;
+  background: #fafcff;
+  color: #4f74a4;
+  font-size: 10px;
+  font-weight: 700;
+}
+.church-show-more > span {
+  font-size: 9px;
+  color: #a1adbf;
+  font-weight: 450;
+}
+.church-map-column {
+  position: sticky;
+  top: 109px;
+  min-width: 0;
+}
+.church-map-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2px 13px;
+  color: #7d97b6;
+  font-size: 9px;
+}
+.church-map-title > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  font-weight: 750;
+  color: #527ba7;
+}
+.church-map-status-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #c69f51;
+}
+.church-map-shell {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #cfdeef;
+  background: #eaf1f8;
+  border-radius: 13px;
+  overflow: hidden;
+  height: 560px;
+}
+.church-geography {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(ellipse at 45% 55%, #fafcff, #e8f0f9);
+  font:
+    11px DM,
+    Arial,
+    sans-serif;
+}
+.church-map-shell .leaflet-container {
+  background-color: #edf3fa;
+  font:
+    11px DM,
+    Arial,
+    sans-serif;
+}
+.church-map-shell .leaflet-control-attribution {
+  font-size: 8px;
+  background: #ffffffdc;
+  padding: 3px 6px;
+  color: #688bad;
+}
+.church-map-shell .leaflet-control-attribution a {
+  color: #678bb1;
+}
+.church-map-shell .leaflet-control-zoom {
+  box-shadow: 0 2px 10px #284f7d10;
+  border: 1px solid #d5e0ed;
+  overflow: hidden;
+  border-radius: 7px;
+}
+.church-map-shell .leaflet-control-zoom a {
+  background: white;
+  color: #4b739d;
+  font-size: 20px;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+}
+.church-map-tooltip {
+  font:
+    11px DM,
+    Arial,
+    sans-serif;
+  color: #4c7198;
+  border: 1px solid #d3e1f0;
+  box-shadow: 0 4px 15px #12345b12;
+}
+.church-map-controls {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  z-index: 1000;
+  display: flex;
+  gap: 6px;
+}
+.church-map-controls > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #cddceb;
+  border-radius: 7px;
+  background: #fffffff5;
+  padding: 8px 10px;
+  font-size: 9px;
+  font-weight: 650;
+  color: #5c7c9f;
+  box-shadow: 0 3px 10px #25497907;
+}
+.church-map-controls > button[aria-pressed="true"] {
+  color: #1d548d;
+  background: #e4edf9;
+}
+.church-map-waiting {
+  position: absolute;
+  bottom: 43px;
+  left: 61px;
+  right: 22px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 1px solid #d5e1ef;
+  background: #fffffff2;
+  border-radius: 10px;
+  z-index: 800;
+  padding: 17px 19px;
+  box-shadow: 0 8px 30px #2349760a;
+}
+.church-map-pin {
+  color: #b69555;
+  background: #fbf6e9;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+}
+.church-map-waiting strong {
+  font-size: 11px;
+  color: #55799d;
+  font-weight: 750;
+}
+.church-map-waiting p {
+  font-size: 10px;
+  color: #8da1b9;
+  line-height: 1.75;
+  margin: 6px 0 0;
+}
+.church-map-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 11px;
+  color: #7296bc;
+  background: #eef4fa;
+  z-index: 10;
+}
+.church-map-legend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 2px;
+  font-size: 8px;
+  color: #9baac0;
+  line-height: 1.7;
+}
+.church-map-legend > span:first-child {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: #7392b7;
+}
+.church-map-legend i {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d7af5d;
+}
+.church-complete-card {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  border: 1px solid #e2e8f1;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 5px;
+}
+.church-complete-card > svg {
+  color: #b89b5e;
+  flex: none;
+}
+.church-complete-card strong {
+  font-size: 11px;
+  font-weight: 750;
+  color: #567597;
+}
+.church-complete-card p {
+  font-size: 10px;
+  color: #9baac0;
+  line-height: 1.7;
+  margin: 5px 0 0;
+}
+.church-complete-card > a {
+  margin-left: auto;
+  color: #7192b5;
+  padding: 7px;
+  flex: none;
+}
+.church-detail-dialog {
+  width: min(560px, calc(100vw - 30px));
+  border-radius: 17px;
+  max-height: calc(100svh - 36px);
+  background: white;
+  padding: 0;
+  color: #45688d;
+  border: 1px solid #dfe7f1;
+}
+.church-detail-dialog::backdrop {
+  background: #102c4f82;
+  backdrop-filter: blur(4px);
+}
+.church-detail-dialog > header {
+  background: #f4f7fc;
+  position: relative;
+  padding: 31px 32px 28px;
+  border-bottom: 1px solid #e2eaf3;
+}
+.church-detail-dialog > header > button {
+  position: absolute;
+  right: 22px;
+  top: 24px;
+  color: #93a8c0;
+  padding: 6px;
+}
+.church-detail-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #6488b2;
+  background: #e5edf8;
+  margin-bottom: 23px;
+}
+.church-detail-dialog h2 {
+  font:
+    800 22px/1.45 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.025em;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.church-detail-dialog > header > p {
+  font-size: 11px;
+  color: #8ca0b9;
+  margin: 0;
+}
+.church-detail-body {
+  padding: 25px 32px;
+}
+.church-detail-verified {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #669b82;
+  background: #eef7f2;
+  border: 1px solid #deeee4;
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 10px;
+  font-weight: 650;
+}
+.church-detail-verified > span {
+  font-size: 9px;
+  font-weight: 450;
+  color: #8fb2a0;
+  margin-left: auto;
+}
+.church-detail-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 27px 0;
+}
+.church-detail-facts dt {
+  font-size: 10px;
+  color: #8ea4be;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+.church-detail-facts dd {
+  font-size: 12px;
+  color: #587b9f;
+  line-height: 1.8;
+  margin: 0 0 0 23px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.church-detail-description {
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: pre-line;
+  color: #8299b4;
+  margin: 0 0 25px;
+}
+.church-detail-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.church-detail-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #173f70;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 13px 17px;
+  border-radius: 8px;
+}
+.church-detail-actions a:last-child {
+  background: white;
+  border: 1px solid #dae5f2;
+  color: #6c8aaf;
+  font-size: 11px;
+}
+.church-detail-help {
+  font-size: 10px;
+  color: #a1afc1;
+  line-height: 1.8;
+  border-top: 1px solid #edf1f7;
+  margin: 25px 0 0;
+  padding-top: 20px;
+}
+.church-detail-help a {
+  color: #6e90b5;
+  text-decoration: underline;
+}
+.church-reference-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  background: #fdf8ec;
+  border: 1px solid #f0e4c9;
+  color: #b49961;
+  padding: 17px;
+  border-radius: 9px;
+}
+.church-reference-note > svg {
+  flex: none;
+}
+.church-reference-note strong {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.church-reference-note p {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #b6a582;
+  margin: 8px 0 0;
+}
+.church-reference-census {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #638bb7;
+  font-size: 11px;
+  font-weight: 700;
+}
+.church-share-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 17px;
+  background: #edf3fc;
+  border: 1px solid #dbe7f5;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #7092b9;
+  margin-bottom: 15px;
+}
+.church-share-field input {
+  background: white;
+  border: 1px solid #dae6f4;
+  padding: 9px 10px;
+  border-radius: 6px;
+  min-width: 0;
+  width: 100%;
+  font-size: 11px;
+}
+.church-unavailable {
+  position: fixed;
+  z-index: 20;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 30px);
+  background: white;
+  border: 1px solid #d5e2f1;
+  padding: 15px 18px;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px #173b641c;
+  font-size: 12px;
+  color: #819ab7;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.church-demo-banner {
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 10px;
+  background: #fff8e9;
+  border-bottom: 1px solid #eedeb9;
+  color: #a88b4c;
+  line-height: 1.8;
+}
+.church-demo-banner a {
+  font-weight: 750;
+  text-decoration: underline;
+  margin-left: 8px;
+}
+.church-map-shell.is-compact {
+  height: 300px;
+}
+.church-map-hint {
+  position: absolute;
+  bottom: 36px;
+  left: 52px;
+  right: 10px;
+  z-index: 900;
+  font-size: 8px;
+  color: #7996b7;
+  border: 1px solid #d9e5f2;
+  background: #fffffff0;
+  border-radius: 6px;
+  padding: 9px 11px;
+  line-height: 1.6;
+  pointer-events: none;
+}
+.church-tile-error {
+  position: absolute;
+  z-index: 1001;
+  top: 57px;
+  left: 15px;
+  right: 15px;
+  padding: 9px 12px;
+  color: #9c855d;
+  font-size: 9px;
+  background: #fff9ec;
+  border: 1px solid #f0e4c8;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  line-height: 1.6;
+}
+.community-map-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  color: #6085b1;
+  font-size: 12px;
+  font-weight: 700;
+}
+.church-admin {
+  margin-top: -2px;
+}
+.church-admin-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 28px;
+  background: #edf3fb;
+  border: 1px solid #dfe9f6;
+  border-radius: 13px;
+  margin-bottom: 23px;
+}
+.church-admin-top h2 {
+  font:
+    800 21px/1.25 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.04em;
+  margin: 0 0 10px;
+  color: #2b527f;
+}
+.church-admin-top p {
+  font-size: 11px;
+  color: #87a0bf;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 460px;
+}
+.church-admin-top > a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #527dae;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.church-admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 23px;
+}
+.church-admin-stats article {
+  background: white;
+  border: 1px solid #e1e8f1;
+  border-radius: 11px;
+  padding: 20px 22px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 15px;
+}
+.church-admin-stats article > svg {
+  color: #88a3c4;
+  grid-column: 2;
+  grid-row: 1;
+}
+.church-admin-stats strong {
+  font:
+    800 30px/1 Manrope,
+    DM,
+    sans-serif;
+  color: #31567f;
+  grid-column: 1;
+  grid-row: 1;
+}
+.church-admin-stats span {
+  grid-column: 1/-1;
+  font-size: 10px;
+  color: #93a5bb;
+}
+.church-admin-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 19px;
+  background: #fbf8ef;
+  border: 1px solid #eee4ce;
+  border-radius: 9px;
+  margin-bottom: 24px;
+  color: #b69a60;
+}
+.church-admin-intro > svg {
+  flex: none;
+}
+.church-admin-intro p {
+  font-size: 10px;
+  line-height: 1.85;
+  color: #a99b7d;
+  margin: 0;
+}
+.church-admin-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+.church-admin-actions > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.church-admin-tabs {
+  display: flex;
+  gap: 8px;
+  background: #eaf0f8;
+  padding: 4px;
+  border-radius: 8px;
+}
+.church-admin-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 650;
+  color: #8fa2bb;
+  padding: 10px 12px;
+  white-space: nowrap;
+  border-radius: 6px;
+}
+.church-admin-tabs button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 6px #3457780b;
+  color: #4c73a0;
+}
+.church-admin-tabs button > span {
+  font-size: 8px;
+  background: #edf3fb;
+  border-radius: 4px;
+  padding: 2px 4px;
+  color: #7898bd;
+}
+.church-export {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 9px;
+  font-weight: 650;
+  color: #7894b5;
+}
+.church-export:disabled {
+  opacity: 0.45;
+}
+.church-admin-references {
+  border: 1px solid #e1e8f1;
+  border-radius: 12px;
+  background: white;
+  overflow: hidden;
+}
+.church-admin-references > article {
+  padding: 19px 22px;
+  border-bottom: 1px solid #edf1f7;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+}
+.church-admin-references > article:last-child {
+  border: 0;
+}
+.church-admin-references > article > div {
+  min-width: 0;
+}
+.church-admin-references > article > div > span {
+  font-size: 8px;
+  color: #a1afc1;
+  font-weight: 650;
+}
+.church-admin-references h3 {
+  font-size: 11px;
+  color: #58769a;
+  font-weight: 650;
+  line-height: 1.7;
+  margin: 5px 0 7px;
+  overflow-wrap: anywhere;
+}
+.church-admin-references small {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 8px;
+  color: #b29a6c;
+}
+.church-admin-references > article > button {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #7c9ec3;
+  border: 1px solid #e1eaf4;
+  border-radius: 7px;
+  padding: 8px 10px;
+  flex: none;
+}
+.church-admin-records {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.church-admin-records > article {
+  border: 1px solid #e1e8f1;
+  background: white;
+  border-radius: 12px;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.church-admin-record-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+.church-admin-records h3 {
+  font:
+    750 16px/1.55 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: #42638a;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+.church-admin-records p {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #96a7bd;
+  margin: 0 0 17px;
+}
+.church-admin-record-district {
+  font-size: 8px;
+  color: #a1b1c5;
+  letter-spacing: 0.03em;
+}
+.church-admin-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  color: #b59d71;
+  margin: 4px 0 22px;
+}
+.church-admin-location.is-verified {
+  color: #7aa68e;
+}
+.church-admin-records article > button {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 14px 0 0;
+  border-top: 1px solid #edf2f8;
+  font-size: 10px;
+  color: #6e8eb5;
+  font-weight: 650;
+}
+.church-admin-records article > button > svg:last-child {
+  margin-left: auto;
+}
+.status-published {
+  color: #648d76;
+  background: #edf6ef;
+}
+.church-admin-more {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  border: 1px solid #e1e8f1;
+  border-top: 0;
+  background: #fcfdff;
+  color: #6689b1;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 17px 21px;
+  border-radius: 0 0 9px 9px;
+  margin-top: -2px;
+}
+.church-admin-more > span {
+  font-size: 9px;
+  color: #a2b1c4;
+  font-weight: 450;
+}
+.church-setup code {
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+.church-setup button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6085b0;
+  padding: 12px 0 0;
+  font-size: 10px;
+  font-weight: 700;
+}
+.church-editor {
+  width: min(1060px, calc(100vw - 32px));
+  max-height: calc(100svh - 40px);
+  padding: 0;
+  border: 1px solid #dce6f2;
+  border-radius: 17px;
+  color: #4e7098;
+  background: white;
+}
+.church-editor::backdrop {
+  background: #0b244782;
+  backdrop-filter: blur(5px);
+}
+.church-editor-heading {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 27px 30px 24px;
+  border-bottom: 1px solid #e7edf5;
+  background: #fafcff;
+}
+.church-editor-heading .admin-kicker {
+  margin-bottom: 10px;
+}
+.church-editor-heading h2 {
+  font:
+    800 23px/1.3 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.04em;
+  color: #3b6089;
+  margin: 0 0 10px;
+}
+.church-editor-heading p {
+  font-size: 10px;
+  color: #94a7bf;
+  line-height: 1.8;
+  margin: 0;
+}
+.church-editor-heading > button {
+  margin-left: auto;
+  padding: 7px;
+  color: #99acc5;
+  flex: none;
+}
+.church-editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 32px;
+  padding: 28px 30px 30px;
+  align-items: start;
+}
+.church-editor-fields,
+.church-editor-location {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  min-width: 0;
+}
+.church-editor-location {
+  position: sticky;
+  top: 20px;
+}
+.church-editor h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  font-weight: 750;
+  color: #6183aa;
+  margin: 6px 0 5px;
+}
+.church-editor h3:not(:first-child) {
+  border-top: 1px solid #edf2f8;
+  padding-top: 25px;
+  margin-top: 4px;
+}
+.church-editor h3 > span {
+  font-size: 8px;
+  color: #b9a274;
+  background: #faf5e9;
+  border-radius: 4px;
+  padding: 5px;
+}
+.church-editor .account-field {
+  font-size: 10px;
+  color: #8097b3;
+}
+.church-editor .account-field :is(input, select, textarea) {
+  font-size: 11px;
+  border-color: #dfe7f2;
+  color: #58789e;
+  background: #fcfdff;
+  min-height: 42px;
+  padding: 10px 12px;
+}
+.church-editor .account-field textarea {
+  min-height: 75px;
+}
+.church-editor .admin-form-grid {
+  gap: 13px;
+}
+.church-field-help {
+  font-size: 9px;
+  color: #a2b1c4;
+  line-height: 1.85;
+  margin: 0;
+  display: block;
+}
+.church-coordinate-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #a48d5f;
+  padding: 14px 16px;
+  background: #fbf8ef;
+  border: 1px solid #efe5d0;
+  border-radius: 8px;
+}
+.church-coordinate-note > svg {
+  flex: none;
+}
+.church-coordinate-note p {
+  font-size: 9px;
+  line-height: 1.9;
+  color: #ad9e80;
+  margin: 0;
+}
+.church-extract {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  border: 1px solid #dce7f4;
+  border-radius: 7px;
+  color: #6c90ba;
+  padding: 9px 12px;
+  font-size: 9px;
+  font-weight: 650;
+  margin-top: -6px;
+}
+.church-extract:disabled {
+  opacity: 0.45;
+}
+.church-link-notice {
+  font-size: 9px;
+  color: #9eaec3;
+  line-height: 1.9;
+  margin: -5px 0 0;
+  padding: 0 2px;
+}
+.church-check-map {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #6e94bf;
+  font-size: 9px;
+  font-weight: 650;
+  align-self: flex-end;
+}
+.church-verify-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 17px 16px;
+  background: #eff7f2;
+  border: 1px solid #dcece2;
+  border-radius: 9px;
+  color: #739b85;
+  font-size: 10px;
+  line-height: 1.65;
+  font-weight: 650;
+}
+.church-verify-check input {
+  width: 15px;
+  height: 15px;
+  margin: 2px 0 0;
+  flex: none;
+  accent-color: #52876c;
+}
+.church-verify-check > svg {
+  flex: none;
+}
+.church-verify-check small {
+  display: block;
+  color: #99b3a5;
+  font-size: 8px;
+  font-weight: 450;
+  margin-top: 6px;
+  line-height: 1.75;
+}
+.church-verify-check.is-disabled {
+  background: #f5f7fa;
+  border-color: #e4eaf1;
+  color: #a1b0c2;
+}
+.church-verify-check.is-disabled small {
+  color: #adbacb;
+}
+.church-ref-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e1e9f3;
+  border-radius: 7px;
+  padding: 0 10px;
+  color: #9eb0c6;
+  min-height: 38px;
+}
+.church-ref-search input {
+  font-size: 10px;
+  min-height: 36px;
+  width: 100%;
+  min-width: 0;
+  outline: none;
+}
+.church-ref-search input::placeholder {
+  color: #b0bfd0;
+}
+.church-reference-picker {
+  max-height: 180px;
+  overflow: auto;
+  border: 1px solid #e3eaf4;
+  border-radius: 8px;
+  scrollbar-width: thin;
+}
+.church-reference-picker > label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 10px 12px;
+  font-size: 9px;
+  color: #91a7c1;
+  line-height: 1.8;
+  border-bottom: 1px solid #eef3f8;
+}
+.church-reference-picker > label:last-child {
+  border: 0;
+}
+.church-reference-picker input {
+  margin: 3px 0 0;
+  width: 13px;
+  height: 13px;
+  accent-color: #477bb0;
+  flex: none;
+}
+.church-reference-picker > p {
+  padding: 12px;
+  font-size: 9px;
+  color: #b0bdd0;
+}
+.church-editor-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 19px 30px;
+  border-top: 1px solid #e3eaf4;
+  background: #fafcff;
+}
+.church-editor-footer > p {
+  font-size: 9px;
+  color: #9cacc1;
+  margin: 0;
+  line-height: 1.7;
+  max-width: 450px;
+}
+.church-editor-footer > div:last-child {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: auto;
+}
+.church-editor-footer > div:last-child > button:first-child {
+  font-size: 11px;
+  color: #92a6c0;
+  padding: 8px;
+}
+.church-editor-footer > .account-message {
+  width: 100%;
+  margin: 0;
+}
+@media (max-width: 1100px) {
+  .church-admin-records {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .church-admin-actions {
+    flex-wrap: wrap;
+  }
+  .church-editor-grid {
+    gap: 25px;
+    padding: 25px;
+  }
+  .church-editor-heading {
+    padding: 26px;
+  }
+  .church-editor-footer {
+    padding: 18px 25px;
+  }
+}
+@media (max-width: 800px) {
+  .church-editor-grid {
+    grid-template-columns: 1fr;
+  }
+  .church-editor-location {
+    position: static;
+  }
+  .church-editor {
+    width: min(570px, calc(100vw - 28px));
+  }
+  .church-editor h3 {
+    font-size: 12px;
+  }
+  .church-editor .account-field {
+    font-size: 11px;
+  }
+  .church-editor .account-field :is(input, select, textarea) {
+    font-size: 12px;
+  }
+  .church-field-help,
+  .church-coordinate-note p,
+  .church-link-notice {
+    font-size: 10px;
+  }
+  .church-reference-picker > label {
+    font-size: 10px;
+  }
+  .church-verify-check {
+    font-size: 11px;
+  }
+  .church-verify-check small {
+    font-size: 9px;
+  }
+  .church-editor-footer > p {
+    max-width: none;
+    width: 100%;
+    font-size: 9px;
+  }
+  .church-admin-top {
+    padding: 23px;
+  }
+  .church-admin-stats article {
+    padding: 19px 16px;
+  }
+  .church-admin-actions .admin-primary {
+    min-height: 36px;
+  }
+}
+@media (max-width: 450px) {
+  .church-admin-top {
+    display: block;
+    padding: 23px 20px;
+  }
+  .church-admin-top h2 {
+    font-size: 21px;
+  }
+  .church-admin-top > a {
+    margin-top: 16px;
+    font-size: 10px;
+  }
+  .church-admin-stats {
+    gap: 9px;
+  }
+  .church-admin-stats article {
+    padding: 17px 12px;
+    gap: 9px;
+  }
+  .church-admin-stats article > svg {
+    display: none;
+  }
+  .church-admin-stats strong {
+    font-size: 25px;
+  }
+  .church-admin-stats span {
+    font-size: 8px;
+    line-height: 1.7;
+  }
+  .church-admin-intro {
+    padding: 15px;
+    gap: 9px;
+  }
+  .church-admin-intro p {
+    font-size: 9px;
+  }
+  .church-admin-actions {
+    gap: 17px;
+  }
+  .church-admin-actions > div:last-child {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .church-admin-tabs {
+    gap: 7px;
+  }
+  .church-admin-tabs button {
+    font-size: 10px;
+    padding: 9px 12px;
+  }
+  .church-admin-references > article {
+    padding: 18px 16px;
+    flex-wrap: wrap;
+    gap: 11px;
+  }
+  .church-admin-references > article > .church-card-symbol {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+  .church-admin-references > article > div {
+    width: calc(100% - 45px);
+  }
+  .church-admin-references > article > button {
+    margin-left: 41px;
+    font-size: 9px;
+  }
+  .church-admin-references h3 {
+    font-size: 11px;
+  }
+  .church-admin-records {
+    grid-template-columns: 1fr;
+  }
+  .church-editor-heading {
+    padding: 24px 21px 20px;
+    gap: 12px;
+  }
+  .church-editor-heading h2 {
+    font-size: 21px;
+  }
+  .church-editor-grid {
+    padding: 23px 21px;
+    gap: 28px;
+  }
+  .church-editor .admin-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .church-editor-footer {
+    padding: 17px 21px;
+    gap: 13px;
+  }
+  .church-editor-footer > div:last-child {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .church-editor-footer .admin-primary {
+    min-height: 41px;
+  }
+  .church-editor .account-field > span {
+    font-size: 10px;
+  }
+  .church-editor .account-field small {
+    font-size: 8px;
+  }
+  .church-publication > span {
+    font-size: 11px !important;
+  }
+}
+@media (max-width: 1100px) {
+  .church-hero-grid {
+    gap: 38px;
+  }
+  .church-hero-summary {
+    padding: 25px;
+  }
+  .church-filters {
+    gap: 13px;
+  }
+  .church-filters > label:not(.church-search) {
+    min-width: 125px;
+    padding-left: 13px;
+    max-width: 160px;
+  }
+  .church-search {
+    min-width: 160px;
+  }
+  .church-layout {
+    grid-template-columns: 335px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .church-map-shell {
+    height: 550px;
+  }
+  .church-list-tabs {
+    gap: 12px;
+    padding: 0 15px;
+  }
+  .church-list-tabs button {
+    font-size: 9px;
+    gap: 5px;
+  }
+  .church-map-waiting {
+    left: 54px;
+    right: 14px;
+    padding: 14px;
+  }
+  .church-map-waiting p {
+    font-size: 9px;
+  }
+  .church-page .wrap {
+    width: calc(100% - 44px);
+  }
+}
+@media (max-width: 850px) {
+  .church-hero {
+    padding: 38px 0;
+  }
+  .church-hero-grid {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 25px;
+  }
+  .church-hero h1 {
+    font-size: 33px;
+  }
+  .church-hero p {
+    font-size: 12px;
+  }
+  .church-hero-summary > span:nth-of-type(2) {
+    font-size: 7px;
+    max-width: 130px;
+    display: block;
+    line-height: 1.8;
+  }
+  .church-hero-icon {
+    right: 18px;
+    top: 24px;
+  }
+  .church-hero-icon > svg {
+    width: 25px;
+  }
+  .church-hero-foot {
+    gap: 7px;
+    font-size: 8px;
+    flex-wrap: wrap;
+  }
+  .church-workspace {
+    padding-top: 30px;
+  }
+  .church-workspace-heading h2 {
+    font-size: 21px;
+  }
+  .church-filters {
+    flex-wrap: wrap;
+    padding: 14px 17px;
+  }
+  .church-search {
+    flex: 1 0 100%;
+    border-bottom: 1px solid #e8edf4;
+    padding-bottom: 9px;
+  }
+  .church-filters > label:not(.church-search) {
+    flex: 1;
+    max-width: none;
+    min-width: 130px;
+  }
+  .church-filters > label:nth-child(2) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .church-layout {
+    grid-template-columns: minmax(275px, 0.9fr) minmax(0, 1fr);
+    gap: 15px;
+  }
+  .church-page .wrap {
+    width: calc(100% - 36px);
+  }
+  .church-heading-actions button {
+    padding: 9px;
+  }
+  .church-heading-actions button > span {
+    display: none;
+  }
+  .church-reference-card {
+    padding: 18px 16px;
+    gap: 10px;
+  }
+  .church-list-intro {
+    padding: 20px 17px;
+  }
+  .church-map-waiting {
+    left: 48px;
+    right: 10px;
+    bottom: 43px;
+    gap: 8px;
+    padding: 13px;
+  }
+  .church-map-pin {
+    width: 27px;
+    height: 27px;
+  }
+  .church-map-pin > svg {
+    width: 17px;
+  }
+  .church-map-waiting strong {
+    font-size: 10px;
+  }
+  .church-map-legend {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .church-complete-card {
+    padding: 16px 14px;
+    gap: 8px;
+  }
+  .church-complete-card p {
+    font-size: 9px;
+  }
+  .church-map-title {
+    font-size: 8px;
+  }
+}
+@media (max-width: 650px) {
+  .church-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .church-hero {
+    padding: 34px 0 30px;
+  }
+  .church-hero h1 {
+    font-size: 35px;
+    margin: 20px 0 17px;
+  }
+  .church-hero p {
+    font-size: 12px;
+    max-width: 390px;
+  }
+  .church-hero-grid > div:first-child > a {
+    margin-top: 21px;
+  }
+  .church-hero-summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 20px;
+    padding: 20px 22px;
+    margin-top: 4px;
+  }
+  .church-hero-summary > span:nth-of-type(2) {
+    max-width: none;
+    font-size: 7px;
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .church-hero-icon {
+    display: none;
+  }
+  .church-hero-summary > div:nth-of-type(1) {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 9px;
+    grid-column: 1;
+  }
+  .church-hero-summary strong {
+    font-size: 32px;
+  }
+  .church-hero-summary p {
+    font-size: 10px;
+    max-width: 125px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .church-hero-foot {
+    grid-row: 1/3;
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    align-self: center;
+    font-size: 9px;
+    gap: 8px;
+  }
+  .church-hero-foot i {
+    display: none;
+  }
+  .church-workspace {
+    padding-top: 30px;
+  }
+  .church-workspace-heading {
+    gap: 15px;
+    align-items: flex-start;
+  }
+  .church-workspace-heading h2 {
+    font-size: 22px;
+    max-width: 300px;
+  }
+  .church-workspace-heading p {
+    font-size: 10px;
+  }
+  .church-eyebrow {
+    font-size: 8px;
+  }
+  .church-heading-actions {
+    gap: 6px;
+    margin-top: 24px;
+  }
+  .church-heading-actions button {
+    padding: 9px;
+  }
+  .church-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .church-map-column {
+    order: -1;
+    position: relative;
+    top: auto;
+    width: 100%;
+  }
+  .church-map-shell {
+    height: 380px;
+  }
+  .church-map-title > span:last-child {
+    font-size: 8px;
+  }
+  .church-map-waiting {
+    bottom: 41px;
+    left: 52px;
+    right: 14px;
+    padding: 13px;
+    max-width: none;
+  }
+  .church-map-waiting p {
+    font-size: 9px;
+  }
+  .church-map-legend {
+    justify-content: flex-start;
+    gap: 6px 20px;
+  }
+  .church-complete-card {
+    padding: 17px;
+    margin-top: 4px;
+  }
+  .church-complete-card p {
+    font-size: 10px;
+  }
+  .church-list-panel {
+    width: 100%;
+  }
+  .church-list-tabs {
+    justify-content: flex-start;
+    padding: 0 18px;
+    gap: 24px;
+  }
+  .church-list-tabs button {
+    font-size: 10px;
+  }
+  .church-list-intro {
+    padding: 20px;
+  }
+  .church-result-list {
+    max-height: none;
+    overflow: visible;
+  }
+  .church-reference-card {
+    padding: 21px;
+    gap: 13px;
+  }
+  .church-filters {
+    gap: 14px 12px;
+  }
+  .church-filters > label:not(.church-search) {
+    min-width: 120px;
+    flex-basis: calc(50% - 15px);
+  }
+  .church-filters > label:nth-child(4) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .church-filters label > span {
+    font-size: 8px;
+  }
+  .church-filters select {
+    font-size: 10px;
+  }
+  .church-detail-dialog > header {
+    padding: 28px 24px 25px;
+  }
+  .church-detail-dialog h2 {
+    font-size: 20px;
+  }
+  .church-detail-body {
+    padding: 23px 24px;
+  }
+  .church-detail-verified {
+    flex-wrap: wrap;
+    font-size: 9px;
+  }
+  .church-detail-verified > span {
+    margin-left: 0;
+    width: 100%;
+    padding-left: 24px;
+  }
+  .church-demo-banner {
+    font-size: 9px;
+  }
+  .church-map-shell.is-compact {
+    height: 275px;
+  }
+}
