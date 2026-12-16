@@ -1231,7 +1231,7 @@
   font-weight: 600;
   line-height: 1.2;
 }
-.presence-caption strong span {
+.presence-caption strong > span:not(.animated-count) {
   color: #edf4ff;
   font-size: 17px;
   font-weight: 500;
@@ -1335,7 +1335,7 @@
   .presence-caption > div > span {
     font-size: 10px;
   }
-  .presence-caption strong span {
+  .presence-caption strong > span:not(.animated-count) {
     font-size: 15px;
   }
 }

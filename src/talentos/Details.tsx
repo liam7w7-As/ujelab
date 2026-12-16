@@ -82,15 +82,16 @@ export default function TalentDetails({
         if (!busy) close();
       }}
     >
-      <button
-        className="talent-close"
-        aria-label="Cerrar perfil de talento"
-        disabled={busy}
-        onClick={close}
-      >
-        <X size={21} />
-      </button>
       <header className={"talent-detail-header area-" + p.area}>
+        <button
+          type="button"
+          className="talent-close"
+          aria-label="Cerrar perfil de talento"
+          disabled={busy}
+          onClick={close}
+        >
+          <X size={21} />
+        </button>
         <span className="talent-avatar">{initials(p.display_name)}</span>
         <span className="talent-kicker">{areas[p.area]}</span>
         <h2 id="talent-detail-title">{p.display_name}</h2>

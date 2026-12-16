@@ -3,6 +3,7 @@ import { ArrowUpRight, MapPin } from "lucide-react";
 import borders from "../bolivia.json";
 import { areas, districts } from "../resultados";
 import { pageHref } from "../navigation";
+import AnimatedCount from "./AnimatedCount";
 
 const labels = [
   { name: "La Paz", x: -23, y: 133, line: "M10 144 36 166" },
@@ -86,10 +87,13 @@ export default function PresenceMap() {
       <figcaption className="presence-caption">
         <div>
           <strong>
-            {districts.length}
+            <AnimatedCount value={districts.length} />
             <span> distritos</span>
           </strong>
-          <span>en {areas.length} departamentos de Bolivia</span>
+          <span>
+            en <AnimatedCount value={areas.length} delay={220} /> departamentos
+            de Bolivia
+          </span>
         </div>
         <a
           href={pageHref("iglesias")}

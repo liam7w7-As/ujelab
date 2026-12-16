@@ -9,7 +9,7 @@
   scroll-margin-top: 85px;
 }
 .o-intro .wrap {
-  width: min(1340px, 93%);
+  width: min(var(--content-width), 92%);
 }
 .o-back {
   display: inline-flex;
@@ -97,7 +97,7 @@
   grid-template-columns: 290px minmax(0, 1fr);
   align-items: start;
   gap: 24px;
-  width: min(1340px, 93%);
+  width: min(var(--content-width), 92%);
   padding: 32px 0 50px;
   scroll-margin-top: 107px;
 }

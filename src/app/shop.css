@@ -28,8 +28,8 @@
   color: var(--shop-ink);
 }
 .shop-page .wrap {
-  max-width: 1260px;
-  width: calc(100% - 64px);
+  max-width: var(--content-width);
+  width: 92%;
   margin-inline: auto;
 }
 .shop-kicker {

@@ -47,6 +47,7 @@
   --line: #dfe6f1;
   --slate: #556681;
   --nav-height: 80px;
+  --content-width: 1600px;
 }
 * {
   box-sizing: border-box;
@@ -135,7 +136,7 @@ svg {
   flex-shrink: 0;
 }
 .wrap {
-  width: min(1200px, 88%);
+  width: min(var(--content-width), 92%);
   margin-inline: auto;
 }
 .skip {
