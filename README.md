@@ -74,7 +74,7 @@ La verificación independiente de la fase 2 leyó directamente el XML del Excel 
 
 Azul marino, azul institucional, blanco y dorado tomados como referencia del escudo recibido. Montserrat se sirve localmente con licencia SIL Open Font License.
 
-El contenido público aprovecha hasta 1600 píxeles de ancho en escritorio. Iglesias y Talentos utilizan descripciones de 15 a 17 píxeles, controles principales de 16 píxeles y etiquetas secundarias más legibles. Sus filtros se reorganizan en pantallas pequeñas para conservar la legibilidad.
+El contenido público aprovecha hasta 1600 píxeles de ancho en escritorio. Iglesias, Talentos, Shop, acceso/cuenta y el panel comparten una escala de texto más legible, con controles de entrada de 16 píxeles. Los filtros, tarjetas y formularios se reorganizan en pantallas pequeñas para conservar la lectura.
 
 - Escudos originales de INELA y UJELAB proporcionados por el usuario.
 - Censo físico anónimo de UJELAB, hoja DATOS.
@@ -105,6 +105,8 @@ Las 141 referencias de distrito y nombre se conservan como referencias por verif
 ## UJELAB Shop
 
 UJELAB Shop incluye catálogo, categorías, búsqueda, ordenación, carrito persistente, solicitudes con cuenta, mensaje para WhatsApp y Mis pedidos. La administración nacional gestiona fotografías, precios, existencias y estados de pedidos, pagos y entregas. El precio se calcula en el servidor y las existencias se descuentan al confirmar. La tienda pública comienza vacía; los productos de ejemplo aparecen únicamente en la demostración.
+
+La cabecera usa azul marino y dorado. Su escaparate recorre hasta seis productos publicados cada seis segundos, prioriza los destacados y permite navegar, pausar y abrir la ficha. Se detiene fuera de vista, con la pestaña oculta, al interactuar o al abrir una ficha o el carrito. Con movimiento reducido, la navegación es manual. Si no hay productos, presenta una ilustración institucional. Las tarjetas aparecen al entrar en pantalla y responden al cursor y al foco del teclado.
 
 [FASE-5-UJELAB-SHOP.md](FASE-5-UJELAB-SHOP.md) contiene la guía y [la consulta completa de la fase 5](supabase/migrations/202612150003_ujelab_shop.sql), cuya ejecución manual confirmó el responsable. La recepción se habilita cuando el catálogo esté listo. Sus rutas son `/shop/`, `/shop/pedidos/`, `/demo/shop/` y `/demo/shop/pedidos/`. `npm run test:shop` verifica precios, carrito, WhatsApp, permisos, pedidos y existencias sin acceder al proyecto remoto.
 

@@ -1,5 +1,11 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import {
   ArrowDown,
   ArrowRight,
@@ -16,12 +22,15 @@ import {
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import { pageHref } from "../navigation";
-import { CartLine, Product, money, normalize } from "./model";
+import { Product, money, normalize } from "./model";
 import { useCart, useCatalog } from "./state";
 import ProductVisual from "./Visual";
 import ProductDialog from "./ProductDialog";
 import Cart from "./Cart";
+import ShopShowcase from "./Showcase";
+import useScrollReveal from "../components/useScrollReveal";
 export default function Shop({ demo = false }: { demo?: boolean }) {
+  const root = useRef<HTMLDivElement>(null);
   const { data, state, reload, api } = useCatalog(demo),
     cart = useCart(demo),
     [query, setQuery] = useState(""),
@@ -67,8 +76,15 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
     [data.products, query, category, sort, available],
   );
   const selectedProduct = data.products.find((p) => p.id === selected),
-    count = cart.lines.reduce((n, l) => n + l.quantity, 0),
-    featured = data.products.find((p) => p.featured) ?? data.products[0];
+    count = cart.lines.reduce((n, l) => n + l.quantity, 0);
+  useScrollReveal(
+    root,
+    state +
+      products
+        .slice(0, limit)
+        .map((product) => product.id)
+        .join(","),
+  );
   function add(p: Product) {
     if (!data.settings.accepting_orders || p.stock < 1) return;
     const old = cart.lines.find((l) => l.product_id === p.id);
@@ -112,7 +128,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
     }
   }
   return (
-    <div className="shop-page" id="inicio">
+    <div className="shop-page" id="inicio" ref={root}>
       <SiteHeader page="shop" />
       <main id="contenido" tabIndex={-1}>
         {demo && (
@@ -135,118 +151,73 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
               onClick={() => setOpenCart(true)}
             >
               <ShoppingBag size={18} />
-              Carrito <b>{count}</b>
+              Carrito <b key={count}>{count}</b>
             </button>
           </div>
         </div>
-        <section className="shop-hero wrap">
-          <div className="shop-hero-copy">
-            <span className="shop-kicker">
-              <i />
-              HECHO PARA COMPARTIR
-            </span>
-            <h1>
-              UJELAB <em>Shop.</em>
-            </h1>
-            <p>
-              Detalles que nos conectan.
-              <br />
-              Elige algo que vaya contigo y con nuestra comunidad.
-            </p>
-            <a className="shop-primary" href="#catalogo">
-              Explorar la tienda
-              <ArrowDown size={17} />
-            </a>
-            <span className="shop-hero-note">
-              <MessageCircle size={16} />
-              Coordina tu pedido por WhatsApp
-            </span>
-          </div>
-          <div className="shop-hero-stage">
-            <span className="shop-stage-ring" />
-            <div className="shop-stage-type" aria-hidden="true">
-              COMUNIDAD
-            </div>
-            <div className="shop-hero-product">
-              {featured ? (
-                <ProductVisual product={featured} demo={demo} />
-              ) : (
-                <svg viewBox="0 0 300 300" aria-hidden="true">
-                  <path
-                    d="M90 94h120l17 149H73Z"
-                    fill="#f2e2c4"
-                    stroke="#c6a66c"
-                    strokeWidth="2"
-                  />
-                  <path
-                    d="M112 108V77a38 38 0 0 1 76 0v31"
-                    fill="none"
-                    stroke="#b4955e"
-                    strokeWidth="9"
-                  />
-                  <text
-                    x="150"
-                    y="176"
-                    textAnchor="middle"
-                    fill="#153d68"
-                    fontSize="21"
-                    fontFamily="Montserrat, sans-serif"
-                    fontWeight="700"
-                  >
-                    UJELAB
-                  </text>
-                  <text
-                    x="150"
-                    y="194"
-                    textAnchor="middle"
-                    fill="#153d68"
-                    fontSize="9"
-                    fontFamily="Montserrat, sans-serif"
-                    letterSpacing="4"
-                  >
-                    SHOP
-                  </text>
-                </svg>
-              )}
-            </div>
-            <div className="shop-stage-tag">
-              <span>FE · COMUNIDAD · IDENTIDAD</span>
-              <strong>
-                Lo que nos une,
+        <section className="shop-hero-shell">
+          <div className="shop-hero wrap">
+            <div className="shop-hero-copy" data-enter>
+              <span className="shop-kicker">
+                <i />
+                HECHO PARA COMPARTIR
+              </span>
+              <h1>
+                UJELAB <em>Shop.</em>
+              </h1>
+              <p>
+                Detalles que nos conectan.
                 <br />
-                también se comparte.
-              </strong>
-              <ArrowUpRight size={24} />
+                Elige algo que vaya contigo y con nuestra comunidad.
+              </p>
+              <a className="shop-primary" href="#catalogo">
+                Explorar la tienda
+                <ArrowDown size={17} />
+              </a>
+              <span className="shop-hero-note">
+                <MessageCircle size={16} />
+                Coordina tu pedido por WhatsApp
+              </span>
             </div>
+            <ShopShowcase
+              products={data.products}
+              demo={demo}
+              paused={!!selectedProduct || openCart}
+              onView={setSelected}
+            />
           </div>
         </section>
         <div className="shop-service-strip">
           <div className="wrap">
-            <span>
+            <span data-enter>
               <ShoppingBag size={17} />
               Elige tus favoritos
             </span>
             <i />
-            <span>
+            <span data-enter>
               <MessageCircle size={17} />
               Coordina por WhatsApp
             </span>
             <i />
-            <span>
+            <span data-enter>
               <Package size={17} />
               Acuerda tu entrega
             </span>
           </div>
         </div>
         <section className="wrap shop-catalog" id="catalogo">
-          <div className="shop-section-heading">
+          <div className="shop-section-heading" data-enter>
             <div>
               <span className="shop-kicker">ENCUENTRA ALGO PARA TI</span>
               <h2>Explora la colección.</h2>
             </div>
-            <button className="shop-text-button" onClick={share}>
+            <button
+              className="shop-text-button"
+              onClick={share}
+              aria-label="Compartir catálogo"
+            >
               <ArrowUpRight size={16} />
-              Compartir catálogo
+              <span>Compartir catálogo</span>
             </button>
           </div>
           {state === "ready" && data.settings.announcement && (
@@ -380,8 +351,17 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
                 </div>
               ) : (
                 <div className="shop-product-grid">
-                  {products.slice(0, limit).map((p) => (
-                    <article className="shop-card" key={p.id}>
+                  {products.slice(0, limit).map((p, index) => (
+                    <article
+                      className="shop-card"
+                      key={p.id}
+                      data-enter
+                      style={
+                        {
+                          "--enter-delay": `${Math.min(index % 3, 2) * 90}ms`,
+                        } as CSSProperties
+                      }
+                    >
                       <button
                         className={
                           "shop-card-visual" + (!p.stock ? " is-sold-out" : "")
@@ -391,9 +371,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
                       >
                         <ProductVisual product={p} demo={demo} />
                         {p.featured && p.stock > 0 && (
-                          <span className="shop-product-badge">
-                            Favorito de la comunidad
-                          </span>
+                          <span className="shop-product-badge">Destacado</span>
                         )}
                         {!p.stock && (
                           <span className="shop-product-badge">Agotado</span>
@@ -453,7 +431,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
             </>
           )}
         </section>
-        <section className="wrap shop-bottom-note">
+        <section className="wrap shop-bottom-note" data-enter>
           <div>
             <MessageCircle size={27} />
             <h2>
@@ -499,7 +477,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
         >
           <ShoppingBag size={20} />
           <span>Ver carrito</span>
-          <b>{count}</b>
+          <b key={count}>{count}</b>
         </button>
       )}
       {selectedProduct && (

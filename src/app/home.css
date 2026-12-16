@@ -547,7 +547,7 @@
   margin-bottom: 12px;
 }
 .purpose-card p {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.74;
   color: #596e89;
 }
@@ -985,9 +985,9 @@
   padding-bottom: 30px;
 }
 .footer-top > div > p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
-  color: #7b8ca1;
+  color: #60748b;
   margin-top: 15px;
 }
 .footer-top .institution-emblems > img {
@@ -1009,7 +1009,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 18px 45px;
   padding-top: 9px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: #607389;
 }
@@ -1029,8 +1029,9 @@
   border-top: 1px solid #e5ebf2;
   padding-top: 22px;
   color: #64758a;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
+  flex-wrap: wrap;
 }
 .footer-bottom a {
   display: flex;
@@ -1475,7 +1476,7 @@
     font-size: 22px;
   }
   .purpose-card p {
-    font-size: 13px;
+    font-size: 16px;
   }
   .purpose-card .tiny-label {
     font-size: 8px;
@@ -1484,7 +1485,7 @@
     padding: 24px;
   }
   .community-copy p {
-    font-size: 15px;
+    font-size: 16px;
   }
   .activity-grid {
     gap: 18px;
@@ -1509,7 +1510,7 @@
   }
   .activities-heading > p {
     max-width: 290px;
-    font-size: 15px;
+    font-size: 16px;
   }
   .invitation-inner h2 {
     font-size: 36px;
@@ -1696,7 +1697,7 @@
   }
   .identity-copy p {
     max-width: 580px;
-    font-size: 15px;
+    font-size: 16px;
   }
   .identity-path {
     max-width: 440px;
@@ -1714,7 +1715,7 @@
   }
   .community-copy > p {
     max-width: 550px;
-    font-size: 15px;
+    font-size: 16px;
   }
   .community-board {
     max-width: 550px;
@@ -1740,7 +1741,7 @@
   .activities-heading > p {
     max-width: 440px;
     margin-top: 19px;
-    font-size: 15px;
+    font-size: 16px;
   }
   .activity-grid {
     gap: 16px;
@@ -1908,7 +1909,7 @@
     display: block;
   }
   .identity-copy p {
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.8;
     margin-top: 18px;
   }
@@ -1952,14 +1953,14 @@
     font-size: 7.5px;
   }
   .purpose-card p {
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.78;
   }
   .purpose-source {
     font-size: 9px !important;
   }
   .community-copy > p {
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.8;
   }
   .community-board {
@@ -2024,7 +2025,7 @@
     margin-bottom: 25px;
   }
   .activities-heading > p {
-    font-size: 14px;
+    font-size: 16px;
   }
   .invitation-inner {
     display: block;

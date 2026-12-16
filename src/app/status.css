@@ -55,7 +55,7 @@ main:focus {
   margin: 22px 0;
 }
 .status-kicker {
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 0.15em;
   font-weight: 750;
   color: #977335;
@@ -81,7 +81,7 @@ main:focus {
   padding: 12px 18px;
   border: 1px solid #dce4ed;
   border-radius: 7px;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
 }
 .status-actions a:first-child,
@@ -103,12 +103,12 @@ main:focus {
   }
   .status-copy p {
     margin: auto;
-    font-size: 14px;
+    font-size: 17px;
   }
   .status-actions {
     justify-content: center;
   }
   .status-kicker {
-    font-size: 8px;
+    font-size: 12px;
   }
 }

@@ -3,7 +3,7 @@
   min-height: 100svh;
   background: #f5f7fb;
   color: #1a3656;
-  font-size: 13px;
+  font-size: 16px;
   display: flex;
   align-items: stretch;
 }
@@ -18,6 +18,7 @@
   position: sticky;
   top: 0;
   height: 100svh;
+  overflow-y: auto;
 }
 .admin-sidebar .institution-brand {
   gap: 11px;
@@ -37,7 +38,7 @@
   font-size: 21px;
 }
 .admin-sidebar .institution-name small {
-  font-size: 8px;
+  font-size: 10px;
 }
 .admin-sidebar .emblem-divider {
   height: 25px;
@@ -61,7 +62,7 @@
   flex: none;
 }
 .admin-workspace small {
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.1em;
   color: #8a98aa;
   font-weight: 750;
@@ -69,7 +70,7 @@
   margin-bottom: 6px;
 }
 .admin-workspace strong {
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 750;
 }
 .admin-sidebar nav {
@@ -84,7 +85,7 @@
   min-height: 45px;
   border-radius: 9px;
   color: #708098;
-  font-size: 12px;
+  font-size: 16px;
   padding: 12px 14px;
   text-align: left;
   font-weight: 600;
@@ -112,7 +113,7 @@
   border-radius: 5px;
   background: #ffffffa3;
   padding: 2px 5px;
-  font-size: 10px;
+  font-size: 14px;
   color: #4870a5;
 }
 .admin-observatory {
@@ -131,10 +132,10 @@
 }
 .admin-observatory strong {
   color: white;
-  font-size: 13px;
+  font-size: 16px;
 }
 .admin-observatory > span {
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.6;
   color: #9fb7d5;
   max-width: 155px;
@@ -157,10 +158,10 @@
   gap: 10px;
   align-items: center;
   color: #6b7e98;
-  font-size: 11px;
+  font-size: 15px;
 }
 .admin-sidebar-bottom small {
-  font-size: 9px;
+  font-size: 13px;
   color: #9aa6b6;
 }
 .admin-body {
@@ -168,7 +169,7 @@
   min-width: 0;
 }
 .admin-header {
-  height: 88px;
+  height: auto;
   border-bottom: 1px solid var(--admin-border);
   padding: 0 36px;
   background: #ffffffd9;
@@ -176,12 +177,14 @@
   align-items: center;
   justify-content: space-between;
   gap: 18px;
+  min-height: 88px;
+  padding-block: 16px;
 }
 .admin-header > span {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 11px;
+  font-size: 15px;
   color: #506885;
 }
 .admin-breadcrumb {
@@ -196,6 +199,13 @@
   gap: 10px;
   min-width: 0;
 }
+.admin-header > span,
+.admin-identity > div {
+  min-width: 0;
+}
+.admin-identity small {
+  overflow-wrap: anywhere;
+}
 .admin-initial {
   width: 35px;
   height: 35px;
@@ -206,11 +216,11 @@
   display: grid;
   place-items: center;
   font-weight: 800;
-  font-size: 13px;
+  font-size: 16px;
 }
 .admin-identity strong {
   display: block;
-  font-size: 11px;
+  font-size: 15px;
   max-width: 190px;
   overflow: hidden;
   white-space: nowrap;
@@ -219,7 +229,7 @@
 }
 .admin-identity small {
   display: block;
-  font-size: 9px;
+  font-size: 13px;
   color: #8e9bad;
   margin-top: 4px;
 }
@@ -245,7 +255,7 @@
 }
 .admin-kicker {
   display: block;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 800;
   color: #a88540;
   letter-spacing: 0.16em;
@@ -261,16 +271,16 @@
   color: #173556;
 }
 .admin-heading p {
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.6;
-  color: #7a8b9f;
+  color: #5c718b;
   margin: 0;
 }
 .admin-refresh {
   display: flex;
   gap: 8px;
   align-items: center;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 650;
   color: #6d8099;
   border: 1px solid #dce4ee;
@@ -302,7 +312,7 @@
   color: #7991ad;
 }
 .admin-stat > div > span {
-  font-size: 11px;
+  font-size: 15px;
   color: #6c809b;
   font-weight: 650;
 }
@@ -318,7 +328,7 @@
 }
 .admin-stat > small {
   color: #94a1b2;
-  font-size: 10px;
+  font-size: 14px;
 }
 .admin-feature {
   position: relative;
@@ -349,7 +359,7 @@
 }
 .admin-feature p {
   color: #a7bfdc;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.7;
   margin: 0 0 20px;
   max-width: 400px;
@@ -362,7 +372,7 @@
   color: #153a67;
   border-radius: 7px;
   padding: 10px 14px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 800;
 }
 .admin-feature-orbit {
@@ -392,7 +402,7 @@
   background: #173f6a;
   border-radius: 7px;
   padding: 5px 10px;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.09em;
   color: #c1d3e9;
 }
@@ -428,7 +438,7 @@
   padding: 21px 23px 17px;
 }
 .admin-panel-heading h2 {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 750;
   letter-spacing: -0.02em;
   margin: 0;
@@ -439,7 +449,7 @@
   align-items: center;
   gap: 6px;
   color: #3c699e;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 650;
 }
 .admin-recent {
@@ -455,10 +465,10 @@
 .admin-recent strong {
   display: block;
   font-weight: 650;
-  font-size: 11px;
+  font-size: 15px;
 }
 .admin-recent small {
-  font-size: 10px;
+  font-size: 14px;
   color: #9aa6b5;
   display: block;
   margin-top: 5px;
@@ -466,7 +476,7 @@
 .admin-recent .admin-muted {
   margin-left: auto;
   white-space: nowrap;
-  font-size: 9px;
+  font-size: 13px;
 }
 .admin-census-note {
   padding: 26px;
@@ -476,12 +486,12 @@
   color: #ab8d4d;
 }
 .admin-census-note h3 {
-  font-size: 15px;
+  font-size: 17px;
   letter-spacing: -0.025em;
   margin: 17px 0 12px;
 }
 .admin-census-note p {
-  font-size: 12px;
+  font-size: 16px;
   color: #8590a0;
   line-height: 1.8;
   margin: 0 0 10px;
@@ -491,7 +501,7 @@
   font-weight: 650;
 }
 .admin-census-note > a {
-  font-size: 11px;
+  font-size: 15px;
   color: #89713f;
   display: flex;
   gap: 7px;
@@ -504,7 +514,7 @@
   align-items: center;
   gap: 6px;
   color: #9ba8b8;
-  font-size: 9px;
+  font-size: 13px;
   margin-top: 35px;
   line-height: 1.6;
 }
@@ -520,7 +530,7 @@
   margin-left: auto;
   letter-spacing: 0.1em;
   white-space: nowrap;
-  font-size: 8px;
+  font-size: 12px;
 }
 .admin-toolbar {
   display: flex;
@@ -539,7 +549,7 @@
   border-radius: 8px;
   padding: 9px 30px 9px 11px;
   max-width: 210px;
-  font-size: 11px;
+  font-size: 16px;
   color: #607892;
 }
 .admin-search {
@@ -558,7 +568,7 @@
 }
 .admin-search > input {
   outline: none !important;
-  font-size: 11px;
+  font-size: 16px;
   width: 100%;
   min-width: 0;
   color: #4b6688;
@@ -573,7 +583,7 @@
   color: #7387a2;
 }
 .admin-muted {
-  font-size: 11px;
+  font-size: 15px;
   color: #8c9caf;
 }
 .admin-primary {
@@ -586,7 +596,7 @@
   background: #16477f;
   color: white;
   padding: 10px 15px;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
 }
 .admin-primary:hover {
@@ -627,7 +637,7 @@
   flex-shrink: 0;
 }
 .admin-badge {
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 700;
   padding: 5px 8px;
   border-radius: 5px;
@@ -653,7 +663,7 @@
   font-weight: 800;
 }
 .admin-district-card > p {
-  font-size: 10px;
+  font-size: 14px;
   color: #9aa7b8;
   margin: 0 0 20px;
 }
@@ -666,16 +676,16 @@
 }
 .admin-district-details span {
   color: #93a1b3;
-  font-size: 9px;
+  font-size: 13px;
 }
 .admin-district-details strong {
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 600;
   margin-bottom: 8px;
 }
 .admin-district-card > .admin-district-description {
   color: #7a8ba1;
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.7;
 }
 .admin-district-card > button {
@@ -686,7 +696,7 @@
   padding: 15px 0 0;
   margin-top: auto;
   color: #52759e;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 650;
 }
 .admin-district-card > button > svg:last-child {
@@ -696,7 +706,7 @@
   color: #98a6b8;
   text-align: center;
   padding: 45px 20px;
-  font-size: 12px;
+  font-size: 16px;
 }
 .admin-table-wrap {
   width: 100%;
@@ -705,14 +715,14 @@
 .admin-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 11px;
+  font-size: 15px;
   white-space: nowrap;
 }
 .admin-table th {
   text-align: left;
   color: #8294ac;
   background: #fcfdff;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 700;
   padding: 16px 20px;
   border-bottom: 1px solid #edf1f6;
@@ -732,13 +742,13 @@
 }
 .admin-person-name strong {
   display: block;
-  font-size: 11px;
+  font-size: 15px;
   color: #3d5877;
   font-weight: 650;
 }
 .admin-person-name small {
   display: block;
-  font-size: 9px;
+  font-size: 13px;
   color: #acb6c5;
   margin-top: 5px;
 }
@@ -746,7 +756,7 @@
   width: 31px;
   height: 31px;
   border-radius: 9px;
-  font-size: 11px;
+  font-size: 15px;
 }
 .admin-role {
   display: inline-block;
@@ -754,7 +764,7 @@
   background: #f0f5fc;
   border-radius: 5px;
   padding: 5px 7px;
-  font-size: 9px;
+  font-size: 13px;
 }
 .admin-role.is-suspended {
   color: #ac6e66;
@@ -762,7 +772,7 @@
 }
 .admin-scope-label {
   display: block;
-  font-size: 9px;
+  font-size: 13px;
   color: #9ca9b9;
   margin-top: 6px;
 }
@@ -771,14 +781,14 @@
   align-items: center;
   gap: 5px;
   color: #366496;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   white-space: nowrap;
 }
 .admin-table-footer {
   border-top: 1px solid #edf1f6;
   padding: 14px 20px;
-  font-size: 9px;
+  font-size: 13px;
   color: #9ba8b9;
 }
 .admin-info {
@@ -796,12 +806,12 @@
   flex-shrink: 0;
 }
 .admin-info strong {
-  font-size: 12px;
+  font-size: 16px;
   color: #386191;
   font-weight: 700;
 }
 .admin-info p {
-  font-size: 11px;
+  font-size: 15px;
   color: #8298b5;
   line-height: 1.8;
   margin: 7px 0 0;
@@ -829,24 +839,24 @@
   flex-wrap: wrap;
 }
 .admin-edition-title h2 {
-  font-size: 15px;
+  font-size: 17px;
   letter-spacing: -0.025em;
   margin: 0;
   font-weight: 750;
 }
 .admin-edition p {
   color: #8798af;
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.65;
   margin: 9px 0;
 }
 .admin-edition small {
-  font-size: 9px;
+  font-size: 13px;
   color: #a2adbd;
 }
 .admin-history-intro {
   color: #95a3b6;
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.65;
   margin: 0;
   padding: 0 23px 20px;
@@ -876,19 +886,19 @@
   margin: 0 8px;
 }
 .admin-audit-row summary strong {
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 650;
   display: block;
 }
 .admin-audit-row summary small {
-  font-size: 9px;
+  font-size: 13px;
   color: #9ba8b9;
   display: block;
   margin-top: 6px;
 }
 .admin-audit-row time {
   margin-left: auto;
-  font-size: 9px;
+  font-size: 13px;
   color: #a6b1bf;
   white-space: nowrap;
 }
@@ -909,7 +919,7 @@
   margin-top: 16px;
 }
 .admin-audit-row dt {
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 750;
   color: #607b9b;
   margin-bottom: 6px;
@@ -918,7 +928,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.7;
   overflow-wrap: anywhere;
   color: #a0adbf;
@@ -977,7 +987,7 @@
   gap: 15px;
 }
 .admin-dialog .account-field {
-  font-size: 11px;
+  font-size: 15px;
 }
 .admin-dialog .account-note {
   margin: 0;
@@ -985,7 +995,7 @@
 .admin-dialog .account-field input,
 .admin-dialog .account-field select,
 .admin-dialog .account-field textarea {
-  font-size: 12px;
+  font-size: 16px;
 }
 .admin-form-actions {
   display: flex;
@@ -996,7 +1006,7 @@
   padding-top: 20px;
 }
 .admin-form-actions > button:first-child {
-  font-size: 11px;
+  font-size: 15px;
   color: #8d9cb1;
   padding: 8px;
 }
@@ -1004,7 +1014,7 @@
   display: flex;
   gap: 11px;
   align-items: flex-start;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 650;
   padding: 17px;
   background: #f6f9fd;
@@ -1019,7 +1029,7 @@
 }
 .admin-check small {
   display: block;
-  font-size: 10px;
+  font-size: 14px;
   color: #91a1b6;
   margin-top: 6px;
   font-weight: 400;
@@ -1029,7 +1039,7 @@
   display: flex;
   align-items: center;
   gap: 11px;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
   margin: 0 0 8px;
 }
@@ -1066,17 +1076,17 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 750;
 }
 .admin-demo > label {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 9px;
+  font-size: 13px;
 }
 .admin-demo select {
-  font-size: 10px;
+  font-size: 16px;
   border: 1px solid #e4d5b6;
   background: #fffefa;
   border-radius: 5px;
@@ -1084,14 +1094,14 @@
   color: #947240;
 }
 .admin-demo > button {
-  font-size: 9px;
+  font-size: 13px;
   text-decoration: underline;
   padding: 5px;
 }
 .admin-demo > small {
   width: 100%;
   text-align: center;
-  font-size: 8px;
+  font-size: 12px;
   color: #ad966d;
 }
 .admin-page:has(.admin-demo) .admin-content {
@@ -1102,7 +1112,7 @@
   align-items: center;
   gap: 6px;
   color: #557196;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 650;
   min-height: 40px;
   white-space: nowrap;
@@ -1195,24 +1205,24 @@
     display: none;
   }
   .admin-workspace strong {
-    font-size: 10px;
+    font-size: 14px;
     max-width: 150px;
     display: block;
   }
   .admin-workspace small {
-    font-size: 7px;
+    font-size: 12px;
   }
   .admin-sidebar nav {
     flex-direction: row;
     gap: 8px;
-    margin: 20px -10px 0;
+    margin: 42px -10px 0;
     padding: 0 10px 12px;
     overflow-x: auto;
   }
   .admin-sidebar nav button {
     min-height: 36px;
     flex: none;
-    font-size: 10px;
+    font-size: 14px;
     padding: 9px 11px;
     gap: 7px;
   }
@@ -1231,16 +1241,16 @@
     padding: 0 22px;
   }
   .admin-identity strong {
-    font-size: 10px;
+    font-size: 14px;
   }
   .admin-identity small {
-    font-size: 8px;
+    font-size: 12px;
   }
   .admin-initial {
     width: 30px;
     height: 30px;
     border-radius: 9px;
-    font-size: 11px;
+    font-size: 15px;
   }
   .admin-content {
     padding: 27px 22px;
@@ -1252,10 +1262,10 @@
     font-size: 25px;
   }
   .admin-heading p {
-    font-size: 11px;
+    font-size: 15px;
   }
   .admin-heading .admin-kicker {
-    font-size: 7px;
+    font-size: 12px;
   }
   .admin-refresh > span {
     display: none;
@@ -1267,7 +1277,7 @@
     padding: 17px 14px;
   }
   .admin-stat > div > span {
-    font-size: 9px;
+    font-size: 13px;
   }
   .admin-stat > div > svg {
     display: none;
@@ -1276,7 +1286,7 @@
     font-size: 29px;
   }
   .admin-stat > small {
-    font-size: 9px;
+    font-size: 13px;
   }
   .admin-feature {
     padding: 25px;
@@ -1287,7 +1297,7 @@
   .admin-toolbar > select {
     max-width: none;
     flex: 1;
-    font-size: 10px;
+    font-size: 16px;
   }
   .admin-search {
     max-width: none;
@@ -1299,7 +1309,7 @@
     gap: 8px;
   }
   .admin-demo > span {
-    font-size: 9px;
+    font-size: 13px;
   }
   .admin-table td,
   .admin-table th {
@@ -1331,10 +1341,10 @@
     text-align: right;
   }
   .admin-workspace strong {
-    font-size: 8px;
+    font-size: 12px;
   }
   .admin-workspace small {
-    font-size: 6px;
+    font-size: 12px;
   }
   .admin-sidebar nav {
     gap: 4px;
@@ -1342,7 +1352,7 @@
   }
   .admin-sidebar nav button {
     padding: 8px 9px;
-    font-size: 9px;
+    font-size: 13px;
   }
   .admin-header {
     padding: 0 17px;
@@ -1386,7 +1396,7 @@
     font-size: 21px;
   }
   .admin-feature p {
-    font-size: 11px;
+    font-size: 15px;
   }
   .admin-feature {
     padding: 25px 23px;
@@ -1415,7 +1425,7 @@
     border-radius: 9px;
   }
   .admin-edition-title h2 {
-    font-size: 13px;
+    font-size: 16px;
   }
   .admin-edition > .admin-text-button {
     margin-left: auto;
@@ -1428,7 +1438,7 @@
     width: 18px;
   }
   .admin-info strong {
-    font-size: 11px;
+    font-size: 15px;
   }
   .admin-dialog {
     padding: 25px 22px;
@@ -1443,10 +1453,10 @@
     padding: 0 17px;
   }
   .admin-audit-row summary strong {
-    font-size: 10px;
+    font-size: 14px;
   }
   .admin-audit-row summary small {
-    font-size: 8px;
+    font-size: 12px;
   }
   .admin-audit-row dl {
     margin-left: 0;

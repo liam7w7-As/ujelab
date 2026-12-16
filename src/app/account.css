@@ -29,8 +29,9 @@
   gap: 8px;
   align-items: center;
   color: #556b87;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 650;
+  flex-wrap: wrap;
 }
 .account-layout {
   max-width: 1150px;
@@ -73,7 +74,7 @@
   bottom: -165px;
 }
 .account-eyebrow {
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 0.12em;
   display: flex;
   align-items: center;
@@ -99,7 +100,7 @@
 }
 .account-story > p {
   color: #bfcee4;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.7;
   max-width: 320px;
   position: relative;
@@ -119,7 +120,7 @@
   align-items: center;
   gap: 8px;
   color: #a6bdd9;
-  font-size: 11px;
+  font-size: 15px;
   margin-top: auto;
   position: relative;
   z-index: 1;
@@ -129,7 +130,7 @@
 .account-story-footer > span:last-child {
   margin-left: auto;
   letter-spacing: 0.15em;
-  font-size: 10px;
+  font-size: 14px;
 }
 .account-live-dot {
   width: 6px;
@@ -149,7 +150,7 @@
   color: #7f6532;
   font-weight: 800;
   letter-spacing: 0.13em;
-  font-size: 10px;
+  font-size: 14px;
   margin-bottom: 13px;
 }
 .account-card h2 {
@@ -161,9 +162,9 @@
   font-weight: 800;
 }
 .account-intro {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
-  color: #697b91;
+  color: #536b83;
   margin: 0 0 24px;
 }
 .google-access {
@@ -178,7 +179,7 @@
   min-height: 47px;
   color: #284260;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 16px;
 }
 .google-access:hover:not(:disabled) {
   background: #f6f8fc;
@@ -188,7 +189,7 @@
   align-items: center;
   gap: 15px;
   color: #8996a8;
-  font-size: 11px;
+  font-size: 15px;
   margin: 23px 0;
 }
 .account-divider:before,
@@ -207,7 +208,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
   color: #354d69;
 }
@@ -217,8 +218,8 @@
   gap: 10px;
 }
 .account-field small {
-  font-size: 10px;
-  color: #8a98ab;
+  font-size: 14px;
+  color: #64778f;
   font-weight: 400;
 }
 .account-field input,
@@ -232,7 +233,7 @@
   border-radius: 9px;
   width: 100%;
   font: inherit;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 450;
   transition:
     border 0.2s,
@@ -271,7 +272,7 @@
   border-radius: 6px;
 }
 .account-forgot {
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 650;
   color: #2f65ac;
   text-align: right;
@@ -288,7 +289,7 @@
   justify-content: center;
   gap: 10px;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 16px;
   padding: 12px 18px;
   transition:
     background 0.2s,
@@ -315,7 +316,7 @@
   color: #2f527c;
   padding: 13px 14px;
   border-radius: 9px;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.65;
   margin: 0 0 17px;
   display: flex;
@@ -340,9 +341,9 @@
   margin: 0;
 }
 .account-note {
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.65;
-  color: #7b8b9f;
+  color: #5e738b;
   margin: 18px 0 0;
   display: flex;
   align-items: flex-start;
@@ -355,7 +356,7 @@
   margin: 0;
 }
 .account-switch {
-  font-size: 12px;
+  font-size: 16px;
   color: #7b899a;
   text-align: center;
   padding-top: 22px;
@@ -372,20 +373,20 @@
   align-items: center;
   justify-content: center;
   gap: 7px;
-  font-size: 11px;
+  font-size: 15px;
   color: #7c8da6;
   max-width: 1150px;
   margin: 18px auto;
 }
 .field-hint {
-  font-size: 10px;
+  font-size: 14px;
   color: #8190a4;
   margin-top: -9px;
 }
 .account-secondary {
   padding: 14px 0;
   color: #285d9d;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -397,7 +398,7 @@
   border: 0;
   background: transparent;
   color: #6d7e94;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 650;
   align-self: center;
   margin-top: 25px;
@@ -420,7 +421,7 @@
   justify-content: center;
   padding: 45px 0;
   color: #6d7e94;
-  font-size: 13px;
+  font-size: 16px;
 }
 .spin {
   animation: accountspin 1s linear infinite;
@@ -451,7 +452,7 @@
     font-size: 40px;
   }
   .account-eyebrow {
-    font-size: 8px;
+    font-size: 12px;
   }
   .account-card {
     padding: 40px 28px;
@@ -473,7 +474,7 @@
     height: 40px;
   }
   .account-back {
-    font-size: 11px;
+    font-size: 15px;
   }
   .account-layout {
     display: block;
@@ -507,7 +508,7 @@
     opacity: 0.83;
   }
   .account-eyebrow {
-    font-size: 8px;
+    font-size: 12px;
   }
   .account-card {
     padding: 29px 25px 30px;
@@ -516,7 +517,7 @@
     font-size: 27px;
   }
   .account-bottom {
-    font-size: 10px;
+    font-size: 14px;
   }
   .account-compact .account-story {
     display: none;
