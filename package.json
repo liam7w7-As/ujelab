@@ -13,9 +13,10 @@
     "test:talentos": "node tools/tests/talents.mjs && node supabase/tests/talent-permissions.mjs",
     "preview": "node tools/portable.mjs",
     "test:censo": "node tools/tests/census.mjs",
+    "test:graficos": "node tools/tests/chart-views.mjs",
     "test:cierre": "node tools/tests/release.mjs",
     "test:export": "node tools/tests/export.mjs",
-    "verificar": "npm run test:permisos && npm run test:iglesias && npm run test:shop && npm run test:talentos && npm run test:censo && npm run test:cierre && npm run build && npm run test:export"
+    "verificar": "npm run test:permisos && npm run test:iglesias && npm run test:shop && npm run test:talentos && npm run test:censo && npm run test:graficos && npm run test:cierre && npm run build && npm run test:export"
   },
   "dependencies": {
     "@fontsource/montserrat": "5.3.1",

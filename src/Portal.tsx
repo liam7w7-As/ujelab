@@ -7,7 +7,6 @@ import {
   ChartColumn,
   Check,
   ChevronLeft,
-  ChevronRight,
   Copy,
   Download,
   FileSpreadsheet,
@@ -31,6 +30,7 @@ import SiteFooter from "./components/SiteFooter";
 import { pageHref } from "./navigation";
 import FilterFields from "./observatorio/Filters";
 import Distribution from "./observatorio/Distribution";
+import CensusPresentation from "./observatorio/CensusPresentation";
 import Territory from "./observatorio/Territory";
 import Comparison from "./observatorio/Comparison";
 import PrintReport from "./observatorio/PrintReport";
@@ -44,17 +44,7 @@ import {
 } from "./observatorio/engine";
 import { fields, themes } from "./observatorio/schema";
 
-type Modal = "fuente" | "descarga" | "presentar" | "compartir";
-const slides = themes.flatMap((theme, index) => {
-  const parts = Math.ceil(theme.fields.length / 2);
-  return Array.from({ length: parts }, (_, part) => ({
-    theme: index,
-    label: theme.label,
-    fields: theme.fields.slice(part * 2, part * 2 + 2),
-    part,
-    parts,
-  }));
-});
+type Modal = "fuente" | "descarga" | "compartir";
 export default function Portal() {
   const state = useObservatory();
   const {
@@ -75,7 +65,6 @@ export default function Portal() {
     setMetric,
   } = state;
   const [modal, setModal] = useState<Modal>("fuente"),
-    [slide, setSlide] = useState(0),
     [copied, setCopied] = useState(false),
     [downloaded, setDownloaded] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null),
@@ -116,12 +105,16 @@ export default function Portal() {
       detail: result.willing + " respuestas",
     },
   ];
+  const [presenting, setPresenting] = useState(false);
   const sharedProps = { filters, facets: result.facets, onChange: setFilters };
-  function show(kind: Modal) {
+  function show(kind: Modal | "presentar") {
+    if (kind === "presentar") {
+      setPresenting(true);
+      return;
+    }
     setModal(kind);
     setCopied(false);
     setDownloaded(false);
-    setSlide(slides.findIndex((s) => s.theme === theme));
     dialog.current?.showModal();
     dialog.current?.scrollTo(0, 0);
   }
@@ -139,8 +132,6 @@ export default function Portal() {
       setCopied(document.execCommand("copy"));
     }
   }
-  const move = (step: number) =>
-    setSlide((s) => (s + step + slides.length) % slides.length);
   const renderCharts = (
     active: number,
     compact = false,
@@ -429,22 +420,10 @@ export default function Portal() {
       </dialog>
       <dialog
         ref={dialog}
-        className={
-          "o-dialog " + (modal === "presentar" ? "o-presentation" : "")
-        }
+        className="o-dialog"
         aria-labelledby="o-modal-title"
-        onClick={(e) => {
-          if (e.target === e.currentTarget) dialog.current?.close();
-        }}
-        onKeyDown={(e) => {
-          if (
-            modal === "presentar" &&
-            view !== "comparar" &&
-            ["ArrowLeft", "ArrowRight"].includes(e.key)
-          ) {
-            e.preventDefault();
-            move(e.key === "ArrowRight" ? 1 : -1);
-          }
+        onClick={(event) => {
+          if (event.target === event.currentTarget) dialog.current?.close();
         }}
       >
         <div className="o-dialog-inner">
@@ -596,77 +575,22 @@ export default function Portal() {
                 )}
             </>
           )}
-          {modal === "presentar" && (
-            <>
-              <h2 id="o-modal-title">
-                {view === "comparar"
-                  ? "Comparativa distrital"
-                  : slides[slide].label +
-                    (slides[slide].parts > 1
-                      ? " · " + (slides[slide].part + 1)
-                      : "")}
-              </h2>
-              <p>
-                {view === "comparar"
-                  ? comparisons.length +
-                    " distritos · " +
-                    fields[metric].label +
-                    " · " +
-                    (filterDescriptions({ ...filters, 2: [] }, query).join(
-                      " · ",
-                    ) || "Sin otros filtros")
-                  : result.total +
-                    " respuestas seleccionadas de " +
-                    census.total +
-                    " · " +
-                    (descriptions.length
-                      ? descriptions.join(" · ")
-                      : "Todo el censo")}
-              </p>
-              {view === "comparar" ? (
-                <Comparison
-                  ids={comparisonIds}
-                  onIds={setComparisonIds}
-                  metric={metric}
-                  onMetric={setMetric}
-                  groups={comparisons}
-                  filters={filters}
-                  query={query}
-                />
-              ) : (
-                <div className="o-distributions">
-                  {renderCharts(
-                    slides[slide].theme,
-                    true,
-                    slides[slide].fields,
-                  )}
-                </div>
-              )}
-              {view !== "comparar" && (
-                <div className="o-slide-controls">
-                  <button
-                    type="button"
-                    aria-label="Tema anterior"
-                    onClick={() => move(-1)}
-                  >
-                    <ChevronLeft size={20} />
-                  </button>
-                  <b>
-                    {slide + 1} de {slides.length}
-                  </b>
-                  <button
-                    type="button"
-                    aria-label="Tema siguiente"
-                    onClick={() => move(1)}
-                  >
-                    <ChevronRight size={20} />
-                  </button>
-                </div>
-              )}
-            </>
-          )}
         </div>
       </dialog>
+      <CensusPresentation
+        open={presenting}
+        onClose={() => setPresenting(false)}
+        initialTheme={theme}
+        result={result}
+        filters={filters}
+        query={query}
+        comparison={view === "comparar"}
+        groups={comparisons}
+        comparisonIds={comparisonIds}
+        onComparisonIds={setComparisonIds}
+        metric={metric}
+        onMetric={setMetric}
+      />
       <PrintReport
         result={result}
         filters={filters}

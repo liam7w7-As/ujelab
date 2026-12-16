@@ -128,7 +128,7 @@ for (const page of pages) {
   const imported = page.named ? "{" + page.named + " as App}" : "App";
   const bundle = await build({
     stdin: {
-      contents: `import {createRoot} from 'react-dom/client';import ${imported} from './src/${page.component}';import SessionProvider from './src/auth/SessionProvider';import SkipToContent from './src/components/SkipToContent';import './src/app/portal.css';import './src/app/home.css';import './src/app/observatory.css';import './src/app/account.css';import './src/app/admin.css';import 'leaflet/dist/leaflet.css';import './src/app/churches.css';import './src/app/shop.css';import './src/app/talents.css';import './src/app/status.css';createRoot(document.getElementById('app')).render(<SessionProvider><SkipToContent/><App ${page.props ?? ""}/></SessionProvider>);`,
+      contents: `import {createRoot} from 'react-dom/client';import ${imported} from './src/${page.component}';import SessionProvider from './src/auth/SessionProvider';import SkipToContent from './src/components/SkipToContent';import './src/app/portal.css';import './src/app/home.css';import './src/app/observatory.css';import './src/app/account.css';import './src/app/admin.css';import 'leaflet/dist/leaflet.css';import './src/app/churches.css';import './src/app/shop.css';import './src/app/talents.css';import './src/app/status.css';import './src/app/gallery.css';import './src/app/charts.css';import './src/app/presentation.css';createRoot(document.getElementById('app')).render(<SessionProvider><SkipToContent/><App ${page.props ?? ""}/></SessionProvider>);`,
       loader: "tsx",
       resolveDir: process.cwd(),
     },
@@ -138,7 +138,12 @@ for (const page of pages) {
     minify: true,
     write: false,
     outfile: "bundle.js",
-    loader: { ".png": "dataurl", ".jpg": "dataurl", ".woff2": "dataurl" },
+    loader: {
+      ".png": "dataurl",
+      ".jpg": "dataurl",
+      ".webp": "dataurl",
+      ".woff2": "dataurl",
+    },
   });
   const get = (ext) =>
     bundle.outputFiles.find((x) => x.path.endsWith(ext)).text;

@@ -1,6 +1,6 @@
 # UJELAB · Plataforma institucional
 
-La plataforma incluye la landing juvenil, el observatorio público con filtros combinados sobre los 22 campos del censo, cuentas y administración, directorio y mapa de iglesias, UJELAB Shop y la red de talentos y profesionales. El responsable confirmó la ejecución manual de las consultas del directorio, UJELAB Shop y talentos. **El cierre técnico está preparado; la publicación, el contenido real y la validación del correo y la primera cuenta nacional siguen pendientes.** Las páginas públicas y las demostraciones se generan también como vistas HTML locales.
+La plataforma incluye la landing juvenil, el observatorio público con filtros combinados sobre los 22 campos del censo, cuentas y administración, directorio y mapa de iglesias, UJELAB Shop y la red de talentos y profesionales. El responsable confirmó la ejecución manual de las consultas del directorio, UJELAB Shop y talentos, y la publicación en [ujelab.vercel.app](https://ujelab.vercel.app). La validación del correo y la primera cuenta nacional siguen pendientes de confirmación. Las páginas públicas y las demostraciones se generan también como vistas HTML locales.
 
 ## Abrir la revisión
 
@@ -26,11 +26,13 @@ La landing, el observatorio, el mapa vectorial y las demostraciones incluyen los
 - La portada muestra Bolivia con los cuatro departamentos representados en el censo. El mapa destaca áreas departamentales; las ubicaciones exactas de iglesias se incorporan al directorio al verificarlas.
 - La tarjeta de comunidad comienza con las 816 respuestas nacionales y recorre los 15 distritos cada 6,5 segundos mientras está visible. Permite pausar y seleccionar un distrito manualmente; se detiene con el cursor, el foco, la pestaña oculta y la preferencia de movimiento reducido. Su enlace abre los resultados del ámbito mostrado en el observatorio.
 - Misión y visión proceden del artículo 2 del Reglamento UJELAB N.º 02 (2024). Los títulos de portada y las descripciones son propuestas editoriales para revisión institucional.
-- La sección de actividades utiliza ilustraciones provisionales. No hay fotografías de actividades cargadas todavía.
+- La sección de actividades incluye 21 fotografías reales proporcionadas por UJELAB, reunidas en una galería nacional sin atribuir distritos ni fechas no confirmadas.
 
 ## Incorporar fotografías
 
-El contenido de la galería está en `src/content/actividades.ts`. Cuando se reciban las fotografías de UJELAB, importar los archivos desde `src/assets/actividades/`, obtener su ruta mediante `assetUrl` y completar `src`, `alt`, título y descripción de cada entrada. La galería sustituye la ilustración por la fotografía y habilita una vista ampliada con controles de teclado. Este mecanismo sirve también para el HTML sin conexión, porque el generador incluye los recursos importados.
+El contenido de la galería está en `src/content/actividades.ts`. Las fotografías de `ujelab-pf/` conservan sus originales locales; la web utiliza copias WebP y miniaturas en `src/assets/actividades/`. Los títulos son editoriales y los textos alternativos describen lo visible, sin identificar personas ni asignar distritos.
+
+La galería incluye una fotografía destacada que avanza cada siete segundos, dos vistas complementarias, selección por miniaturas, álbum completo y visor de toda la ventana. Las flechas del teclado permiten recorrer las fotografías ampliadas y Escape cierra el visor. El avance se pausa fuera de vista, con la pestaña oculta, al interactuar con la fotografía o al abrir el visor. La preferencia de movimiento reducido desactiva la reproducción y las animaciones. Las mismas imágenes funcionan en el HTML sin conexión.
 
 ## Datos del observatorio
 
@@ -40,11 +42,12 @@ El contenido de la galería está en `src/content/actividades.ts`. Cuando se rec
 - Los 22 campos admiten selección múltiple. Las opciones de un mismo campo se suman y los campos distintos se combinan. La búsqueda general coincide con todos los términos escritos en el conjunto de respuestas.
 - Los contadores de cada selector tienen en cuenta los demás filtros. El resultado general, las distribuciones y el mapa usan la selección completa.
 - Se incluyen todas las categorías, incluso las minoritarias. Los gráficos muestran las principales y agrupan el resto bajo «Otras respuestas», con un botón para consultar la lista completa. Las tablas permiten buscar y cargar más categorías.
+- Cada indicador permite elegir barras, columnas, anillo o circular. Las representaciones mantienen los mismos recuentos y porcentajes, y sus categorías permiten filtrar la consulta. La comparativa distrital ofrece barras y columnas con la base propia de cada distrito.
 - La comparación permite elegir distritos y cualquiera de los 22 indicadores. Su selección de distritos define el ámbito de la comparación y conserva los demás filtros. Cada distrito tiene su propia base porcentual.
 - Los enlaces conservan filtros, búsqueda, tema, tipo de vista e indicador de comparación. Los enlaces de la versión local requieren disponer de los archivos de revisión en el equipo de destino.
 - El CSV se guarda en UTF-8 con punto y coma e incluye todas las categorías de la consulta, sus bases y filtros. La comparación exporta el indicador elegido por distrito.
 - La opción de PDF abre la impresión del navegador. El informe usa los filtros activos y todas las secciones del censo. En campos extensos muestra diez categorías y el total de las restantes. La comparación imprime el indicador elegido para cada distrito.
-- La presentación utiliza la consulta activa, con hasta dos gráficos por diapositiva y controles de teclado. Las edades, niveles académicos y plazos se ordenan en su secuencia correspondiente.
+- La presentación ocupa toda la ventana y permite activar la pantalla completa del navegador. Recorre los 22 indicadores con flechas, selector o avance automático de nueve segundos; ofrece cuatro gráficos y vista de datos. Mantiene la consulta activa y admite la comparativa distrital. Las edades, niveles académicos y plazos se ordenan en su secuencia correspondiente. Escape cierra la presentación; en pantalla completa puede salir primero de ese modo.
 - Las denominaciones de profesiones, oficios, iglesias y talentos mantienen las variantes de escritura del censo. No se unifican automáticamente especialidades distintas.
 
 ## Desarrollo
@@ -58,6 +61,7 @@ Next.js, React y TypeScript con exportación estática.
 - `npm run check` verifica TypeScript después de la primera compilación.
 - `npm run build:web` genera únicamente la web pública en `out/`, como configura Vercel.
 - `npm run verificar` comprueba todos los módulos, el censo, los permisos, la compilación y la exportación sin operaciones remotas.
+- `npm run test:graficos` verifica 110 distribuciones, la conservación de los totales al agrupar categorías y la geometría de los gráficos circulares.
 
 Los importadores locales utilizan `@oai/artifact-tool` del entorno de Codex y reciben la ruta del Excel como argumento. `tools/censo.mjs` conserva el resumen histórico de la portada en `src/censo.json`. `tools/respuestas.mjs` genera `src/observatorio/respuestas.json` para las consultas combinadas.
 
@@ -121,4 +125,4 @@ La fase 7 prepara la primera publicación: SEO por página, vista previa de enla
 6. Red de talentos y profesionales.
 7. Cierre técnico y preparación de publicación; funcionalidades adicionales según su definición posterior.
 
-La revisión actual es local. La publicación, el dominio, las fotografías, las redes sociales y los datos de la directiva se incorporarán cuando se definan sus contenidos.
+Las fotografías recibidas están integradas en la galería nacional. El dominio propio, las redes sociales y los datos de la directiva se incorporarán cuando se definan sus contenidos.
