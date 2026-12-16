@@ -55,7 +55,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#fff"
               fontSize="14"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
               letterSpacing="3"
             >
               UJELAB
@@ -82,7 +82,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#21436d"
               fontSize="19"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
               fontWeight="700"
             >
               UJELAB
@@ -105,7 +105,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#f3e6c9"
               fontSize="14"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
             >
               MOMENTOS
             </text>
@@ -115,7 +115,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#fff"
               fontSize="10"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
               letterSpacing="2"
             >
               UJELAB
@@ -150,7 +150,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#21436d"
               fontSize="16"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
               fontWeight="700"
             >
               UJELAB
@@ -170,7 +170,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#f4d58d"
               fontSize="16"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
             >
               UJELAB
             </text>
@@ -185,7 +185,7 @@ export default function ProductVisual({
               textAnchor="middle"
               fill="#fff"
               fontSize="16"
-              fontFamily="sans-serif"
+              fontFamily="Montserrat, sans-serif"
             >
               LOS AMIGOS
             </text>

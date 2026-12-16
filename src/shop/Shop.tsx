@@ -190,7 +190,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
                     textAnchor="middle"
                     fill="#153d68"
                     fontSize="21"
-                    fontFamily="sans-serif"
+                    fontFamily="Montserrat, sans-serif"
                     fontWeight="700"
                   >
                     UJELAB
@@ -201,7 +201,7 @@ export default function Shop({ demo = false }: { demo?: boolean }) {
                     textAnchor="middle"
                     fill="#153d68"
                     fontSize="9"
-                    fontFamily="sans-serif"
+                    fontFamily="Montserrat, sans-serif"
                     letterSpacing="4"
                   >
                     SHOP

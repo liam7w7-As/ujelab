@@ -56,8 +56,8 @@
 }
 .church-hero h1 {
   font:
-    800 clamp(32px, 3.5vw, 48px)/1.16 Manrope,
-    DM,
+    800 clamp(32px, 3.5vw, 48px)/1.16 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.05em;
   margin: 22px 0 19px;
@@ -107,8 +107,8 @@
 }
 .church-hero-summary strong {
   font:
-    800 50px/1.1 Manrope,
-    DM,
+    800 50px/1.1 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.055em;
   color: white;
@@ -146,8 +146,8 @@
 }
 .church-workspace-heading h2 {
   font:
-    800 24px/1.25 Manrope,
-    DM,
+    800 24px/1.25 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.04em;
   margin: 11px 0 10px;
@@ -415,8 +415,8 @@
 }
 .church-empty h3 {
   font:
-    750 15px/1.5 Manrope,
-    DM,
+    750 15px/1.5 Montserrat,
+    Arial,
     sans-serif;
   color: #617fa0;
   margin: 17px 0 10px;
@@ -498,14 +498,14 @@
   width: 100%;
   background: radial-gradient(ellipse at 45% 55%, #fafcff, #e8f0f9);
   font:
-    11px DM,
+    11px Montserrat,
     Arial,
     sans-serif;
 }
 .church-map-shell .leaflet-container {
   background-color: #edf3fa;
   font:
-    11px DM,
+    11px Montserrat,
     Arial,
     sans-serif;
 }
@@ -534,7 +534,7 @@
 }
 .church-map-tooltip {
   font:
-    11px DM,
+    11px Montserrat,
     Arial,
     sans-serif;
   color: #4c7198;
@@ -708,8 +708,8 @@
 }
 .church-detail-dialog h2 {
   font:
-    800 22px/1.45 Manrope,
-    DM,
+    800 22px/1.45 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.025em;
   margin: 12px 0;
@@ -951,8 +951,8 @@
 }
 .church-admin-top h2 {
   font:
-    800 21px/1.25 Manrope,
-    DM,
+    800 21px/1.25 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.04em;
   margin: 0 0 10px;
@@ -996,8 +996,8 @@
 }
 .church-admin-stats strong {
   font:
-    800 30px/1 Manrope,
-    DM,
+    800 30px/1 Montserrat,
+    Arial,
     sans-serif;
   color: #31567f;
   grid-column: 1;
@@ -1156,8 +1156,8 @@
 }
 .church-admin-records h3 {
   font:
-    750 16px/1.55 Manrope,
-    DM,
+    750 16px/1.55 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.02em;
   color: #42638a;
@@ -1264,8 +1264,8 @@
 }
 .church-editor-heading h2 {
   font:
-    800 23px/1.3 Manrope,
-    DM,
+    800 23px/1.3 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.04em;
   color: #3b6089;

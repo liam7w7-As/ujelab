@@ -18,8 +18,7 @@
     "verificar": "npm run test:permisos && npm run test:iglesias && npm run test:shop && npm run test:talentos && npm run test:censo && npm run test:cierre && npm run build && npm run test:export"
   },
   "dependencies": {
-    "@fontsource-variable/dm-sans": "^5.3.1",
-    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/montserrat": "5.3.1",
     "@supabase/supabase-js": "^2.120.1",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.92.0",

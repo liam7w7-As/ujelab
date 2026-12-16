@@ -1,6 +1,23 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { brandImages, ShieldImage } from "../../brand-image";
 export const dynamic = "force-static";
+const fonts = await Promise.all(
+  ([400, 700] as const).map(async (weight) => ({
+    name: "Montserrat",
+    data: new Uint8Array(
+      await readFile(
+        join(
+          process.cwd(),
+          `node_modules/@fontsource/montserrat/files/montserrat-latin-${weight}-normal.woff`,
+        ),
+      ),
+    ).buffer,
+    weight,
+    style: "normal" as const,
+  })),
+);
 export async function GET() {
   const brands = await brandImages();
   return new ImageResponse(
@@ -12,6 +29,7 @@ export async function GET() {
         height: "100%",
         background: "#102e52",
         color: "#ffffff",
+        fontFamily: "Montserrat",
         padding: "54px 66px",
         position: "relative",
       }}
@@ -87,6 +105,6 @@ export async function GET() {
         Nuestra comunidad · Observatorio juvenil · Iglesias · Shop · Talentos
       </div>
     </div>,
-    { width: 1200, height: 630 },
+    { width: 1200, height: 630, fonts },
   );
 }

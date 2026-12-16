@@ -252,7 +252,7 @@
   margin-bottom: 11px;
 }
 .admin-heading h1 {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   font-weight: 800;
   letter-spacing: -0.045em;
   font-size: 29px;
@@ -308,7 +308,7 @@
 }
 .admin-stat > strong {
   display: block;
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   font-size: 35px;
   font-weight: 800;
   letter-spacing: -0.05em;
@@ -340,7 +340,7 @@
   z-index: 1;
 }
 .admin-feature h2 {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   color: white;
   letter-spacing: -0.035em;
   font-size: 23px;
@@ -647,7 +647,7 @@
 }
 .admin-district-card h2 {
   font-size: 19px;
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   letter-spacing: -0.04em;
   margin: 0 0 6px;
   font-weight: 800;
@@ -960,7 +960,7 @@
   margin-bottom: 7px;
 }
 .admin-dialog-heading h2 {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   font-size: 21px;
   font-weight: 800;
   letter-spacing: -0.035em;

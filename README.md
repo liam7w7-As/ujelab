@@ -23,7 +23,8 @@ La landing, el observatorio, el mapa vectorial y las demostraciones incluyen los
 
 - INELA aparece primero y UJELAB a su lado en la cabecera y en el pie de página. Las imágenes originales permanecen intactas. El SVG que muestra UJELAB encuadra el emblema entero retirando únicamente el margen transparente del archivo.
 - Las partículas responden al cursor y se expanden con un clic en el fondo. En dispositivos táctiles se reduce su cantidad. El movimiento se detiene cuando la portada queda fuera de la vista o la pestaña queda oculta. La preferencia del sistema para reducir movimiento desactiva las animaciones continuas.
-- El selector de distrito muestra un adelanto estadístico y abre los resultados de ese distrito en el observatorio.
+- La portada muestra Bolivia con los cuatro departamentos representados en el censo. El mapa destaca áreas departamentales; las ubicaciones exactas de iglesias se incorporan al directorio al verificarlas.
+- La tarjeta de comunidad comienza con las 816 respuestas nacionales y recorre los 15 distritos cada 6,5 segundos mientras está visible. Permite pausar y seleccionar un distrito manualmente; se detiene con el cursor, el foco, la pestaña oculta y la preferencia de movimiento reducido. Su enlace abre los resultados del ámbito mostrado en el observatorio.
 - Misión y visión proceden del artículo 2 del Reglamento UJELAB N.º 02 (2024). Los títulos de portada y las descripciones son propuestas editoriales para revisión institucional.
 - La sección de actividades utiliza ilustraciones provisionales. No hay fotografías de actividades cargadas todavía.
 
@@ -66,7 +67,7 @@ La verificación independiente de la fase 2 leyó directamente el XML del Excel 
 
 ## Identidad y fuentes
 
-Azul marino, azul institucional, blanco y dorado tomados como referencia del escudo recibido. Manrope y DM Sans se sirven localmente con licencia SIL Open Font License.
+Azul marino, azul institucional, blanco y dorado tomados como referencia del escudo recibido. Montserrat se sirve localmente con licencia SIL Open Font License.
 
 - Escudos originales de INELA y UJELAB proporcionados por el usuario.
 - Censo físico anónimo de UJELAB, hoja DATOS.

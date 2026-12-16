@@ -1,15 +1,41 @@
 @font-face {
-  font-family: DM;
-  src: url('../../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2')
-    format('woff2');
-  font-weight: 100 1000;
+  font-family: Montserrat;
+  src: url("../../node_modules/@fontsource/montserrat/files/montserrat-latin-400-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: Manrope;
-  src: url('../../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2')
-    format('woff2');
-  font-weight: 200 800;
+  font-family: Montserrat;
+  src: url("../../node_modules/@fontsource/montserrat/files/montserrat-latin-500-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Montserrat;
+  src: url("../../node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Montserrat;
+  src: url("../../node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Montserrat;
+  src: url("../../node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2")
+    format("woff2");
+  font-style: normal;
+  font-weight: 800;
   font-display: swap;
 }
 :root {
@@ -32,11 +58,14 @@ html {
 body {
   margin: 0;
   font:
-    16px DM,
+    16px Montserrat,
     Arial,
     sans-serif;
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
+}
+body .leaflet-container {
+  font-family: Montserrat, Arial, sans-serif;
 }
 a {
   color: inherit;
@@ -44,7 +73,8 @@ a {
 }
 button,
 select,
-input {
+input,
+textarea {
   font: inherit;
   color: inherit;
   background: none;
@@ -78,7 +108,7 @@ h2,
 h3,
 .brand,
 .stat strong {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
 }
 h1,
 h2,
@@ -187,7 +217,7 @@ footer .wrap,
   bottom: 0;
   left: 0;
   right: 0;
-  content: '';
+  content: "";
   height: 3px;
   background: #0957bb;
   border-radius: 2px;
@@ -231,7 +261,7 @@ footer .wrap,
   position: absolute;
   inset: 0;
   z-index: -2;
-  background-image: url('../assets/cordillera.jpg');
+  background-image: url("../assets/cordillera.jpg");
   background-position: center 78%;
   background-size: cover;
   filter: grayscale(1) contrast(1.23);
@@ -240,7 +270,7 @@ footer .wrap,
   mask-image: linear-gradient(165deg, transparent 16%, #0002 49%, #000 100%);
 }
 .hero:after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -455,7 +485,7 @@ footer .wrap {
   margin-bottom: 8px;
 }
 .kicker:before {
-  content: '';
+  content: "";
   width: 23px;
   height: 3px;
   background: #edab25;
@@ -508,7 +538,7 @@ footer .wrap {
   display: grid;
   place-items: center;
 }
-.switcher button[aria-pressed='true'] {
+.switcher button[aria-pressed="true"] {
   background: var(--blue);
   color: white;
 }
@@ -534,10 +564,10 @@ footer .wrap {
   outline-offset: -4px;
 }
 .topics button:hover,
-.topics button[aria-pressed='true'] {
+.topics button[aria-pressed="true"] {
   color: var(--blue);
 }
-.topics button[aria-pressed='true'] {
+.topics button[aria-pressed="true"] {
   border-color: var(--blue);
   font-weight: 740;
 }
@@ -755,7 +785,7 @@ th {
 }
 .districtList button:hover,
 .dept:hover,
-.dept[aria-pressed='true'] {
+.dept[aria-pressed="true"] {
   background: #eff5ff;
   color: var(--blue);
 }
@@ -1097,7 +1127,12 @@ dialog::backdrop {
     mask-image: linear-gradient(transparent 36%, #000 75%, #0000 98%);
   }
   .hero:after {
-    background: linear-gradient(160deg, #031c46a6 15%, transparent 60%, #031d4fa1);
+    background: linear-gradient(
+      160deg,
+      #031c46a6 15%,
+      transparent 60%,
+      #031d4fa1
+    );
   }
   .charts {
     grid-template-columns: 1fr;
@@ -1389,7 +1424,7 @@ dialog::backdrop {
     background: #e8eef7;
     min-height: 44px;
   }
-  .topics button[aria-pressed='true'] {
+  .topics button[aria-pressed="true"] {
     color: #fff;
     background: var(--blue);
   }
@@ -1460,7 +1495,7 @@ dialog::backdrop {
     gap: 16px;
   }
   .report:before {
-    content: 'UJELAB     /     Observatorio Juvenil';
+    content: "UJELAB     /     Observatorio Juvenil";
     display: block;
     color: #11488f;
     font-size: 18px;
@@ -1468,7 +1503,7 @@ dialog::backdrop {
     margin-bottom: 16px;
   }
   .report:after {
-    content: 'Fuente · Censo nacional de UJELAB. Porcentajes sobre las respuestas del ámbito seleccionado.';
+    content: "Fuente · Censo nacional de UJELAB. Porcentajes sobre las respuestas del ámbito seleccionado.";
     font-size: 12px;
   }
   .scope {

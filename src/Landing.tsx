@@ -1,17 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  BookOpen,
-  ChevronDown,
   Church,
   Compass,
   Globe2,
   Heart,
-  HeartHandshake,
   MapPin,
   Sparkles,
   UsersRound,
@@ -21,13 +18,13 @@ import SiteFooter from "./components/SiteFooter";
 import { UjelabMark, InelaMark } from "./components/Identity";
 import ParticleField from "./components/ParticleField";
 import ActivityGallery from "./components/ActivityGallery";
-import { data, districts, pct, slug } from "./resultados";
+import CommunityCensus from "./components/CommunityCensus";
+import PresenceMap from "./components/PresenceMap";
+import { data, districts } from "./resultados";
 import { pageHref } from "./navigation";
 
 export default function Landing() {
   const root = useRef<HTMLDivElement>(null);
-  const [selected, setSelected] = useState("El Alto");
-  const district = districts.find((d) => d.name === selected)!;
   useEffect(() => {
     const target = document.getElementById(window.location.hash.slice(1));
     const scrollFrame = target
@@ -105,36 +102,7 @@ export default function Landing() {
                 </small>
               </div>
             </div>
-            <div className="hero-emblem-stage">
-              <div className="emblem-halo" aria-hidden="true" />
-              <div className="emblem-orbit orbit-one" aria-hidden="true">
-                <i />
-              </div>
-              <div className="emblem-orbit orbit-two" aria-hidden="true">
-                <i />
-              </div>
-              <div className="emblem-corner corner-one" aria-hidden="true" />
-              <div className="emblem-corner corner-two" aria-hidden="true" />
-              <div className="emblem-float">
-                <UjelabMark className="hero-emblem" />
-              </div>
-              <span className="orbit-label label-faith">
-                <BookOpen size={17} />
-                Fe
-              </span>
-              <span className="orbit-label label-community">
-                <UsersRound size={18} />
-                Comunidad
-              </span>
-              <span className="orbit-label label-service">
-                <HeartHandshake size={18} />
-                Servicio
-              </span>
-              <div className="emblem-caption">
-                <span />
-                Conectados para servir
-              </div>
-            </div>
+            <PresenceMap />
           </div>
           <div className="wrap hero-bottom">
             <a href="#nosotros">
@@ -299,63 +267,7 @@ export default function Landing() {
                 Resultados públicos y de libre consulta
               </span>
             </div>
-            <div className="community-board" data-reveal>
-              <div className="board-top">
-                <span>
-                  <span className="board-dot" />
-                  Censo nacional
-                </span>
-                <span>UJELAB</span>
-              </div>
-              <label className="district-picker">
-                <MapPin size={19} />
-                <select
-                  aria-label="Explorar un distrito"
-                  value={selected}
-                  onChange={(e) => setSelected(e.target.value)}
-                >
-                  {districts.map((d) => (
-                    <option key={d.name}>{d.name}</option>
-                  ))}
-                </select>
-                <ChevronDown size={17} />
-              </label>
-              <div className="district-highlight" key={selected}>
-                <div>
-                  <strong>{district.n}</strong>
-                  <span>respuestas de {district.name}</span>
-                </div>
-                <div
-                  className="district-progress"
-                  style={
-                    {
-                      "--share": (district.n / data.total) * 100 + "%",
-                    } as React.CSSProperties
-                  }
-                >
-                  <span>
-                    <b>{pct(district.n)}</b>
-                    <small>del censo</small>
-                  </span>
-                </div>
-              </div>
-              <div className="board-bars" aria-hidden="true">
-                {districts.map((d) => (
-                  <i
-                    key={d.name}
-                    className={selected === d.name ? "selected" : ""}
-                    style={{ height: (d.n / districts[0].n) * 72 + 8 + "%" }}
-                  />
-                ))}
-              </div>
-              <a
-                className="board-link"
-                href={pageHref("observatorio", "?distrito=" + slug(selected))}
-              >
-                Explorar los resultados de {district.name}
-                <ArrowUpRight size={19} />
-              </a>
-            </div>
+            <CommunityCensus />
           </div>
         </section>
 

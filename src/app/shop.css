@@ -160,7 +160,8 @@
 }
 .shop-hero h1 {
   font:
-    800 clamp(48px, 5.5vw, 85px)/1.1 Manrope,
+    800 clamp(48px, 5.5vw, 85px)/1.1 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.065em;
   margin: 24px 0;
@@ -1075,7 +1076,7 @@
 }
 .shop-message-preview textarea {
   font:
-    12px DM,
+    12px Montserrat,
     sans-serif;
   line-height: 1.7;
   display: block;

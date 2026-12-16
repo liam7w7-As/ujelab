@@ -16,7 +16,7 @@
   align-items: center;
   gap: 4px;
   color: #a6bfdf;
-  font-size: 11px;
+  font-size: 14px;
   margin-bottom: 22px;
 }
 .o-back:hover {
@@ -32,7 +32,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 10px;
+  font-size: 13px;
   text-transform: uppercase;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -40,8 +40,8 @@
 }
 .o-intro h1 {
   font:
-    780 clamp(30px, 3.35vw, 47px)/1.18 Manrope,
-    DM,
+    780 clamp(30px, 3.35vw, 47px)/1.18 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.042em;
   margin: 12px 0;
@@ -52,7 +52,7 @@
 }
 .o-intro p {
   color: #b6cbe5;
-  font-size: 14px;
+  font-size: 16px;
   max-width: 590px;
   line-height: 1.65;
 }
@@ -70,7 +70,7 @@
   padding: 0 16px;
   border: 1px solid #9cbee33b;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 14px;
   color: #e7f1ff;
   font-weight: 600;
 }
@@ -82,7 +82,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
-  font-size: 10px;
+  font-size: 13px;
   color: #9cb9dc;
   margin-top: 22px;
 }
@@ -94,9 +94,9 @@
 }
 .o-workspace {
   display: grid;
-  grid-template-columns: 265px minmax(0, 1fr);
+  grid-template-columns: 290px minmax(0, 1fr);
   align-items: start;
-  gap: 28px;
+  gap: 24px;
   width: min(1340px, 93%);
   padding: 32px 0 50px;
   scroll-margin-top: 107px;
@@ -127,13 +127,13 @@
   align-items: center;
   gap: 8px;
   font:
-    750 16px DM,
+    750 16px Montserrat,
     Arial,
     sans-serif;
   letter-spacing: 0;
 }
 .filters-title h2 > span {
-  font-size: 10px;
+  font-size: 13px;
   border: 1px solid #e1e7f1;
   background: #f6f8fc;
   border-radius: 5px;
@@ -144,13 +144,13 @@
   display: flex;
   align-items: center;
   gap: 3px;
-  font-size: 10px;
+  font-size: 13px;
   color: #587196;
 }
 .filters-help {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.65;
-  color: #708298;
+  color: #566c87;
   margin-bottom: 15px;
 }
 .filter-locator {
@@ -167,7 +167,7 @@
 .filter-locator > input {
   width: 100%;
   min-width: 0;
-  font-size: 11px;
+  font-size: 14px;
 }
 .filter-section {
   border-top: 1px solid #e4e9f1;
@@ -179,7 +179,7 @@
   gap: 9px;
   padding: 15px 0;
   cursor: pointer;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 750;
   color: #415b7b;
   list-style: none;
@@ -192,7 +192,7 @@
   align-items: center;
   gap: 6px;
   color: #2a63ad;
-  font-size: 10px;
+  font-size: 13px;
 }
 .filter-section[open] > summary svg {
   transform: rotate(180deg);
@@ -218,17 +218,17 @@
   min-width: 0;
 }
 .facet-toggle b {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 650;
   display: block;
   line-height: 1.4;
 }
 .facet-toggle small {
   display: block;
-  font-size: 10px;
-  color: #7f8da0;
+  font-size: 13px;
+  color: #566c87;
   margin-top: 3px;
-  max-width: 186px;
+  max-width: 210px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -236,7 +236,7 @@
 .facet-toggle > svg {
   color: #7590af;
 }
-.facet-toggle[aria-expanded='true'] {
+.facet-toggle[aria-expanded="true"] {
   background: #f4f8fe;
 }
 .facet-options {
@@ -256,7 +256,7 @@
 .facet-search > input {
   width: 100%;
   min-width: 0;
-  font-size: 11px;
+  font-size: 14px;
 }
 .facet-values {
   max-height: 210px;
@@ -267,8 +267,8 @@
   display: flex;
   align-items: flex-start;
   gap: 7px;
-  min-height: 30px;
-  padding: 6px 3px;
+  min-height: 38px;
+  padding: 8px 3px;
   cursor: pointer;
   border-radius: 4px;
 }
@@ -286,14 +286,14 @@
   cursor: pointer;
 }
 .facet-values > label > span {
-  font-size: 11px;
+  font-size: 14px;
   color: #566e8b;
   flex: 1;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
 .facet-values > label > b {
-  font-size: 10px;
+  font-size: 13px;
   color: #466993;
   margin-left: auto;
   padding: 1px 3px;
@@ -302,7 +302,7 @@
   opacity: 0.59;
 }
 .facet-values > p {
-  font-size: 11px;
+  font-size: 14px;
   padding: 6px;
 }
 .facet-bottom {
@@ -312,7 +312,7 @@
   padding-top: 5px;
 }
 .facet-bottom > button {
-  font-size: 9px;
+  font-size: 12px;
   color: #245fa7;
   padding: 3px 0;
 }
@@ -330,7 +330,7 @@
   margin-bottom: 19px;
 }
 .o-result-top .kicker {
-  font-size: 9px;
+  font-size: 12px;
   margin-bottom: 5px;
 }
 .o-result-top h2 {
@@ -341,7 +341,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 13px;
   color: #6681a0;
   white-space: nowrap;
   padding-bottom: 3px;
@@ -375,21 +375,21 @@
 }
 .o-kpis strong {
   font:
-    800 30px/1.12 Manrope,
-    DM,
+    800 30px/1.12 Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.045em;
   margin: 2px 0 5px;
 }
 .o-kpis span {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 650;
   color: #48617d;
   line-height: 1.4;
 }
 .o-kpis small {
-  font-size: 10px;
-  color: #7b8da3;
+  font-size: 13px;
+  color: #566c87;
   line-height: 1.35;
 }
 .o-controls {
@@ -411,7 +411,7 @@
   color: #7d90a9;
 }
 .o-global-search > input {
-  font-size: 12px;
+  font-size: 14px;
   min-width: 0;
   width: 100%;
 }
@@ -437,14 +437,14 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 650;
   min-height: 33px;
   padding: 0 11px;
   border-radius: 6px;
   color: #67809f;
 }
-.o-views > button[aria-pressed='true'] {
+.o-views > button[aria-pressed="true"] {
   background: #fff;
   color: #1856a4;
   box-shadow: 0 1px 4px #12355818;
@@ -458,7 +458,7 @@
   justify-content: space-between;
   gap: 15px;
   min-height: 44px;
-  font-size: 11px;
+  font-size: 14px;
   color: #75879f;
 }
 .o-query-status b {
@@ -468,7 +468,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  font-size: 10px;
+  font-size: 13px;
   color: #3971b3;
 }
 .o-active-filters {
@@ -489,7 +489,7 @@
   color: #1f589b;
   padding: 6px 9px;
   border-radius: 6px;
-  font-size: 10px;
+  font-size: 13px;
   text-align: left;
   max-width: 100%;
   line-height: 1.6;
@@ -516,7 +516,7 @@
   align-items: center;
   justify-content: center;
   gap: 7px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 650;
   color: #667d99;
   padding: 10px;
@@ -524,11 +524,11 @@
   border-radius: 6px;
   line-height: 1.3;
 }
-.o-theme-nav button[aria-pressed='true'] {
+.o-theme-nav button[aria-pressed="true"] {
   background: #1555aa;
   color: #fff;
 }
-.o-theme-nav button:hover:not([aria-pressed='true']) {
+.o-theme-nav button:hover:not([aria-pressed="true"]) {
   background: #f0f5fc;
 }
 .o-theme-heading {
@@ -543,8 +543,8 @@
   letter-spacing: -0.025em;
 }
 .o-theme-heading > span {
-  font-size: 10px;
-  color: #7c8ea4;
+  font-size: 13px;
+  color: #566c87;
 }
 .o-distributions {
   display: grid;
@@ -573,8 +573,8 @@
   line-height: 1.45;
 }
 .o-card-title > span {
-  font-size: 9px;
-  color: #8a9bb0;
+  font-size: 12px;
+  color: #566c87;
   white-space: nowrap;
   padding-top: 4px;
 }
@@ -597,7 +597,7 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.5;
   margin-bottom: 7px;
 }
@@ -606,17 +606,17 @@
   flex: 1;
 }
 .o-bar > span > b {
-  font-size: 11px;
+  font-size: 14px;
   color: #234c7b;
 }
 .o-bar > span > small {
   min-width: 49px;
   text-align: right;
   color: #7188a4;
-  font-size: 10px;
+  font-size: 13px;
   padding-top: 1px;
 }
-.o-bar[aria-pressed='true'] > span > span {
+.o-bar[aria-pressed="true"] > span > span {
   font-weight: 700;
   color: #155aac;
 }
@@ -644,7 +644,7 @@
 }
 .o-chart-hint {
   margin-top: 17px;
-  font-size: 10px;
+  font-size: 13px;
   color: #7890ac;
 }
 .o-ring-layout {
@@ -673,14 +673,14 @@
 }
 .o-ring b {
   font:
-    800 29px Manrope,
-    DM,
+    800 29px Montserrat,
+    Arial,
     sans-serif;
   letter-spacing: -0.05em;
 }
 .o-ring small {
-  font-size: 10px;
-  color: #8294ac;
+  font-size: 13px;
+  color: #566c87;
   margin-top: 3px;
 }
 .o-ring-legend {
@@ -692,7 +692,7 @@
   align-items: flex-start;
   gap: 7px;
   text-align: left;
-  font-size: 11px;
+  font-size: 14px;
 }
 .o-ring-legend button > i {
   width: 8px;
@@ -712,10 +712,10 @@
   letter-spacing: -0.04em;
 }
 .o-ring-legend small {
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 0;
-  color: #8596ab;
+  color: #566c87;
   margin-top: 3px;
 }
 .o-ring-legend button:disabled {
@@ -734,7 +734,7 @@
 .distribution-search input {
   width: 100%;
   min-width: 0;
-  font-size: 11px;
+  font-size: 14px;
 }
 .distribution-table {
   width: 100%;
@@ -744,12 +744,12 @@
 .distribution-table table {
   table-layout: fixed;
   width: 100%;
-  font-size: 11px;
+  font-size: 14px;
 }
 .distribution-table th {
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 600;
-  color: #8191a6;
+  color: #566c87;
 }
 .distribution-table th:first-child {
   width: 57%;
@@ -770,10 +770,10 @@
   text-align: left;
   width: 100%;
   overflow-wrap: anywhere;
-  font-size: 11px;
+  font-size: 14px;
 }
 .distribution-table td > button:hover,
-.distribution-table td > button[aria-pressed='true'] {
+.distribution-table td > button[aria-pressed="true"] {
   color: #1358ac;
   text-decoration: underline;
 }
@@ -781,7 +781,7 @@
   color: #4d6685;
 }
 .distribution-table > p {
-  font-size: 11px;
+  font-size: 14px;
   margin-top: 12px;
 }
 .distribution-bottom {
@@ -797,13 +797,13 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 13px;
   color: #3873b6;
 }
 .chart-empty {
   padding: 20px 0;
   color: #8192a8;
-  font-size: 12px;
+  font-size: 14px;
 }
 .o-bottom-note {
   display: flex;
@@ -813,8 +813,8 @@
   padding-top: 22px;
   margin-top: 24px;
   border-top: 1px solid #dfe6f1;
-  font-size: 10px;
-  color: #7f90a7;
+  font-size: 13px;
+  color: #566c87;
 }
 .o-bottom-note > button {
   display: flex;
@@ -837,7 +837,7 @@
   font-size: 20px;
 }
 .o-empty > p {
-  font-size: 13px;
+  font-size: 15px;
   max-width: 450px;
   margin: 13px auto 23px;
 }
@@ -858,16 +858,16 @@
   width: 100%;
   filter: drop-shadow(0 6px 10px #12345b09);
 }
-.census-map g[role='button'] {
+.census-map g[role="button"] {
   cursor: pointer;
 }
-.census-map g[role='button']:hover path {
+.census-map g[role="button"]:hover path {
   fill: #d9aa50;
 }
-.census-map g[role='button']:focus-visible {
+.census-map g[role="button"]:focus-visible {
   outline: none;
 }
-.census-map g[role='button']:focus-visible path {
+.census-map g[role="button"]:focus-visible path {
   stroke: #111e35;
   stroke-width: 3;
 }
@@ -877,12 +877,12 @@
   gap: 9px;
   padding: 13px 3px;
   border-bottom: 1px solid #e2e9f2;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.5;
   width: 100%;
   text-align: left;
 }
-.department-list > button[aria-pressed='true'] {
+.department-list > button[aria-pressed="true"] {
   color: #b47e1c;
   font-weight: 750;
 }
@@ -896,16 +896,16 @@
   min-width: 47px;
   text-align: right;
   color: #7d91ad;
-  font-size: 10px;
+  font-size: 13px;
 }
 .o-fine {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.75;
   color: #7087a4;
 }
 .department-list .o-fine {
   margin-top: 18px;
-  font-size: 10px;
+  font-size: 13px;
 }
 .comparison {
   display: grid;
@@ -915,7 +915,7 @@
   margin-bottom: 9px;
 }
 .compare-settings > p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   color: #71839d;
 }
@@ -923,7 +923,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: 11px;
+  font-size: 14px;
   color: #5d7495;
   margin: 19px 0;
 }
@@ -935,7 +935,7 @@
   border-radius: 6px;
   min-width: 0;
   max-width: 100%;
-  font-size: 12px;
+  font-size: 14px;
 }
 .compare-picks {
   display: flex;
@@ -950,7 +950,7 @@
   padding: 5px 8px;
   border: 1px solid #dce5f2;
   border-radius: 6px;
-  font-size: 10px;
+  font-size: 13px;
   color: #68819d;
   cursor: pointer;
 }
@@ -979,7 +979,7 @@
   grid-template-columns: 8px 1fr;
   gap: 4px 7px;
   align-items: center;
-  font-size: 11px;
+  font-size: 14px;
 }
 .compare-legend i {
   width: 8px;
@@ -991,8 +991,8 @@
 }
 .compare-legend small {
   grid-column: 2;
-  font-size: 10px;
-  color: #7a8fa9;
+  font-size: 13px;
+  color: #566c87;
 }
 .compare-rows {
   display: grid;
@@ -1000,7 +1000,7 @@
 }
 .compare-category h4 {
   margin: 0 0 10px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 650;
   overflow-wrap: anywhere;
 }
@@ -1010,7 +1010,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 9px;
-  font-size: 10px;
+  font-size: 13px;
 }
 .compare-bar > span:first-child {
   color: #7890ab;
@@ -1018,13 +1018,13 @@
 }
 .compare-bar b {
   text-align: right;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 650;
 }
 .compare-bar small {
   text-align: right;
-  color: #8b9bb0;
-  font-size: 10px;
+  color: #566c87;
+  font-size: 13px;
 }
 .compare-track {
   height: 7px;
@@ -1040,7 +1040,7 @@
 }
 .comparison-chart > .o-fine {
   margin-top: 23px;
-  font-size: 10px;
+  font-size: 13px;
 }
 .filters-dialog {
   inset: 0 0 0 auto;
@@ -1064,7 +1064,7 @@
   align-items: center;
   justify-content: space-between;
   color: #5f7593;
-  font-size: 12px;
+  font-size: 14px;
 }
 .drawer-title button {
   display: grid;
@@ -1083,11 +1083,11 @@
 }
 .filters-dialog .facet-values > label > span,
 .filters-dialog .facet-toggle b {
-  font-size: 12px;
+  font-size: 14px;
 }
 .filters-dialog .facet-toggle small {
   max-width: 230px;
-  font-size: 11px;
+  font-size: 14px;
 }
 .drawer-footer {
   position: sticky;
@@ -1110,7 +1110,7 @@
   position: relative;
 }
 .o-dialog-inner > .kicker {
-  font-size: 9px;
+  font-size: 12px;
   margin: 4px 33px 14px 0;
 }
 .o-dialog h2 {
@@ -1118,7 +1118,7 @@
   margin-bottom: 16px;
 }
 .o-dialog p {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
   margin: 13px 0;
   color: #657c98;
@@ -1127,7 +1127,7 @@
   text-decoration: underline;
 }
 .o-dialog .o-fine {
-  font-size: 11px;
+  font-size: 14px;
 }
 .export-options {
   display: grid;
@@ -1152,14 +1152,14 @@
 }
 .export-option b {
   display: block;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.4;
 }
 .export-option small {
   display: block;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.65;
-  color: #7d91ab;
+  color: #566c87;
   margin-top: 5px;
 }
 .export-option:hover {
@@ -1168,7 +1168,7 @@
 .share-url {
   display: grid;
   gap: 10px;
-  font-size: 11px;
+  font-size: 14px;
   color: #66819e;
   margin: 20px 0;
 }
@@ -1178,7 +1178,7 @@
   background: #f8faff;
   border-radius: 7px;
   padding: 12px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .o-presentation {
@@ -1226,7 +1226,7 @@
   color: #fff;
 }
 .o-slide-controls b {
-  font-size: 12px;
+  font-size: 14px;
 }
 .print-report {
   display: none;
@@ -1258,17 +1258,17 @@
     font-size: 27px;
   }
   .o-kpis span {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-kpis small {
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-views > button {
     padding-inline: 9px;
   }
   .o-theme-nav > button {
     padding: 10px 7px;
-    font-size: 10px;
+    font-size: 13px;
     gap: 5px;
   }
   .o-theme-nav svg {
@@ -1284,7 +1284,7 @@
     font-size: 15px;
   }
   .o-card-title > span {
-    font-size: 8px;
+    font-size: 12px;
   }
   .o-ring-layout {
     gap: 12px;
@@ -1320,7 +1320,7 @@
     background: #fff;
     border: 1px solid #dce4f1;
     border-radius: 8px;
-    font-size: 12px;
+    font-size: 14px;
     white-space: nowrap;
   }
   .o-filter-button > b {
@@ -1332,7 +1332,7 @@
     background: #eaf1fd;
     border-radius: 4px;
     color: #1756ac;
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-kpis {
     gap: 13px;
@@ -1344,10 +1344,10 @@
     font-size: 33px;
   }
   .o-kpis span {
-    font-size: 12px;
+    font-size: 14px;
   }
   .o-kpis small {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-card {
     padding: 23px;
@@ -1356,17 +1356,17 @@
     font-size: 17px;
   }
   .o-card-title > span {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-bar > span:first-child,
   .o-bar > span > b {
-    font-size: 12px;
+    font-size: 14px;
   }
   .o-bar > span > small {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-theme-nav > button {
-    font-size: 12px;
+    font-size: 14px;
     padding: 11px 8px;
   }
   .o-ring-layout {
@@ -1377,7 +1377,7 @@
     padding: 20px;
   }
   .o-ring-legend button {
-    font-size: 12px;
+    font-size: 14px;
   }
   .o-ring-legend strong {
     font-size: 18px;
@@ -1390,7 +1390,7 @@
     align-items: stretch;
   }
   .o-intro-actions > button {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-intro p {
     max-width: 540px;
@@ -1402,7 +1402,7 @@
     max-width: 470px;
   }
   .o-intro p {
-    font-size: 13px;
+    font-size: 15px;
   }
   .o-intro-actions > button {
     padding: 0 12px;
@@ -1417,7 +1417,7 @@
     gap: 5px;
   }
   .o-theme-nav > button {
-    font-size: 11px;
+    font-size: 14px;
     justify-content: flex-start;
     padding: 10px 8px;
   }
@@ -1431,10 +1431,10 @@
     font-size: 27px;
   }
   .o-kpis span {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-kpis small {
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-kpis > article > svg {
     display: none;
@@ -1447,15 +1447,17 @@
     flex-basis: calc(100% - 112px);
   }
   .o-views {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     width: 100%;
     gap: 4px;
   }
   .o-views > button {
-    flex: 1;
-    padding-inline: 12px;
+    min-width: 0;
+    padding-inline: 6px;
   }
   .o-views > button > span {
-    font-size: 12px;
+    font-size: 14px;
   }
   .o-distributions {
     gap: 13px;
@@ -1468,7 +1470,7 @@
   }
   .o-card-title > span {
     display: block;
-    font-size: 9px;
+    font-size: 12px;
     margin-top: 3px;
   }
   .o-ring-layout {
@@ -1483,19 +1485,19 @@
     gap: 16px;
   }
   .o-ring-legend button {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-ring-legend strong {
     font-size: 15px;
   }
   .o-theme-heading > span {
-    font-size: 9px;
+    font-size: 12px;
   }
   .territory-layout {
     gap: 20px;
   }
   .o-source {
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-result-top h2 {
     font-size: 26px;
@@ -1520,13 +1522,13 @@
   }
   .o-back {
     margin-bottom: 20px;
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-intro-row {
     display: block;
   }
   .o-eyebrow {
-    font-size: 8px;
+    font-size: 12px;
   }
   .o-intro h1 {
     font-size: 32px;
@@ -1540,10 +1542,10 @@
   }
   .o-intro-actions > button {
     min-height: 37px;
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-source-label {
-    font-size: 8px;
+    font-size: 12px;
     gap: 6px;
     margin-top: 19px;
   }
@@ -1553,7 +1555,7 @@
     align-items: center;
   }
   .o-result-top .kicker {
-    font-size: 7.5px;
+    font-size: 11px;
   }
   .o-result-top h2 {
     font-size: 22px;
@@ -1584,10 +1586,10 @@
     font-size: 28px;
   }
   .o-kpis span {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-kpis small {
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-kpis > article > svg {
     display: block;
@@ -1598,10 +1600,10 @@
     gap: 7px;
   }
   .o-global-search > input {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-filter-button {
-    font-size: 11px;
+    font-size: 14px;
     padding-inline: 11px;
     min-height: 42px;
   }
@@ -1609,7 +1611,7 @@
     gap: 8px;
   }
   .o-query-status {
-    font-size: 10px;
+    font-size: 13px;
     gap: 10px;
     align-items: center;
     padding: 9px 0;
@@ -1627,7 +1629,7 @@
     height: 15px;
   }
   .o-active-filters > button {
-    font-size: 9px;
+    font-size: 12px;
     gap: 5px;
   }
   .o-active-filters button > span {
@@ -1641,7 +1643,7 @@
   .o-theme-nav > button {
     padding: 10px 9px;
     min-height: 36px;
-    font-size: 10px;
+    font-size: 13px;
     gap: 7px;
   }
   .o-theme-nav > button:last-child {
@@ -1657,7 +1659,7 @@
   .o-theme-heading > span {
     display: block;
     margin-top: 6px;
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-distributions {
     grid-template-columns: 1fr;
@@ -1675,7 +1677,7 @@
     font-size: 16px;
   }
   .o-card-title > span {
-    font-size: 8px;
+    font-size: 12px;
     margin: 1px 0 0;
   }
   .distribution {
@@ -1683,10 +1685,10 @@
   }
   .o-bar > span:first-child,
   .o-bar > span > b {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-bar > span > small {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-ring-layout {
     min-height: 187px;
@@ -1697,7 +1699,7 @@
     padding: 17px;
   }
   .o-ring-legend button {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-ring-legend strong {
     font-size: 17px;
@@ -1707,15 +1709,15 @@
   }
   .o-bottom-note {
     align-items: flex-start;
-    font-size: 9px;
+    font-size: 12px;
     gap: 15px;
     line-height: 1.8;
   }
   .o-bottom-note > button {
-    font-size: 9px;
+    font-size: 12px;
   }
   .o-chart-hint {
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.7;
   }
   .territory-layout {
@@ -1726,7 +1728,7 @@
     max-height: 320px;
   }
   .department-list > button {
-    font-size: 11px;
+    font-size: 14px;
   }
   .o-empty {
     padding: 37px 20px;
@@ -1736,26 +1738,26 @@
     line-height: 1.45;
   }
   .o-empty > p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .comparison-metric {
     display: block;
-    font-size: 10px;
+    font-size: 13px;
   }
   .comparison-metric > select {
     display: block;
     width: 100%;
-    font-size: 11px;
+    font-size: 14px;
     margin-top: 8px;
   }
   .compare-settings > p {
-    font-size: 11px;
+    font-size: 14px;
   }
   .compare-picks {
     gap: 6px;
   }
   .compare-picks > label {
-    font-size: 9px;
+    font-size: 12px;
     min-height: 30px;
   }
   .compare-bar {
@@ -1765,10 +1767,10 @@
   .compare-bar > span:first-child,
   .compare-bar > b,
   .compare-bar > small {
-    font-size: 9px;
+    font-size: 12px;
   }
   .compare-category h4 {
-    font-size: 11px;
+    font-size: 14px;
   }
   .compare-legend {
     gap: 14px 22px;
@@ -1780,15 +1782,15 @@
     font-size: 24px;
   }
   .o-dialog-inner > .kicker {
-    font-size: 7.5px;
+    font-size: 11px;
     margin-right: 20px;
     letter-spacing: 0.1em;
   }
   .o-dialog p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .o-dialog .o-fine {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-dialog .close {
     right: 12px;
@@ -1801,10 +1803,10 @@
     gap: 11px;
   }
   .export-option > b {
-    font-size: 12px;
+    font-size: 14px;
   }
   .export-option small {
-    font-size: 9px;
+    font-size: 12px;
   }
   .export-option > svg:first-child {
     width: 23px;
@@ -1825,18 +1827,21 @@
     padding: 21px;
   }
   .filters-dialog .facet-toggle b {
-    font-size: 12px;
+    font-size: 14px;
   }
   .filters-dialog .filters-title h2 {
     font-size: 17px;
   }
 }
 @media (max-width: 355px) {
+  .o-views > button > svg {
+    display: none;
+  }
   .o-intro h1 {
     font-size: 29px;
   }
   .o-source-label {
-    font-size: 7px;
+    font-size: 11px;
   }
   .o-result-top h2 {
     font-size: 20px;
@@ -1845,13 +1850,13 @@
     padding: 14px;
   }
   .o-kpis span {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-kpis strong {
     font-size: 26px;
   }
   .o-global-search > input {
-    font-size: 10px;
+    font-size: 13px;
   }
   .o-card {
     padding: 18px;
@@ -1863,14 +1868,14 @@
     font-size: 15px;
   }
   .o-card-title > span {
-    font-size: 7px;
+    font-size: 11px;
   }
   .distribution-table th {
-    font-size: 9px;
+    font-size: 12px;
   }
   .distribution-table td,
   .distribution-table td > button {
-    font-size: 10px;
+    font-size: 13px;
   }
 }
 @media print {
@@ -1890,7 +1895,7 @@
   }
   .observatory-page .print-report {
     display: block;
-    font-family: DM, Arial, sans-serif;
+    font-family: Montserrat, Arial, sans-serif;
     color: #142c4c;
   }
   .print-heading {

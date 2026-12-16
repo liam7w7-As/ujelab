@@ -30,7 +30,7 @@ main:focus {
   isolation: isolate;
 }
 .status-orbit span {
-  font-family: Manrope, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   font-weight: 800;
   font-size: clamp(85px, 12vw, 150px);
   letter-spacing: -0.08em;

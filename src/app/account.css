@@ -84,7 +84,7 @@
   z-index: 1;
 }
 .account-story h1 {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   font-size: clamp(38px, 4.1vw, 55px);
   font-weight: 800;
   line-height: 1.18;
@@ -153,7 +153,7 @@
   margin-bottom: 13px;
 }
 .account-card h2 {
-  font-family: Manrope, DM, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   letter-spacing: -0.045em;
   font-size: 31px;
   line-height: 1.2;
