@@ -20,6 +20,7 @@ import ParticleField from "./components/ParticleField";
 import ActivityGallery from "./components/ActivityGallery";
 import CommunityCensus from "./components/CommunityCensus";
 import PresenceMap from "./components/PresenceMap";
+import AnimatedCount from "./components/AnimatedCount";
 import { data, districts } from "./resultados";
 import { pageHref } from "./navigation";
 
@@ -90,7 +91,7 @@ export default function Landing() {
                   Conoce UJELAB <ArrowRight size={20} />
                 </a>
                 <a className="hero-secondary" href={pageHref("observatorio")}>
-                  Explora el censo <ArrowUpRight size={19} />
+                  Explora el Observatorio <ArrowUpRight size={19} />
                 </a>
               </div>
               <div className="hero-signature">
@@ -120,36 +121,48 @@ export default function Landing() {
 
         <section
           className="home-census-strip"
-          aria-label="Panorama del censo nacional"
+          id="juventud-en-cifras"
+          aria-label="Nuestra comunidad en cifras"
         >
           <div className="wrap census-strip-inner">
             <div className="census-strip-title">
-              <span className="tiny-label">Conoce nuestra juventud</span>
+              <span className="tiny-label">UJELAB en Bolivia</span>
               <a href={pageHref("observatorio")}>
-                Censo nacional <ArrowUpRight size={17} />
+                Nuestra comunidad <ArrowUpRight size={17} />
               </a>
             </div>
             {[
-              { n: data.total, label: "respuestas al censo" },
-              { n: districts.length, label: "distritos representados" },
+              { n: data.total, label: "jóvenes" },
+              { n: districts.length, label: "distritos" },
               {
                 n: data.areas.filter((a) => a.name !== "Sin departamento")
                   .length,
-                label: "departamentos con respuestas",
+                label: "departamentos",
               },
-            ].map((s) => (
+            ].map((s, index) => (
               <div className="strip-stat" key={s.label}>
-                <strong>{s.n}</strong>
+                <strong>
+                  <AnimatedCount value={s.n} delay={index * 220} />
+                </strong>
                 <span>{s.label}</span>
               </div>
             ))}
             <a
               className="strip-link"
               href={pageHref("observatorio")}
-              aria-label="Ver los resultados del censo"
+              aria-label="Conocer a nuestra juventud en el Observatorio"
             >
               <ArrowUpRight size={23} />
             </a>
+          </div>
+          <div className="wrap strip-source">
+            <span>
+              Cifras de participación recopiladas por UJELAB.
+              <a href={pageHref("observatorio")}>
+                {" "}
+                Conoce más en el Observatorio.
+              </a>
+            </span>
           </div>
         </section>
 
@@ -249,9 +262,9 @@ export default function Landing() {
                 Un mismo <em>corazón.</em>
               </h2>
               <p>
-                UJELAB se vive en cada iglesia y en cada sociedad de jóvenes. El
-                censo nos ayuda a conocer esa comunidad, sus talentos y su
-                disposición para servir.
+                UJELAB se vive en cada iglesia y en cada sociedad de jóvenes.
+                Conocernos nos acerca, nos ayuda a descubrir nuestros talentos y
+                nos inspira a servir juntos.
               </p>
               <a
                 className="home-button button-blue"
@@ -264,7 +277,7 @@ export default function Landing() {
               </a>
               <span className="public-note">
                 <Globe2 size={16} />
-                Resultados públicos y de libre consulta
+                Conoce nuestra comunidad, sus dones y sus talentos
               </span>
             </div>
             <CommunityCensus />

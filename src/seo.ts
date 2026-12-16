@@ -7,7 +7,7 @@ export const site = parseSiteConfig(
 );
 export const siteTitle = "UJELAB | Juventud Los Amigos de Bolivia";
 export const siteDescription =
-  "Conoce la Unión Juventud Evangélica de los Amigos de Bolivia, nuestra identidad, comunidad y vocación de servicio. Explora el censo nacional de jóvenes.";
+  "Conoce la Unión Juventud Evangélica de los Amigos de Bolivia, nuestra identidad, comunidad y vocación de servicio. Descubre a nuestra juventud en el Observatorio.";
 export function publicMetadata(
   title: string,
   description: string,

@@ -34,7 +34,7 @@ export default function PresenceMap() {
         >
           <title id={title}>UJELAB en Bolivia</title>
           <desc id={description}>
-            {`Departamentos representados en el censo: ${areas.map((area) => area.name).join(", ")}. El censo reúne ${districts.length} distritos. Las áreas resaltadas representan departamentos, no ubicaciones exactas de iglesias.`}
+            {`Nuestra juventud está representada en ${districts.length} distritos de ${areas.map((area) => area.name).join(", ")}, según la consulta juvenil de UJELAB. Las áreas resaltadas representan departamentos, no ubicaciones exactas de iglesias.`}
           </desc>
           <defs>
             <linearGradient id={active} x1="0" y1="0" x2="1" y2="1">
@@ -58,7 +58,9 @@ export default function PresenceMap() {
                   fill={represented ? `url(#${active})` : "#123963"}
                 >
                   <title>
-                    {represented ? `${name} · representado en el censo` : name}
+                    {represented
+                      ? `${name} · nuestra juventud está presente`
+                      : name}
                   </title>
                 </path>
               );
@@ -78,7 +80,7 @@ export default function PresenceMap() {
           </g>
         </svg>
         <div className="presence-map-note">
-          <span /> Presencia registrada en el censo
+          <span /> Una comunidad que nos conecta
         </div>
       </div>
       <figcaption className="presence-caption">
@@ -87,7 +89,7 @@ export default function PresenceMap() {
             {districts.length}
             <span> distritos</span>
           </strong>
-          <span>en {areas.length} departamentos con respuestas</span>
+          <span>en {areas.length} departamentos de Bolivia</span>
         </div>
         <a
           href={pageHref("iglesias")}

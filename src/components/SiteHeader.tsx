@@ -131,10 +131,14 @@ export default function SiteHeader({
               <span className="short-label">Descargar</span>
             </button>
           ) : (
-            <a href={pageHref("observatorio")} className="site-action">
+            <a
+              href={pageHref("observatorio")}
+              className="site-action"
+              aria-label="Observatorio"
+            >
               <ChartNoAxesCombined size={18} />
               <span>Observatorio</span>
-              <span className="short-label">Censo</span>
+              <span className="short-label">Observatorio</span>
               <ArrowUpRight size={17} />
             </a>
           )}

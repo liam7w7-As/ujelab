@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ChevronDown, MapPin, Pause, Play } from "lucide-react";
 import { data, districts, pct, slug } from "../resultados";
 import { pageHref } from "../navigation";
+import AnimatedCount from "./AnimatedCount";
+import useMotionPreferences from "./useMotionPreferences";
 
 const scopes = [
   { name: "", label: "Toda Bolivia", n: data.total },
@@ -15,21 +17,12 @@ export default function CommunityCensus() {
   const [selected, setSelected] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [visible, setVisible] = useState(false);
-  const [pageVisible, setPageVisible] = useState(true);
+  const { reduced, pageVisible } = useMotionPreferences();
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const scope = scopes[selected];
 
   useEffect(() => {
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const respectMotion = () => {
-      if (motion.matches) setPlaying(false);
-    };
-    const visibility = () => setPageVisible(!document.hidden);
-    respectMotion();
-    visibility();
-    motion.addEventListener("change", respectMotion);
-    document.addEventListener("visibilitychange", visibility);
     let observer: IntersectionObserver | undefined;
     if (board.current && "IntersectionObserver" in window) {
       observer = new IntersectionObserver(
@@ -42,26 +35,25 @@ export default function CommunityCensus() {
     }
     return () => {
       observer?.disconnect();
-      motion.removeEventListener("change", respectMotion);
-      document.removeEventListener("visibilitychange", visibility);
     };
   }, []);
 
   useEffect(() => {
-    if (!playing || !visible || !pageVisible || hovered || focused) return;
+    if (!playing || reduced || !visible || !pageVisible || hovered || focused)
+      return;
     const timer = window.setInterval(
       () => setSelected((current) => (current + 1) % scopes.length),
       6500,
     );
     return () => window.clearInterval(timer);
-  }, [playing, visible, pageVisible, hovered, focused, selected]);
+  }, [playing, reduced, visible, pageVisible, hovered, focused, selected]);
 
   return (
     <div
       className="community-board"
       ref={board}
       data-reveal
-      aria-label="Panorama del censo nacional y sus distritos"
+      aria-label="Nuestra juventud en Bolivia y sus distritos"
       onPointerEnter={(event) => {
         if (event.pointerType === "mouse") setHovered(true);
       }}
@@ -75,14 +67,14 @@ export default function CommunityCensus() {
       <div className="board-top">
         <span>
           <span className="board-dot" />
-          Censo nacional
+          Nuestra juventud
         </span>
         <span>{districts.length} distritos</span>
       </div>
       <label className="district-picker">
         <MapPin size={19} />
         <select
-          aria-label="Explorar el censo nacional o un distrito"
+          aria-label="Explorar nuestra juventud en Bolivia o por distrito"
           value={selected}
           onChange={(event) => {
             setSelected(Number(event.target.value));
@@ -103,11 +95,12 @@ export default function CommunityCensus() {
             {scope.name ? "Nuestra juventud en" : "Panorama nacional"}
           </span>
           <h3>{scope.label}</h3>
-          <strong>{scope.n}</strong>
+          <strong>
+            <AnimatedCount value={scope.n} duration={1300} />
+          </strong>
           <span>
-            {scope.name
-              ? "respuestas al censo en este distrito"
-              : "respuestas al censo nacional"}
+            jóvenes participantes
+            {scope.name ? " en este distrito" : " en Bolivia"}
           </span>
         </div>
         <div
@@ -120,7 +113,7 @@ export default function CommunityCensus() {
         >
           <span>
             <b>{pct(scope.n)}</b>
-            <small>del censo</small>
+            <small>del total</small>
           </span>
         </div>
       </div>
@@ -141,18 +134,20 @@ export default function CommunityCensus() {
             ? "Panorama nacional"
             : `Distrito ${selected} de ${districts.length}`}
         </span>
-        <button
-          type="button"
-          aria-label={
-            playing
-              ? "Pausar recorrido automático"
-              : "Reanudar recorrido automático"
-          }
-          onClick={() => setPlaying((current) => !current)}
-        >
-          {playing ? <Pause size={14} /> : <Play size={14} />}
-          {playing ? "Pausar" : "Reanudar"}
-        </button>
+        {!reduced && (
+          <button
+            type="button"
+            aria-label={
+              playing
+                ? "Pausar recorrido automático"
+                : "Reanudar recorrido automático"
+            }
+            onClick={() => setPlaying((current) => !current)}
+          >
+            {playing ? <Pause size={14} /> : <Play size={14} />}
+            {playing ? "Pausar" : "Reanudar"}
+          </button>
+        )}
       </div>
       <a
         className="board-link"
