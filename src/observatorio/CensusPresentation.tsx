@@ -12,13 +12,21 @@ import {
   Table2,
   X,
 } from "lucide-react";
-import { census, filterDescriptions, Filters, Result } from "./engine";
+import {
+  census,
+  filterDescriptions,
+  Filters,
+  Result,
+  onlyUnreported,
+  unreportedNames,
+} from "./engine";
 import { fields, themes } from "./schema";
 import Distribution from "./Distribution";
 import Comparison, { Compared } from "./Comparison";
 import ChartStylePicker from "./ChartStylePicker";
 import type { ChartType } from "./chart-data";
 import useMotionPreferences from "../components/useMotionPreferences";
+import DistrictDataNotice from "./DistrictDataNotice";
 
 const slides = themes.flatMap((theme, index) =>
   theme.fields.map((field) => ({ field, theme: index, label: theme.label })),
@@ -66,6 +74,8 @@ export default function CensusPresentation({
   const field = comparison ? metric : slides[slide].field;
   const position = comparison ? metric : slide;
   const count = comparison ? fields.length : slides.length;
+  const pendingOnly = onlyUnreported(filters);
+  const pendingNames = unreportedNames(filters);
   const activeFilters = filterDescriptions(
     comparison ? { ...filters, 2: [] } : filters,
     query,
@@ -271,11 +281,15 @@ export default function CensusPresentation({
               </select>
             </label>
             <div className="presentation-base">
-              <strong>{comparison ? groups.length : result.total}</strong>
+              <strong>
+                {comparison ? groups.length : pendingOnly ? "—" : result.total}
+              </strong>
               <span>
                 {comparison
                   ? "distritos seleccionados"
-                  : "respuestas seleccionadas"}
+                  : pendingOnly
+                    ? "información no recibida"
+                    : "respuestas seleccionadas"}
               </span>
               <small>
                 {comparison
@@ -310,15 +324,22 @@ export default function CensusPresentation({
                 query={query}
               />
             ) : (
-              <Distribution
-                field={field}
-                bins={result.distributions[field]}
-                total={result.total}
-                chartType={type}
-                compact
-                showStylePicker={false}
-                table={table}
-              />
+              <>
+                {pendingNames.length > 0 && (
+                  <DistrictDataNotice names={pendingNames} />
+                )}
+                {!pendingOnly && (
+                  <Distribution
+                    field={field}
+                    bins={result.distributions[field]}
+                    total={result.total}
+                    chartType={type}
+                    compact
+                    showStylePicker={false}
+                    table={table}
+                  />
+                )}
+              </>
             )}
           </section>
         </main>

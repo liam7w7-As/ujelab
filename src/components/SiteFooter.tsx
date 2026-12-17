@@ -23,6 +23,7 @@ export default function SiteFooter() {
               UJELAB Shop <ArrowUpRight size={15} />
             </a>
             <a href={pageHref("inicio", "#nosotros")}>Quiénes somos</a>
+            <a href={pageHref("inicio", "#organizacion")}>Organización</a>
             <a href={pageHref("inicio", "#comunidad")}>Nuestra comunidad</a>
             <a href={pageHref("inicio", "#actividades")}>Actividades</a>
             <a href={pageHref("iglesias")}>

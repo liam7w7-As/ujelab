@@ -34,6 +34,7 @@ import CensusPresentation from "./observatorio/CensusPresentation";
 import Territory from "./observatorio/Territory";
 import Comparison from "./observatorio/Comparison";
 import PrintReport from "./observatorio/PrintReport";
+import DistrictDataNotice from "./observatorio/DistrictDataNotice";
 import useObservatory from "./observatorio/useObservatory";
 import {
   census,
@@ -41,6 +42,8 @@ import {
   pct,
   saveCsv,
   filterDescriptions,
+  onlyUnreported,
+  unreportedNames,
 } from "./observatorio/engine";
 import { fields, themes } from "./observatorio/schema";
 
@@ -71,6 +74,8 @@ export default function Portal() {
     drawer = useRef<HTMLDialogElement>(null),
     shareInput = useRef<HTMLInputElement>(null);
   const descriptions = filterDescriptions(filters, query);
+  const pendingNames = unreportedNames(filters);
+  const pendingOnly = onlyUnreported(filters);
   const selections = Object.entries(filters).flatMap(([key, values]) =>
     values.map((id) => ({
       field: Number(key),
@@ -219,9 +224,11 @@ export default function Portal() {
               {stats.map(({ icon: Icon, value, label, detail }) => (
                 <article key={label}>
                   <Icon size={20} />
-                  <strong>{value}</strong>
+                  <strong>{pendingOnly ? "—" : value}</strong>
                   <span>{label}</span>
-                  <small>{detail}</small>
+                  <small>
+                    {pendingOnly ? "Información pendiente" : detail}
+                  </small>
                 </article>
               ))}
             </div>
@@ -277,8 +284,16 @@ export default function Portal() {
             </div>
             <div className="o-query-status">
               <span role="status">
-                <b>{result.total}</b> de {census.total} respuestas
-                {totalFilters ? " con tu selección" : " en el censo completo"}
+                {pendingOnly ? (
+                  "Información no recibida para este distrito"
+                ) : (
+                  <>
+                    <b>{result.total}</b> de {census.total} respuestas
+                    {totalFilters
+                      ? " con tu selección"
+                      : " en el censo completo"}
+                  </>
+                )}
               </span>
               {totalFilters > 0 && (
                 <button type="button" onClick={state.clear}>
@@ -313,6 +328,9 @@ export default function Portal() {
                   </button>
                 ))}
               </div>
+            )}
+            {view !== "comparar" && pendingNames.length > 0 && (
+              <DistrictDataNotice names={pendingNames} />
             )}
             {view === "comparar" ? (
               <Comparison
@@ -361,6 +379,17 @@ export default function Portal() {
                       a los filtros.
                     </p>
                   </>
+                ) : pendingOnly ? (
+                  <div className="o-empty">
+                    <button
+                      className="site-action"
+                      type="button"
+                      onClick={state.clear}
+                    >
+                      <RotateCcw size={15} />
+                      Ver información nacional
+                    </button>
+                  </div>
                 ) : (
                   <div className="o-empty">
                     <Search size={29} />

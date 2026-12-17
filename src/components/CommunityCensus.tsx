@@ -1,15 +1,26 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, ChevronDown, MapPin, Pause, Play } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronDown,
+  Info,
+  MapPin,
+  Pause,
+  Play,
+} from "lucide-react";
 import { data, districts, pct, slug } from "../resultados";
 import { pageHref } from "../navigation";
 import AnimatedCount from "./AnimatedCount";
 import useMotionPreferences from "./useMotionPreferences";
+import { districtCatalog } from "../content/distritos";
 
 const scopes = [
-  { name: "", label: "Toda Bolivia", n: data.total },
-  ...districts.map(({ name, n }) => ({ name, label: name, n })),
+  { name: "", label: "Toda Bolivia", n: data.total, number: 0 },
+  ...districtCatalog.map((district) => ({
+    ...district,
+    n: districts.find((item) => item.name === district.name)?.n ?? null,
+  })),
 ];
 
 export default function CommunityCensus() {
@@ -69,7 +80,7 @@ export default function CommunityCensus() {
           <span className="board-dot" />
           Nuestra juventud
         </span>
-        <span>{districts.length} distritos</span>
+        <span>{districtCatalog.length} distritos</span>
       </div>
       <label className="district-picker">
         <MapPin size={19} />
@@ -95,44 +106,65 @@ export default function CommunityCensus() {
             {scope.name ? "Nuestra juventud en" : "Panorama nacional"}
           </span>
           <h3>{scope.label}</h3>
-          <strong>
-            <AnimatedCount value={scope.n} duration={1300} />
-          </strong>
-          <span>
-            jóvenes participantes
-            {scope.name ? " en este distrito" : " en Bolivia"}
-          </span>
+          {scope.n === null ? (
+            <div className="district-scope-pending">
+              <Info size={24} />
+              <div>
+                <b>Sin información recibida</b>
+                <p>La información de este distrito está pendiente.</p>
+              </div>
+            </div>
+          ) : (
+            <>
+              <strong>
+                <AnimatedCount value={scope.n} duration={1300} />
+              </strong>
+              <span>
+                jóvenes participantes
+                {scope.name ? " en este distrito" : " en Bolivia"}
+              </span>
+            </>
+          )}
         </div>
-        <div
-          className="district-progress"
-          style={
-            {
-              "--share": (scope.n / data.total) * 100 + "%",
-            } as React.CSSProperties
-          }
-        >
-          <span>
-            <b>{pct(scope.n)}</b>
-            <small>del total</small>
-          </span>
-        </div>
+        {scope.n !== null && (
+          <div
+            className="district-progress"
+            style={
+              {
+                "--share": (scope.n / data.total) * 100 + "%",
+              } as React.CSSProperties
+            }
+          >
+            <span>
+              <b>{pct(scope.n)}</b>
+              <small>del total</small>
+            </span>
+          </div>
+        )}
       </div>
       <div className="board-bars" aria-hidden="true">
-        {districts.map((district) => (
-          <i
-            key={district.name}
-            className={
-              !scope.name || scope.name === district.name ? "selected" : ""
-            }
-            style={{ height: (district.n / districts[0].n) * 72 + 8 + "%" }}
-          />
-        ))}
+        {scopes
+          .slice(1)
+          .filter((district) => district.n !== null)
+          .map((district) => (
+            <i
+              key={district.name}
+              className={
+                !scope.name || scope.name === district.name ? "selected" : ""
+              }
+              style={
+                district.n === null
+                  ? undefined
+                  : { height: (district.n / districts[0].n) * 72 + 8 + "%" }
+              }
+            />
+          ))}
       </div>
       <div className="board-playback">
         <span>
           {selected === 0
             ? "Panorama nacional"
-            : `Distrito ${selected} de ${districts.length}`}
+            : `Distrito ${scope.number} de ${districtCatalog.length}`}
         </span>
         {!reduced && (
           <button
@@ -156,9 +188,11 @@ export default function CommunityCensus() {
           scope.name ? "?distrito=" + slug(scope.name) : "",
         )}
       >
-        {scope.name
-          ? `Explorar los resultados de ${scope.label}`
-          : "Explorar todos los resultados"}
+        {scope.n === null
+          ? `Consultar el estado de ${scope.label}`
+          : scope.name
+            ? `Explorar los resultados de ${scope.label}`
+            : "Explorar todos los resultados"}
         <ArrowUpRight size={19} />
       </a>
     </div>

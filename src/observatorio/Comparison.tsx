@@ -12,8 +12,15 @@ import {
   sortBins,
 } from "./engine";
 import { fields } from "./schema";
+import DistrictDataNotice from "./DistrictDataNotice";
+import { isUnreportedDistrict } from "../content/distritos";
 
-export type Compared = { id: number; name: string; result: Result };
+export type Compared = {
+  id: number;
+  name: string;
+  result: Result;
+  unreported?: boolean;
+};
 export const compareColors = [
   "#195cba",
   "#d69d31",
@@ -45,8 +52,12 @@ export default function Comparison({
 }) {
   const [localType, setLocalType] = useState<"bars" | "columns">("bars");
   const style = chartType ?? localType;
+  const reportedGroups = groups.filter((group) => !group.unreported);
+  const pendingNames = groups
+    .filter((group) => group.unreported)
+    .map((group) => group.name);
   const categories: Bin[] = [];
-  for (const group of groups)
+  for (const group of reportedGroups)
     for (const bin of group.result.distributions[metric]) {
       const known = categories.find((b) => b.id === bin.id);
       if (known) known.n += bin.n;
@@ -107,16 +118,20 @@ export default function Comparison({
                   }
                 />
                 {name}
+                {isUnreportedDistrict(name)
+                  ? " · Sin información recibida"
+                  : ""}
               </label>
             ))}
           </div>
         </div>
       )}
-      {groups.length ? (
+      {pendingNames.length > 0 && <DistrictDataNotice names={pendingNames} />}
+      {reportedGroups.length ? (
         <article className="o-card comparison-chart">
           <h3>{fields[metric].label}</h3>
           <div className="compare-legend">
-            {groups.map((g, i) => (
+            {reportedGroups.map((g, i) => (
               <span key={g.id}>
                 <i
                   style={{
@@ -134,7 +149,7 @@ export default function Comparison({
                 <div className="compare-category" key={bin.id}>
                   <h4>{bin.name}</h4>
                   <div className="compare-category-bars">
-                    {groups.map((g, i) => {
+                    {reportedGroups.map((g, i) => {
                       const n =
                         g.result.distributions[metric].find(
                           (b) => b.id === bin.id,
@@ -180,12 +195,12 @@ export default function Comparison({
             </p>
           )}
         </article>
-      ) : (
+      ) : !groups.length ? (
         <div className="o-empty">
           <h3>Elige los distritos que quieres comparar.</h3>
           <p>Puedes seleccionar uno o varios en las opciones de arriba.</p>
         </div>
-      )}
+      ) : null}
     </div>
   );
 }
@@ -197,6 +212,7 @@ export function compare(
   return ids.map((id) => ({
     id,
     name: dictionaries[2][id],
+    unreported: isUnreportedDistrict(dictionaries[2][id]),
     result: evaluate({ ...filters, 2: [id] }, query),
   }));
 }

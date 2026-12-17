@@ -1,9 +1,10 @@
 import { useId } from "react";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import borders from "../bolivia.json";
-import { areas, districts } from "../resultados";
+import { areas } from "../resultados";
 import { pageHref } from "../navigation";
 import AnimatedCount from "./AnimatedCount";
+import { districtCatalog } from "../content/distritos";
 
 const labels = [
   { name: "La Paz", x: -23, y: 133, line: "M10 144 36 166" },
@@ -35,7 +36,7 @@ export default function PresenceMap() {
         >
           <title id={title}>UJELAB en Bolivia</title>
           <desc id={description}>
-            {`Nuestra juventud está representada en ${districts.length} distritos de ${areas.map((area) => area.name).join(", ")}, según la consulta juvenil de UJELAB. Las áreas resaltadas representan departamentos, no ubicaciones exactas de iglesias.`}
+            {`UJELAB reúne ${districtCatalog.length} distritos. Los departamentos con información recibida son ${areas.map((area) => area.name).join(", ")}. Caranavi está pendiente de información. Las áreas resaltadas representan departamentos, no ubicaciones exactas de iglesias.`}
           </desc>
           <defs>
             <linearGradient id={active} x1="0" y1="0" x2="1" y2="1">
@@ -87,12 +88,12 @@ export default function PresenceMap() {
       <figcaption className="presence-caption">
         <div>
           <strong>
-            <AnimatedCount value={districts.length} />
+            <AnimatedCount value={districtCatalog.length} />
             <span> distritos</span>
           </strong>
           <span>
-            en <AnimatedCount value={areas.length} delay={220} /> departamentos
-            de Bolivia
+            <AnimatedCount value={areas.length} delay={220} /> departamentos
+            con información recibida
           </span>
         </div>
         <a

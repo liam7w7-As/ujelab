@@ -21,7 +21,9 @@ import ActivityGallery from "./components/ActivityGallery";
 import CommunityCensus from "./components/CommunityCensus";
 import PresenceMap from "./components/PresenceMap";
 import AnimatedCount from "./components/AnimatedCount";
-import { data, districts } from "./resultados";
+import OrganizationChart from "./components/OrganizationChart";
+import { districtCatalog } from "./content/distritos";
+import { data } from "./resultados";
 import { pageHref } from "./navigation";
 
 export default function Landing() {
@@ -76,16 +78,17 @@ export default function Landing() {
                 Juventud Los Amigos · Bolivia
               </div>
               <h1>
-                Una fe.
+                CENSO
                 <br />
-                Una juventud.
-                <br />
-                <span>Toda Bolivia.</span>
+                <span>2026</span>
               </h1>
-              <p>
-                Somos UJELAB. Crecemos en Cristo, compartimos nuestra fe y
-                ponemos nuestros dones al servicio de los demás.
-              </p>
+              <blockquote className="hero-verse">
+                <p>
+                  Porque somos hechura suya, criados en Cristo Jesús para buenas
+                  obras, las cuales Dios preparó para que anduviésemos en ellas.
+                </p>
+                <cite>Efesios 2:10</cite>
+              </blockquote>
               <div className="home-hero-actions">
                 <a className="home-button button-gold" href="#nosotros">
                   Conoce UJELAB <ArrowRight size={20} />
@@ -133,7 +136,7 @@ export default function Landing() {
             </div>
             {[
               { n: data.total, label: "jóvenes" },
-              { n: districts.length, label: "distritos" },
+              { n: districtCatalog.length, label: "distritos" },
               {
                 n: data.areas.filter((a) => a.name !== "Sin departamento")
                   .length,
@@ -157,7 +160,8 @@ export default function Landing() {
           </div>
           <div className="wrap strip-source">
             <span>
-              Cifras de participación recopiladas por UJELAB.
+              16 distritos en nuestra organización · información recibida de 15.
+              Caranavi tiene su información pendiente.
               <a href={pageHref("observatorio")}>
                 {" "}
                 Conoce más en el Observatorio.
@@ -171,11 +175,9 @@ export default function Landing() {
             <div className="identity-copy" data-reveal>
               <span className="section-label">Nuestra identidad</span>
               <h2>
-                Una misma fe.
+                UJELAB
                 <br />
-                Muchas formas
-                <br />
-                de <em>servir.</em>
+                <em>SOMOS TODOS</em>
               </h2>
               <p>
                 Somos la{" "}
@@ -213,6 +215,9 @@ export default function Landing() {
                   <span>Sociedades</span>
                 </div>
               </div>
+              <a className="identity-organization-link" href="#organizacion">
+                Ver nuestro organigrama <ArrowDown size={17} />
+              </a>
             </div>
             <div className="purpose-stack" data-reveal>
               <article className="purpose-card vision-card">
@@ -252,14 +257,20 @@ export default function Landing() {
           </div>
         </section>
 
+        <OrganizationChart />
+
         <section className="home-community home-section" id="comunidad">
           <div className="wrap community-grid">
             <div className="community-copy" data-reveal>
               <span className="section-label">Nuestra comunidad</span>
-              <h2>
-                Cada distrito.
+              <h2 className="mobilizing-title">
+                UJELAB
                 <br />
-                Un mismo <em>corazón.</em>
+                <em>
+                  MOVILIZANDO-
+                  <wbr />
+                  ENVIANDO
+                </em>
               </h2>
               <p>
                 UJELAB se vive en cada iglesia y en cada sociedad de jóvenes.

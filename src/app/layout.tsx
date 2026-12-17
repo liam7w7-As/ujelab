@@ -12,6 +12,7 @@ import "./status.css";
 import "./gallery.css";
 import "./charts.css";
 import "./presentation.css";
+import "./organization.css";
 import SessionProvider from "../auth/SessionProvider";
 import SkipToContent from "../components/SkipToContent";
 import { site, siteTitle, siteDescription } from "../seo";
