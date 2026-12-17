@@ -35,6 +35,7 @@ import Territory from "./observatorio/Territory";
 import Comparison from "./observatorio/Comparison";
 import PrintReport from "./observatorio/PrintReport";
 import DistrictDataNotice from "./observatorio/DistrictDataNotice";
+import CensusPurpose from "./observatorio/CensusPurpose";
 import useObservatory from "./observatorio/useObservatory";
 import {
   census,
@@ -195,8 +196,18 @@ export default function Portal() {
               Censo físico anónimo<span>·</span>
               {census.total} respuestas<span>·</span>22 campos de consulta
             </div>
+            <nav className="o-intro-links" aria-label="Acerca del censo">
+              <a href="#proposito-del-censo">
+                Propósito y objetivos <ArrowRight size={15} />
+              </a>
+              <a href="#resultados">
+                Ir a los resultados <ArrowRight size={15} />
+              </a>
+            </nav>
           </div>
         </section>
+
+        <CensusPurpose />
 
         <div className="wrap o-workspace" id="resultados">
           <aside className="filter-sidebar" aria-label="Filtros del censo">
@@ -443,7 +454,10 @@ export default function Portal() {
             type="button"
             onClick={() => drawer.current?.close()}
           >
-            Ver {result.total} respuestas <ArrowRight size={18} />
+            {pendingOnly
+              ? "Ver estado del distrito"
+              : `Ver ${result.total} respuestas`}{" "}
+            <ArrowRight size={18} />
           </button>
         </div>
       </dialog>
@@ -468,6 +482,14 @@ export default function Portal() {
           {modal === "fuente" && (
             <>
               <h2 id="o-modal-title">Cómo leer estos datos</h2>
+              <a
+                className="o-purpose-modal-link"
+                href="#proposito-del-censo"
+                onClick={() => dialog.current?.close()}
+              >
+                Conoce el propósito y los objetivos del censo{" "}
+                <ArrowUpRight size={16} />
+              </a>
               <p>
                 El censo físico y anónimo reúne {census.total} respuestas. Los
                 resultados describen a quienes respondieron y no permiten
@@ -515,9 +537,11 @@ export default function Portal() {
               <p>
                 {view === "comparar"
                   ? "La descarga conservará los distritos y el indicador elegidos para comparar."
-                  : "El informe conservará los filtros activos y las " +
-                    result.total +
-                    " respuestas de esta consulta."}
+                  : pendingOnly
+                    ? `El informe conservará el aviso de información pendiente de ${pendingNames.join(" y ")}.`
+                    : "El informe conservará los filtros activos y las " +
+                      result.total +
+                      " respuestas de esta consulta."}
               </p>
               {view === "comparar" && !comparisons.length && (
                 <p>
